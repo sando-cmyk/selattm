@@ -14,16 +14,17 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls · Level 3</div>
       <h2>Engineering controls</h2>
-<p><span class="ssh-level-tag p3">Engineering controls</span> <span class="ssh-muted">Isolate people from the hazard</span></p>
-<p>A <strong>physical change</strong> that reduces exposure or separates workers from the hazard. For example:</p>
+<p data-cue="0.0"><span class="ssh-level-tag p3">Engineering controls</span> <span class="ssh-muted">Isolate people from the hazard</span></p>
+<p data-cue="2.2">A <strong>physical change</strong> that reduces exposure or separates workers from the hazard. For example:</p>
 <div class="ssh-grid">
-  <div class="ssh-card c-amber"><h4>Additional machinery</h4>Local exhaust ventilation to control dust or fumes</div>
-  <div class="ssh-card c-amber"><h4>Isolation</h4>Operator booths, remote-control operation, machine guarding</div>
+<div class="ssh-card c-amber" data-cue="12.4"><h4>Additional machinery</h4>Local exhaust ventilation to control dust or fumes</div>
+<div class="ssh-card c-amber" data-cue="18.7"><h4>Isolation</h4>Operator booths, remote-control operation, machine guarding</div>
 </div>
-<div class="ssh-callout blue">Give priority to measures that <strong>protect everyone</strong> over measures that protect one person.</div>
+<div class="ssh-callout blue" data-cue="23.2">Give priority to measures that <strong>protect everyone</strong> over measures that protect one person.</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -42,7 +43,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Next we look at engineering controls as the next measure on the hierarchy of controls. This is a physical change that reduces exposure and isolates workers from the hazard. It is to provide an engineered solution to reduce the risk, such as installing or using additional machinery, such as local exhaust ventilation to control risks from dust or fumes; isolation of the hazard from the operators by methods such as constructing operational booths, using remote control systems to operate machinery or equipment, or installation of machine guarding. We always give priority to measures which protect collectively over individual measures, so something that&#x27;s going to protect more than just an individual.</div>
+    <div class="transcript" id="transcriptBox">Next come engineering controls: a physical change that reduces exposure, or isolates workers from the hazard. That means an engineered solution, such as installing or using additional machinery, like local exhaust ventilation to control dust or fumes. Or isolating operators from the hazard, with operator booths, remote-control systems to run machinery or equipment, or machine guarding. Always give priority to measures that protect everyone, over measures that protect one person.</div>
   </div>
 
   <div class="nav-row">
@@ -56,6 +57,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

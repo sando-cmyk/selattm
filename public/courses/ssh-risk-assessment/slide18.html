@@ -14,15 +14,16 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 1 · Lesson 1.3 · Step 1</div>
       <h2>Step 1: Decide who might be harmed and how</h2>
 <div class="ssh-grid">
-  <div><h3 style="margin-top:0">Who could be exposed?</h3>
-  <ul class="ssh-list blue"><li>Workers</li><li>Contractors</li><li>Visitors</li><li>Members of the public</li><li>Anyone else who may come into contact with the workplace</li></ul></div>
-  <div class="ssh-callout amber"><strong>Think about people at greater risk</strong><br>Some people face a higher risk of injury or illness because of their:
+<div><h3 data-cue="0.0" style="margin-top:0">Who could be exposed?</h3>
+<ul class="ssh-list blue"><li data-cue="6.1">Workers</li><li data-cue="6.1">Contractors</li><li data-cue="9.0">Visitors</li><li data-cue="9.0">Members of the public</li><li data-cue="11.4">Anyone else who may come into contact with the workplace</li></ul></div>
+<div class="ssh-callout amber" data-cue="14.7"><strong>Think about people at greater risk</strong><br/>Some people face a higher risk of injury or illness because of their:
   <div class="ssh-chips" style="margin-top:8px"><span class="ssh-chip">Age</span><span class="ssh-chip">Health conditions</span><span class="ssh-chip">Disability</span><span class="ssh-chip">Language skills</span><span class="ssh-chip">Pregnancy</span></div></div>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -41,7 +42,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Decide who might be harmed and how. Identify the individuals who may be exposed to harm. These may include workers, contractors, visitors, members of the public, or any other persons that may come into contact with the workplace. Additionally, consideration must also be given to persons who may have an increased risk of injury or illness due to other factors such as their age, health conditions, disability, language skills or pregnancy.</div>
+    <div class="transcript" id="transcriptBox">Next, decide who might be harmed and how. Identify everyone who could be exposed to harm. That may include workers, contractors, visitors, members of the public, or anyone else who comes into contact with the workplace. Also think about people who may face a higher risk of injury or illness because of their age, health conditions, disability, language skills or pregnancy.</div>
   </div>
 
   <div class="nav-row">
@@ -55,6 +56,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

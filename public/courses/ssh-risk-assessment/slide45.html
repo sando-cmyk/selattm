@@ -14,24 +14,43 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls · Practice</div>
       <h2>Practice: which level of control?</h2>
-<p>Choose which level of the hierarchy each control belongs to.</p>
-<div data-ssh-sorter><p class="ssh-sort-score ssh-muted" aria-live="polite"></p>
+<p data-cue="0.0">Choose which level of the hierarchy each control belongs to.</p>
+<div data-ssh-sorter=""><p aria-live="polite" class="ssh-sort-score ssh-muted" data-cue="2.6"></p>
 <div class="ssh-grid">
-  <div>
-    <div class="ssh-sort-item" data-answer="Engineering" data-why="A guard physically isolates people from the moving parts."><p>Fit a guard over a machine's moving parts</p></div>
-    <div class="ssh-sort-item" data-answer="Elimination" data-why="The hazard is removed altogether."><p>Throw out unused chemicals that are no longer needed</p></div>
-    <div class="ssh-sort-item" data-answer="Administrative" data-why="It changes how work is organised and relies on people following the roster."><p>Rotate workers so nobody spends a full shift on a noisy task</p></div>
-  </div>
-  <div>
-    <div class="ssh-sort-item" data-answer="Substitution" data-why="A safer piece of access equipment replaces a riskier one."><p>Use a small access platform instead of a stepladder</p></div>
-    <div class="ssh-sort-item" data-answer="PPE" data-why="It protects the individual wearer from the remaining risk."><p>Wear hearing protection in a noisy area</p></div>
-    <div class="ssh-sort-item" data-answer="Engineering" data-why="Extraction physically removes fumes at the source."><p>Install local exhaust ventilation over a welding bench</p></div>
-  </div>
+<div>
+<div class="ssh-sort-item" data-answer="Engineering" data-cue="2.6" data-why="A guard physically isolates people from the moving parts."><p>Fit a guard over a machine's moving parts</p></div>
+<div class="ssh-sort-item" data-answer="Elimination" data-cue="2.6" data-why="The hazard is removed altogether."><p>Throw out unused chemicals that are no longer needed</p></div>
+<div class="ssh-sort-item" data-answer="Administrative" data-cue="2.6" data-why="It changes how work is organised and relies on people following the roster."><p>Rotate workers so nobody spends a full shift on a noisy task</p></div>
+</div>
+<div>
+<div class="ssh-sort-item" data-answer="Substitution" data-cue="2.6" data-why="A safer piece of access equipment replaces a riskier one."><p>Use a small access platform instead of a stepladder</p></div>
+<div class="ssh-sort-item" data-answer="PPE" data-cue="2.6" data-why="It protects the individual wearer from the remaining risk."><p>Wear hearing protection in a noisy area</p></div>
+<div class="ssh-sort-item" data-answer="Engineering" data-cue="2.6" data-why="Extraction physically removes fumes at the source."><p>Install local exhaust ventilation over a welding bench</p></div>
+</div>
 </div></div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
+  </div>
+
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/slide45.mp3" preload="auto" autoplay></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+      <label>Speed:
+        <select id="speedSelect">
+          <option value="0.85">Slow</option>
+          <option value="1" selected>Normal</option>
+          <option value="1.25">Fast</option>
+        </select>
+      </label>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">Let&#x27;s put the hierarchy into practice. For each control on the screen, choose the level it belongs to: elimination, substitution, engineering, administrative or PPE. You&#x27;ll see straight away whether you&#x27;re right, with a short reason why. Remember to work from the top. Remove the hazard if you can, and only rely on PPE for whatever risk is left.</div>
   </div>
 
   <div class="nav-row">
@@ -45,6 +64,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

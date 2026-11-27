@@ -14,19 +14,20 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 2: Evaluating Risk</div>
       <h2>The risk matrix</h2>
 <div class="ssh-grid g-60">
-  <div data-ssh-matrix="static"></div>
-  <div>
-    <ul class="ssh-list">
-      <li><strong>Left side:</strong> consequence, from 1 Marginal to 5 Severe.</li>
-      <li><strong>Bottom:</strong> likelihood, from A Rare to E Almost Certain.</li>
-      <li><strong>Inside the table:</strong> the resulting rating of <span class="ssh-rating L">Low</span>, <span class="ssh-rating M">Medium</span> or <span class="ssh-rating H">High</span>.</li>
-    </ul>
-  </div>
+<div data-cue="0.0" data-ssh-matrix="static"></div>
+<div>
+<ul class="ssh-list">
+<li data-cue="0.0"><strong>Left side:</strong> consequence, from 1 Marginal to 5 Severe.</li>
+<li data-cue="8.8"><strong>Bottom:</strong> likelihood, from A Rare to E Almost Certain.</li>
+<li data-cue="13.2"><strong>Inside the table:</strong> the resulting rating of <span class="ssh-rating L">Low</span>, <span class="ssh-rating M">Medium</span> or <span class="ssh-rating H">High</span>.</li>
+</ul>
 </div>
+</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -45,7 +46,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">So now we see on the screen a risk matrix. On the left-hand side we have the consequence of the hazard, from marginal outcomes to severe outcomes. Then across the bottom we have the likelihood, from rare to almost certain it is going to happen. Within the table you&#x27;ll see we have low, medium and high risk outcomes.</div>
+    <div class="transcript" id="transcriptBox">Here&#x27;s a risk matrix. Down the left-hand side is the consequence of the hazard, from marginal outcomes at the bottom up to severe outcomes at the top. Across the bottom is the likelihood, from rare through to almost certain. Inside the table, each combination gives a low, medium or high risk rating.</div>
   </div>
 
   <div class="nav-row">
@@ -59,6 +60,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

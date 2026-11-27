@@ -14,17 +14,18 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 1 · Lesson 1.3 · Summary</div>
       <h2>Summary: the four stages</h2>
-<div data-ssh-steps>
-  <div class="ssh-steps"><button type="button" class="active">1. Identify hazards</button><button type="button">2. Assess risks</button><button type="button">3. Control risks</button><button type="button">4. Review controls</button></div>
-  <div class="ssh-step-panel active ssh-callout blue">Find what could cause harm, and who could be harmed and how.</div>
-  <div class="ssh-step-panel ssh-callout blue">Work out how likely harm is and how serious it could be. Module 2 shows you how, using a risk matrix.</div>
-  <div class="ssh-step-panel ssh-callout blue">Put controls in place to manage the risk, working down the hierarchy of controls (Module 3).</div>
-  <div class="ssh-step-panel ssh-callout blue">Review and maintain the controls. The cycle starts again with each review.</div>
+<div data-ssh-steps="">
+<div class="ssh-steps" data-cue="0.0"><button class="active" type="button">1. Identify hazards</button><button type="button">2. Assess risks</button><button type="button">3. Control risks</button><button type="button">4. Review controls</button></div>
+<div class="ssh-step-panel active ssh-callout blue">Find what could cause harm, and who could be harmed and how.</div>
+<div class="ssh-step-panel ssh-callout blue">Work out how likely harm is and how serious it could be. Module 2 shows you how, using a risk matrix.</div>
+<div class="ssh-step-panel ssh-callout blue">Put controls in place to manage the risk, working down the hierarchy of controls (Module 3).</div>
+<div class="ssh-step-panel ssh-callout blue">Review and maintain the controls. The cycle starts again with each review.</div>
 </div>
-<p>Record each step, and <strong>consult workers</strong> at every stage. That builds a better understanding of the risks and leads to better health and safety outcomes.</p>
+<p data-cue="6.7">Record each step, and <strong>consult workers</strong> at every stage. That builds a better understanding of the risks and leads to better health and safety outcomes.</p>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -43,7 +44,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">In summary, you have four stages to your risk assessment process. One, identify the hazards. Two, assess the risks. Three, what controls can be put in place to manage the risks. Four, review and maintain the control measures. This process continues with each review.</div>
+    <div class="transcript" id="transcriptBox">In summary, the risk assessment process has four stages. One: identify the hazards. Two: assess the risks. Three: control the risks, by putting the right controls in place. Four: review and maintain the control measures. Then the process starts again with each review.</div>
   </div>
 
   <div class="nav-row">
@@ -57,6 +58,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

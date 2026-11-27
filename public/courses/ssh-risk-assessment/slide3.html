@@ -14,24 +14,25 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 1 · Lesson 1.1 · Introduction</div>
       <h2>The purpose of a risk assessment</h2>
 <div class="ssh-grid g-60">
-  <div>
-    <ul class="ssh-list">
-      <li>Carried out at places of work so that all risks to workers are <strong>eliminated or minimised</strong> to the lowest possible level.</li>
-      <li>Weighs up whether <strong>reasonable precautions</strong> have been taken, or whether more can be done to prevent harm.</li>
-      <li>Confirms whether the remaining level of risk is <strong>low enough</strong> to prevent injury or illness.</li>
-    </ul>
-  </div>
-  <div class="ssh-card">
-    <h4>Is the risk low enough?</h4>
-    <div class="ssh-gauge"><span class="l"></span><span class="m"></span><span class="h"></span></div>
-    <div class="ssh-gauge-labels"><span>Low</span><span>Medium</span><span>High</span></div>
-    <p class="ssh-muted" style="margin-top:10px">The aim is always to bring the risk down as far as you reasonably can.</p>
-  </div>
+<div>
+<ul class="ssh-list">
+<li data-cue="0.0">Carried out at places of work so that all risks to workers are <strong>eliminated or minimised</strong> to the lowest possible level.</li>
+<li data-cue="8.2">Weighs up whether <strong>reasonable precautions</strong> have been taken, or whether more can be done to prevent harm.</li>
+<li data-cue="14.8">Confirms whether the remaining level of risk is <strong>low enough</strong> to prevent injury or illness.</li>
+</ul>
 </div>
+<div class="ssh-card" data-cue="14.8">
+<h4>Is the risk low enough?</h4>
+<div class="ssh-gauge"><span class="l"></span><span class="m"></span><span class="h"></span></div>
+<div class="ssh-gauge-labels"><span>Low</span><span>Medium</span><span>High</span></div>
+<p class="ssh-muted" style="margin-top:10px">The aim is always to bring the risk down as far as you reasonably can.</p>
+</div>
+</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -50,7 +51,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">They should be undertaken at places of work to help ensure that all risks to workers are eliminated or minimised to the lowest possible level. A risk assessment weighs up whether reasonable precautions have been taken or whether more can be done to prevent harm. It is a means of confirming if the resulting level of risk is low enough to prevent injury or illness.</div>
+    <div class="transcript" id="transcriptBox">Risk assessments should be carried out at places of work to make sure all risks to workers are eliminated, or minimised to the lowest possible level. A risk assessment weighs up whether reasonable precautions have been taken, or whether more can be done to prevent harm. It confirms whether the remaining level of risk is low enough to prevent injury or illness.</div>
   </div>
 
   <div class="nav-row">
@@ -64,6 +65,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

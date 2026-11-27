@@ -14,15 +14,16 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 2: Evaluating Risk</div>
       <h2>Evaluating risk</h2>
-<p class="ssh-lead">This module builds on Module 1. You'll learn how to <strong>rate</strong> a risk so you know how urgently it needs controlling.</p>
+<p class="ssh-lead" data-cue="0.0">This module builds on Module 1. You'll learn how to <strong>rate</strong> a risk so you know how urgently it needs controlling.</p>
 <div class="ssh-grid g-3 ssh-center">
-  <div class="ssh-card c-navy"><span class="ssh-icon">&#9888;</span><h4>Consequence</h4>How bad could it be?</div>
-  <div class="ssh-card c-blue"><span class="ssh-icon">&#127922;</span><h4>Likelihood</h4>How likely is it?</div>
-  <div class="ssh-card c-green"><span class="ssh-icon">&#128202;</span><h4>Risk rating</h4>Low, Medium or High</div>
+<div class="ssh-card c-navy" data-cue="3.3"><span class="ssh-icon">⚠</span><h4>Consequence</h4>How bad could it be?</div>
+<div class="ssh-card c-blue" data-cue="3.3"><span class="ssh-icon">🎲</span><h4>Likelihood</h4>How likely is it?</div>
+<div class="ssh-card c-green" data-cue="3.3"><span class="ssh-icon">📊</span><h4>Risk rating</h4>Low, Medium or High</div>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -41,7 +42,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Welcome to the evaluating risk workshop, a continuation of helping you understand how to manage risk in your workplace.</div>
+    <div class="transcript" id="transcriptBox">Welcome to Module 2, Evaluating Risk. It builds on Module 1, and shows you how to rate a risk so you know how urgently it needs controlling.</div>
   </div>
 
   <div class="nav-row">
@@ -55,6 +56,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

@@ -14,14 +14,15 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 2: Evaluating Risk · Exercise</div>
       <h2>Exercise conclusion: time matters</h2>
 <div class="ssh-grid">
-  <div class="ssh-card c-blue"><span class="ssh-icon">&#9201;</span><h4>Under an hour</h4>A <strong>spotter</strong> may be the right control. Carrying fencing to site for a short job may not be practicable, and a spotter can stay alert for that long.</div>
-  <div class="ssh-card c-green"><span class="ssh-icon">&#128197;</span><h4>Open all day</h4>Bring <strong>fencing</strong>. Over a whole day a spotter may get distracted, so a physical control is worth the effort.</div>
+<div class="ssh-card c-blue" data-cue="0.0"><span class="ssh-icon">⏱</span><h4>Under an hour</h4>A <strong>spotter</strong> may be the right control. Carrying fencing to site for a short job may not be practicable, and a spotter can stay alert for that long.</div>
+<div class="ssh-card c-green" data-cue="18.1"><span class="ssh-icon">📅</span><h4>Open all day</h4>Bring <strong>fencing</strong>. Over a whole day a spotter may get distracted, so a physical control is worth the effort.</div>
 </div>
-<div class="ssh-callout">The key risk to manage is someone walking along and falling into the hole without knowing it's there. The right control depends on the task, <strong>including how long it lasts</strong>.</div>
+<div class="ssh-callout" data-cue="22.9">The key risk to manage is someone walking along and falling into the hole without knowing it's there. The right control depends on the task, <strong>including how long it lasts</strong>.</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -40,7 +41,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">So now that we&#x27;ve had a look at the control measures and come up with the three examples, we need to understand that time can also be a factor. If we were working for under an hour, a spotter could be the right control, as it may not be practical to carry fencing for that short period of work, and a spotter would be alert to manage that risk. But if the hole was to be open all day, it would be worth bringing fencing to control the hazard, as a spotter may become distracted over a whole day. The key risk we need to understand and manage is someone walking along and falling in the hole unaware.</div>
+    <div class="transcript" id="transcriptBox">Now that we&#x27;ve looked at three control measures, remember that time can be a factor too. If the work takes under an hour, a spotter could be the right control. It may not be practical to bring fencing to site for such a short job, and a spotter can stay alert for that long. But if the hole will be open all day, it&#x27;s worth bringing fencing, because a spotter may get distracted over a whole day. The key risk to manage is someone walking along and falling into the hole without knowing it&#x27;s there.</div>
   </div>
 
   <div class="nav-row">
@@ -54,6 +55,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

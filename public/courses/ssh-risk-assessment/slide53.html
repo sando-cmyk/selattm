@@ -14,17 +14,18 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls · Control measures</div>
       <h2>Supervision</h2>
-<p class="ssh-lead">Match the level of supervision to the worker and the task.</p>
+<p class="ssh-lead" data-cue="0.0">Match the level of supervision to the worker and the task.</p>
 <div class="ssh-flow">
-  <div><strong>The worker</strong>Training, experience and competency</div>
-  <div class="op">+</div>
-  <div class="b"><strong>The task</strong>Risk level of the work</div>
-  <div class="op">=</div>
-  <div class="g"><strong>Supervision</strong>The right level for the job</div>
+<div><strong data-cue="0.0">The worker</strong>Training, experience and competency</div>
+<div class="op" data-cue="7.6">+</div>
+<div class="b" data-cue="7.6"><strong>The task</strong>Risk level of the work</div>
+<div class="op" data-cue="9.7">=</div>
+<div class="g" data-cue="9.7"><strong>Supervision</strong>The right level for the job</div>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -43,7 +44,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Supervision as a control. The level of supervision required should be determined by the level of training, experience and competency of the workers, and the risk level of the tasks being undertaken. It is important to ensure the right level of supervision is there for the task.</div>
+    <div class="transcript" id="transcriptBox">Supervision as a control. The right level of supervision depends on the workers&#x27; training, experience and competency, and on the risk level of the task. Make sure the right level of supervision is in place for the job.</div>
   </div>
 
   <div class="nav-row">
@@ -57,6 +58,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

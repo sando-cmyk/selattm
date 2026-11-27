@@ -14,14 +14,15 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls · Monitoring</div>
       <h2>Monitoring the work</h2>
-<p class="ssh-lead">Monitoring checks two things:</p>
+<p class="ssh-lead" data-cue="0.0">Monitoring checks two things:</p>
 <div class="ssh-grid">
-  <div class="ssh-card c-green"><span class="ssh-icon">&#9989;</span><h4>Safe outcomes</h4>Is the work actually being done safely?</div>
-  <div class="ssh-card c-blue"><span class="ssh-icon">&#128290;</span><h4>Correct controls</h4>Has the hierarchy of controls been applied properly?</div>
+<div class="ssh-card c-green" data-cue="0.0"><span class="ssh-icon">✅</span><h4>Safe outcomes</h4>Is the work actually being done safely?</div>
+<div class="ssh-card c-blue" data-cue="0.0"><span class="ssh-icon">🔢</span><h4>Correct controls</h4>Has the hierarchy of controls been applied properly?</div>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -40,7 +41,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">So now let&#x27;s have a look at monitoring the work, to ensure safe outcomes and that the hierarchy of controls has been applied correctly.</div>
+    <div class="transcript" id="transcriptBox">Let&#x27;s look at monitoring the work, to make sure the outcomes are safe and the hierarchy of controls has been applied correctly.</div>
   </div>
 
   <div class="nav-row">
@@ -54,6 +55,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

@@ -14,16 +14,17 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 1 · Lesson 1.1 · Introduction</div>
       <h2>Hazards and the risks they pose</h2>
-<p>The risk assessment is critical to the success of the whole risk management programme. It needs a real <strong>commitment to health and safety</strong> from business owners and managers.</p>
+<p data-cue="0.0">The risk assessment is critical to the success of the whole risk management programme. It needs a real <strong>commitment to health and safety</strong> from business owners and managers.</p>
 <div class="ssh-flow">
-  <div><strong>1. Identify the hazard</strong>What in the workplace could cause harm?</div>
-  <div class="op">&#8594;</div>
-  <div class="b"><strong>2. Assess the risk it poses</strong>How likely is harm, and how bad could it be?</div>
+<div><strong data-cue="9.2">1. Identify the hazard</strong>What in the workplace could cause harm?</div>
+<div class="op" data-cue="9.2">→</div>
+<div class="b" data-cue="9.2"><strong>2. Assess the risk it poses</strong>How likely is harm, and how bad could it be?</div>
 </div>
-<div class="ssh-callout blue">Keep the two words separate: the <strong>hazard</strong> is the thing that can cause harm, and the <strong>risk</strong> is the chance and severity of that harm actually happening.</div>
+<div class="ssh-callout blue" data-cue="9.2">Keep the two words separate: the <strong>hazard</strong> is the thing that can cause harm, and the <strong>risk</strong> is the chance and severity of that harm actually happening.</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -42,7 +43,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">The risk assessment is critical to the overall success of the risk management program, which requires a commitment to health and safety from those who are the business owner and/or are in a management role. It involves identifying the hazards in the workplace and assessing the risks posed by those hazards.</div>
+    <div class="transcript" id="transcriptBox">The risk assessment is critical to the success of the whole risk management programme. It needs a real commitment to health and safety from business owners and managers. It involves identifying the hazards in the workplace, and assessing the risks those hazards pose.</div>
   </div>
 
   <div class="nav-row">
@@ -56,6 +57,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

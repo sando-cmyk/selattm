@@ -14,15 +14,16 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 4: Workplace Assessment</div>
       <h2>Workplace assessment</h2>
-<p class="ssh-lead">A practical way to find hazards in <strong>your</strong> workplace. It brings together everything from Modules 1–3.</p>
+<p class="ssh-lead" data-cue="0.0">A practical way to find hazards in <strong>your</strong> workplace. It brings together everything from Modules 1–3.</p>
 <div class="ssh-grid g-3">
-  <div class="ssh-card c-navy"><h4>Module 1</h4>Identify hazards and who could be harmed</div>
-  <div class="ssh-card c-blue"><h4>Module 2</h4>Rate the risk with the matrix</div>
-  <div class="ssh-card c-green"><h4>Module 3</h4>Choose controls using the hierarchy</div>
+<div class="ssh-card c-navy" data-cue="3.3"><h4>Module 1</h4>Identify hazards and who could be harmed</div>
+<div class="ssh-card c-blue" data-cue="6.9"><h4>Module 2</h4>Rate the risk with the matrix</div>
+<div class="ssh-card c-green" data-cue="6.9"><h4>Module 3</h4>Choose controls using the hierarchy</div>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -41,7 +42,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">This presentation is about workplace assessment. It&#x27;s a method to identify hazards in a workplace, and it ties together what you&#x27;ve covered in the three previous presentations.</div>
+    <div class="transcript" id="transcriptBox">Welcome to Module 4, Workplace Assessment. It&#x27;s a practical way to find the hazards in your own workplace, and it brings together everything you&#x27;ve covered in the first three modules.</div>
   </div>
 
   <div class="nav-row">
@@ -55,6 +56,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

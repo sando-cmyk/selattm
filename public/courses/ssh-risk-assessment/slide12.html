@@ -14,13 +14,14 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 1 · Lesson 1.2 · Key terms</div>
       <h2>Risk</h2>
 <div class="ssh-grid g-60"><div>
-<p class="ssh-quote">Risk</p>
-<ul class="ssh-list blue"><li>A situation involving exposure to a hazard or danger.</li><li>The possibility that something unpleasant or unwelcome will happen.</li><li>A person or thing regarded as a threat or likely source of danger.</li></ul>
-</div><div class="ssh-card c-amber"><h4>Example</h4>The <em>risk</em> is someone walking past and falling into that excavation. You can reduce it with controls such as a spotter or a fence.</div></div>
+<p class="ssh-quote" data-cue="0.0">Risk</p>
+<ul class="ssh-list blue"><li data-cue="0.0">A situation involving exposure to a hazard or danger.</li><li data-cue="4.5">The possibility that something unpleasant or unwelcome will happen.</li><li data-cue="8.4">A person or thing regarded as a threat or likely source of danger.</li></ul>
+</div><div class="ssh-card c-amber" data-cue="8.4"><h4>Example</h4>The <em>risk</em> is someone walking past and falling into that excavation. You can reduce it with controls such as a spotter or a fence.</div></div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -39,7 +40,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Risk. A situation involving exposure to a hazard or danger. The possibility that something unpleasant or unwelcome will happen. A person or thing regarded as a threat or likely source of danger.</div>
+    <div class="transcript" id="transcriptBox">Risk. A situation involving exposure to a hazard or danger. The possibility that something unpleasant or unwelcome will happen. A person or thing regarded as a threat, or a likely source of danger.</div>
   </div>
 
   <div class="nav-row">
@@ -53,6 +54,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

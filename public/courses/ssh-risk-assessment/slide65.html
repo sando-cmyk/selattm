@@ -14,13 +14,14 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 4: Workplace Assessment · What to look for</div>
       <h2>How the work is performed</h2>
 <div class="ssh-grid g-60">
-  <div><p class="ssh-quote">How is the work performed, including its physical, mental and emotional demands?</p><ul class='ssh-list'><li>Are we expecting too much of people?</li><li>Do they understand their tasks?</li></ul></div>
-  <div class="ssh-card c-green ssh-center"><span class="ssh-icon" style="font-size:54px">&#129504;</span></div>
+<div><p class="ssh-quote" data-cue="0.0">How is the work performed, including its physical, mental and emotional demands?</p><ul class="ssh-list"><li data-cue="5.9">Are we expecting too much of people?</li><li data-cue="8.3">Do they understand their tasks?</li></ul></div>
+<div class="ssh-card c-green ssh-center" data-cue="8.3"><span class="ssh-icon" style="font-size:54px">🧠</span></div>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -39,7 +40,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">How is the work performed, including the physical, mental and emotional demands of the tasks and activities? Are we expecting too much of the people? Do they understand their tasks?</div>
+    <div class="transcript" id="transcriptBox">How is the work done, including the physical, mental and emotional demands of the tasks? Are we expecting too much of people? Do they understand their tasks?</div>
   </div>
 
   <div class="nav-row">
@@ -53,6 +54,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

@@ -14,18 +14,19 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 2: Evaluating Risk · Practice</div>
       <h2>Practice: rate the risk</h2>
-<p>Rate each hazard before and after the control. Compare your answer with the trainer's. In real life, reasonable people can sometimes rate differently. What matters is your reasoning.</p>
+<p data-cue="0.0">Rate each hazard before and after the control. Compare your answer with the trainer's. In real life, reasonable people can sometimes rate differently. What matters is your reasoning.</p>
 <div class="ssh-grid">
-  <div class="ssh-scen ssh-exercise" data-ex-c="3" data-ex-l="C" data-ex-note="From the course's Risk Assessment Tool: a trip over the cable could cause a <strong>Moderate (3)</strong> injury, and with people using the walkway all day a trip is <strong>Possible (C)</strong>. That's <strong>Medium</strong>.">
-    <h4>A. Extension cable across a walkway</h4>
-  </div>
-  <div class="ssh-scen ssh-exercise" data-ex-c="1" data-ex-l="A" data-ex-note="The cable now runs along the same side as the work, so nobody has to step over it. The worst outcome is <strong>Marginal (1)</strong> and it's <strong>Rare (A)</strong>, so the rating is <strong>Low</strong>, with no further action needed.">
-    <h4>A (after control). Cable rerouted and plugged in on the same side as the work</h4>
-  </div>
+<div class="ssh-scen ssh-exercise" data-cue="0.0" data-ex-c="3" data-ex-l="C" data-ex-note="From the course's Risk Assessment Tool: a trip over the cable could cause a &lt;strong&gt;Moderate (3)&lt;/strong&gt; injury, and with people using the walkway all day a trip is &lt;strong&gt;Possible (C)&lt;/strong&gt;. That's &lt;strong&gt;Medium&lt;/strong&gt;.">
+<h4>A. Extension cable across a walkway</h4>
 </div>
+<div class="ssh-scen ssh-exercise" data-cue="0.0" data-ex-c="1" data-ex-l="A" data-ex-note="The cable now runs along the same side as the work, so nobody has to step over it. The worst outcome is &lt;strong&gt;Marginal (1)&lt;/strong&gt; and it's &lt;strong&gt;Rare (A)&lt;/strong&gt;, so the rating is &lt;strong&gt;Low&lt;/strong&gt;, with no further action needed.">
+<h4>A (after control). Cable rerouted and plugged in on the same side as the work</h4>
+</div>
+</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -44,7 +45,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Now it is time to complete the following exercises to identify hazards and provide risk ratings, to demonstrate the process of risk reduction like we&#x27;ve just done. Feel free to go back over this module again if you think it will help you understand better before completing these exercises.</div>
+    <div class="transcript" id="transcriptBox">Now it&#x27;s your turn. Rate each hazard on the screen before and after the control, the same way we did with the hole. Then compare your answer with the trainer&#x27;s. If you&#x27;d like a refresher, you can go back over this module from the menu at any time.</div>
   </div>
 
   <div class="nav-row">
@@ -58,6 +59,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

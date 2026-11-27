@@ -14,16 +14,17 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 2: Evaluating Risk</div>
       <h2>Consequence + likelihood = risk rating</h2>
 <div class="ssh-flow">
-  <div><strong>Consequence</strong>What is the likely outcome of contact with, or exposure to, this hazard?</div>
-  <div class="op">+</div>
-  <div class="b"><strong>Likelihood</strong>How likely is it that this hazard or event will occur?</div>
-  <div class="op">=</div>
-  <div class="g"><strong>Risk rating</strong>The rating for your hazard or exposure</div>
+<div><strong data-cue="0.0">Consequence</strong>What is the likely outcome of contact with, or exposure to, this hazard?</div>
+<div class="op" data-cue="10.2">+</div>
+<div class="b" data-cue="10.2"><strong>Likelihood</strong>How likely is it that this hazard or event will occur?</div>
+<div class="op" data-cue="15.2">=</div>
+<div class="g" data-cue="15.2"><strong>Risk rating</strong>The rating for your hazard or exposure</div>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -42,7 +43,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">When evaluating risk we look at two things. Firstly the consequence: what is the likely outcome of contact or exposure to this hazard? We add to this the likelihood: what is the likelihood of this hazard or event occurring? This results in a risk rating for your hazard or exposure.</div>
+    <div class="transcript" id="transcriptBox">When we evaluate risk, we look at two things. First, the consequence: what is the likely outcome of contact with, or exposure to, this hazard? Then we add the likelihood: how likely is it that this hazard or event will occur? Together they give the risk rating for the hazard.</div>
   </div>
 
   <div class="nav-row">
@@ -56,6 +57,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

@@ -14,15 +14,16 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls · Monitoring</div>
       <h2>Proactive monitoring is preventive</h2>
 <div class="ssh-grid g-3">
-  <div class="ssh-card c-amber"><span class="ssh-icon">&#128269;</span><h4>Routine inspections</h4>of premises, plant and equipment by workers</div>
-  <div class="ssh-card c-navy"><span class="ssh-icon">&#129658;</span><h4>Health monitoring</h4>of workers, to prevent harm to their health</div>
-  <div class="ssh-card c-green"><span class="ssh-icon">&#128295;</span><h4>Planned inspection and maintenance</h4>schedules for key plant and equipment</div>
+<div class="ssh-card c-amber" data-cue="0.0"><span class="ssh-icon">🔍</span><h4>Routine inspections</h4>of premises, plant and equipment by workers</div>
+<div class="ssh-card c-navy" data-cue="7.8"><span class="ssh-icon">🩺</span><h4>Health monitoring</h4>of workers, to prevent harm to their health</div>
+<div class="ssh-card c-green" data-cue="12.8"><span class="ssh-icon">🔧</span><h4>Planned inspection and maintenance</h4>schedules for key plant and equipment</div>
 </div>
-<div class="ssh-callout">All of these happen <strong>before</strong> something goes wrong.</div>
+<div class="ssh-callout" data-cue="17.1">All of these happen <strong>before</strong> something goes wrong.</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -41,7 +42,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">So these are preventive in nature: routine inspections of premises, plant and equipment by workers; health monitoring of workers to ensure that any potential harm to their health is being prevented; planned inspection and maintenance schedules for key pieces of plant and equipment. These are all preventive measures before something goes wrong.</div>
+    <div class="transcript" id="transcriptBox">Proactive monitoring is preventive. It includes routine inspections of premises, plant and equipment by workers. Health monitoring of workers, to make sure harm to their health is being prevented. And planned inspection and maintenance schedules for key plant and equipment. These all happen before something goes wrong.</div>
   </div>
 
   <div class="nav-row">
@@ -55,6 +56,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

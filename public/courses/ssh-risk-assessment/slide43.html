@@ -14,18 +14,19 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls · Level 4</div>
       <h2>Administrative controls</h2>
-<p><span class="ssh-level-tag p4">Administrative controls</span> <span class="ssh-muted">Change the way people work</span></p>
-<p>Work methods and procedures that reduce exposure to a hazard, plus the information, training and instruction workers need to work safely.</p>
+<p data-cue="0.0"><span class="ssh-level-tag p4">Administrative controls</span> <span class="ssh-muted">Change the way people work</span></p>
+<p data-cue="5.2">Work methods and procedures that reduce exposure to a hazard, plus the information, training and instruction workers need to work safely.</p>
 <div class="ssh-grid g-4">
-  <div class="ssh-card">Job rotation to cut exposure time</div>
-  <div class="ssh-card">More safety signage</div>
-  <div class="ssh-card">Safe operating procedures for machinery</div>
-  <div class="ssh-card">Training and support for managers and workers</div>
+<div class="ssh-card" data-cue="15.8">Job rotation to cut exposure time</div>
+<div class="ssh-card" data-cue="20.8">More safety signage</div>
+<div class="ssh-card" data-cue="20.8">Safe operating procedures for machinery</div>
+<div class="ssh-card" data-cue="25.4">Training and support for managers and workers</div>
 </div>
-<div class="ssh-callout amber">Reasonably effective, but still a <strong>lower-level control</strong> because they <strong>rely on human behaviour</strong>.</div>
+<div class="ssh-callout amber" data-cue="28.8">Reasonably effective, but still a <strong>lower-level control</strong> because they <strong>rely on human behaviour</strong>.</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -44,7 +45,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Next in the hierarchy of controls that we should be using is administrative controls: improvements in the way we work. Administrative controls include work methods or procedures that are designed to reduce exposure to a hazard, as well as the information, training and instruction needed to ensure workers can work safely. For example, reducing the time workers are exposed to hazards, such as by job rotation, increasing safety signage, developing procedures on how to operate machinery safely, and providing training and support to managers and workers. Whilst reasonably effective, administrative controls are still considered a lower level control because they rely on human behaviour.</div>
+    <div class="transcript" id="transcriptBox">Next in the hierarchy are administrative controls: improving the way work is done. Administrative controls include work methods or procedures designed to reduce exposure to a hazard, along with the information, training and instruction workers need to work safely. For example: reducing the time workers are exposed to a hazard through job rotation, adding safety signage, writing procedures for operating machinery safely, and providing training and support for managers and workers. They&#x27;re reasonably effective, but administrative controls are still a lower-level control, because they rely on human behaviour.</div>
   </div>
 
   <div class="nav-row">
@@ -58,6 +59,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

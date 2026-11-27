@@ -14,15 +14,16 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls · Control measures</div>
       <h2>Summary of control measures</h2>
-<p class="ssh-quote">Once suitable controls are in place, they must be <strong>monitored</strong> to make sure they work and actually reduce the risk.</p>
+<p class="ssh-quote" data-cue="0.0">Once suitable controls are in place, they must be <strong>monitored</strong> to make sure they work and actually reduce the risk.</p>
 <div class="ssh-flow">
-  <div><strong>Choose</strong>using the hierarchy</div><div class="op">&#8594;</div>
-  <div class="b"><strong>Implement</strong>and record</div><div class="op">&#8594;</div>
-  <div class="g"><strong>Monitor</strong>Is the risk really reduced?</div>
+<div><strong data-cue="6.7">Choose</strong>using the hierarchy</div><div class="op" data-cue="6.7">→</div>
+<div class="b" data-cue="6.7"><strong>Implement</strong>and record</div><div class="op" data-cue="6.7">→</div>
+<div class="g" data-cue="6.7"><strong>Monitor</strong>Is the risk really reduced?</div>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -41,7 +42,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">So now that we&#x27;ve had a look at some control measures, we will have a look at how we must also monitor them, because once suitable control measures have been established, they must be monitored to ensure they are effective and provide a reduction in the risk to the worker.</div>
+    <div class="transcript" id="transcriptBox">Now that we&#x27;ve looked at some control measures, we need to monitor them too. Once suitable controls are in place, they must be monitored to make sure they&#x27;re effective and actually reduce the risk to the worker.</div>
   </div>
 
   <div class="nav-row">
@@ -55,6 +56,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

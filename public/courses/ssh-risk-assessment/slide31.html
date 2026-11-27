@@ -14,16 +14,17 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 2: Evaluating Risk · Exercise</div>
       <h2>Control measures exercise: no controls</h2>
 <div class="ssh-grid">
-  <figure class="ssh-figure"><img src="img/hole-excavation.jpg" alt="An open hole next to a working truck, with no fencing and nobody watching it"><figcaption>An open hole beside a working truck. Nobody is watching it and there is no fence.</figcaption></figure>
-  <div class="ssh-exercise" data-ex-c="4" data-ex-l="D" data-ex-note="The harm from falling in would be <strong>Major (4)</strong>. With nobody around and no fencing, a fall is <strong>Likely (D)</strong>, which gives a <strong>High</strong> rating. Something has to be done about it.">
-    <h4 style="margin:0;color:var(--ssh-navy)">Rate it yourself first</h4>
-    <p class="ssh-muted" style="margin:4px 0 0">If someone fell in the hole, how bad would it be? How likely is a fall?</p>
-  </div>
+<figure class="ssh-figure" data-cue="0.0"><img alt="An open hole next to a working truck, with no fencing and nobody watching it" src="img/hole-excavation.jpg"/><figcaption>An open hole beside a working truck. Nobody is watching it and there is no fence.</figcaption></figure>
+<div class="ssh-exercise" data-cue="7.8" data-ex-c="4" data-ex-l="D" data-ex-note="The harm from falling in would be &lt;strong&gt;Major (4)&lt;/strong&gt;. With nobody around and no fencing, a fall is &lt;strong&gt;Likely (D)&lt;/strong&gt;, which gives a &lt;strong&gt;High&lt;/strong&gt; rating. Something has to be done about it.">
+<h4 style="margin:0;color:var(--ssh-navy)">Rate it yourself first</h4>
+<p class="ssh-muted" style="margin:4px 0 0">If someone fell in the hole, how bad would it be? How likely is a fall?</p>
 </div>
+</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -42,7 +43,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Now let&#x27;s perform an exercise on control measures. Find the hazard in the picture. You will see there&#x27;s a hole in which the truck is working. What is the rating of harm if someone was to fall in the hole, from marginal to severe? For this example, let&#x27;s say it&#x27;s going to be major harm to a person that falls in that hole. What is the risk of someone falling in the hole? Is it rare to almost certain? With nobody around and no fencing, it is likely that someone could fall in this hole, which gives us a high rating. What does this mean? It means we need to do something about it.</div>
+    <div class="transcript" id="transcriptBox">Now let&#x27;s do an exercise on control measures. Find the hazard in the picture. There&#x27;s an open hole beside a working truck. If someone fell in the hole, how bad would the harm be, from marginal to severe? For this example, let&#x27;s say it would be major harm. And how likely is it that someone falls in, from rare to almost certain? With nobody watching and no fencing, a fall is likely. That gives us a high rating. What does that mean? It means we need to do something about it.</div>
   </div>
 
   <div class="nav-row">
@@ -56,6 +57,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

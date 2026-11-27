@@ -14,15 +14,16 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls</div>
       <h2>Understanding the hierarchy of controls</h2>
-<p class="ssh-lead">You've rated the risk. Now: <strong>which controls should you use, and in what order?</strong></p>
+<p class="ssh-lead" data-cue="0.0">You've rated the risk. Now: <strong>which controls should you use, and in what order?</strong></p>
 <div class="ssh-grid g-3 ssh-center">
-  <div class="ssh-card c-navy"><span class="ssh-icon">&#128290;</span><h4>The hierarchy</h4>Five levels of control, from most to least effective</div>
-  <div class="ssh-card c-blue"><span class="ssh-icon">&#128736;</span><h4>Example controls</h4>Barriers, ventilation, maintenance, training and more</div>
-  <div class="ssh-card c-green"><span class="ssh-icon">&#128269;</span><h4>Monitoring</h4>Proactive and reactive checks that controls are working</div>
+<div class="ssh-card c-navy" data-cue="0.0"><span class="ssh-icon">🔢</span><h4>The hierarchy</h4>Five levels of control, from most to least effective</div>
+<div class="ssh-card c-blue" data-cue="0.0"><span class="ssh-icon">🛠</span><h4>Example controls</h4>Barriers, ventilation, maintenance, training and more</div>
+<div class="ssh-card c-green" data-cue="0.0"><span class="ssh-icon">🔍</span><h4>Monitoring</h4>Proactive and reactive checks that controls are working</div>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -41,7 +42,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">For this presentation we&#x27;re going to be looking at understanding the hierarchy of controls, so that you can better understand how to apply it in your workplace.</div>
+    <div class="transcript" id="transcriptBox">In this module we look at the hierarchy of controls, so you can choose the right controls and apply them in your own workplace.</div>
   </div>
 
   <div class="nav-row">
@@ -55,6 +56,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

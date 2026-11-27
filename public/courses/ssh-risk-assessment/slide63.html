@@ -14,13 +14,14 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 4: Workplace Assessment · What to look for</div>
       <h2>The work environment</h2>
 <div class="ssh-grid g-60">
-  <div><p class="ssh-quote">Does the work environment let people work without risk to their own or others' health and safety?</p><ul class='ssh-list'><li>Is there space for unobstructed movement?</li><li>Is there adequate ventilation?</li><li>Is the lighting right for the task?</li><li>Is everybody safe from harm?</li></ul></div>
-  <div class="ssh-card c-green ssh-center"><span class="ssh-icon" style="font-size:54px">&#127970;</span></div>
+<div><p class="ssh-quote" data-cue="0.0">Does the work environment let people work without risk to their own or others' health and safety?</p><ul class="ssh-list"><li data-cue="9.1">Is there space for unobstructed movement?</li><li data-cue="13.5">Is there adequate ventilation?</li><li data-cue="13.5">Is the lighting right for the task?</li><li data-cue="16.6">Is everybody safe from harm?</li></ul></div>
+<div class="ssh-card c-green ssh-center" data-cue="16.6"><span class="ssh-icon" style="font-size:54px">🏢</span></div>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -39,7 +40,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">When completing an assessment, here are things to look out for in your workplace. Does the work environment enable workers to carry out work without risk to the health and safety of themselves and others? Does the space allow for unobstructed movement? Is there adequate ventilation and lighting for the task? Is everybody safe from being caused harm in the workplace?</div>
+    <div class="transcript" id="transcriptBox">When you carry out an assessment, here&#x27;s what to look out for in your workplace. Does the work environment let people work without risk to their own health and safety, and other people&#x27;s? Is there space to move around without obstruction? Is there enough ventilation and lighting for the task? Is everybody safe from harm?</div>
   </div>
 
   <div class="nav-row">
@@ -53,6 +54,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

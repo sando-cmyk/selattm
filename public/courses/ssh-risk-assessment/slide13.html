@@ -14,12 +14,13 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 1 · Lesson 1.2 · Key terms</div>
       <h2>Potential</h2>
-<p class="ssh-quote">Potential</p>
-<ul class="ssh-list"><li>Having or showing the capacity to develop into something in the future.</li></ul>
-<div class="ssh-callout blue">Ask yourself: <strong>“What could happen?”</strong></div>
+<p class="ssh-quote" data-cue="0.0">Potential</p>
+<ul class="ssh-list"><li data-cue="0.0">Having or showing the capacity to develop into something in the future.</li></ul>
+<div class="ssh-callout blue" data-cue="5.1">Ask yourself: <strong>“What could happen?”</strong></div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -38,7 +39,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Potential. Having or showing the capacity to develop into something in the future. What could happen?</div>
+    <div class="transcript" id="transcriptBox">Potential. Having or showing the capacity to develop into something in the future. In other words: what could happen?</div>
   </div>
 
   <div class="nav-row">
@@ -52,6 +53,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

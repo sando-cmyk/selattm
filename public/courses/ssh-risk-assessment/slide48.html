@@ -14,13 +14,14 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls · Control measures</div>
       <h2>Ventilation or extraction</h2>
 <div class="ssh-grid">
-  <div><p>Dusts, fumes, gases, vapours and mists, inside or outside, may need to be removed or dispersed using <strong>local exhaust ventilation (LEV)</strong>.</p><p>LEV units can be mobile or fixed.</p></div>
-  <figure class="ssh-figure"><img src="img/ventilation.jpg" alt="A worker cutting material, creating a cloud of dust"></figure>
+<div><p data-cue="0.0">Dusts, fumes, gases, vapours and mists, inside or outside, may need to be removed or dispersed using <strong>local exhaust ventilation (LEV)</strong>.</p><p data-cue="14.9">LEV units can be mobile or fixed.</p></div>
+<figure class="ssh-figure" data-cue="14.9"><img alt="A worker cutting material, creating a cloud of dust" src="img/ventilation.jpg"/></figure>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -39,7 +40,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Ventilation or extraction. As you can see from the image, we&#x27;re creating dust and fumes. The removal or dispersal of dusts, fumes, gases, vapours and mists, inside or outside, may need to be controlled by local exhaust ventilation, which may be mobile or fixed units, to ensure the worker is safe from this hazard.</div>
+    <div class="transcript" id="transcriptBox">Ventilation or extraction. As the picture shows, some work creates dust and fumes. Dusts, fumes, gases, vapours and mists, inside or outside, may need to be removed or dispersed using local exhaust ventilation, which can be mobile or fixed. That keeps the worker safe from the hazard.</div>
   </div>
 
   <div class="nav-row">
@@ -53,6 +54,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

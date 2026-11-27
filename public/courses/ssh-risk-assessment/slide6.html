@@ -14,16 +14,17 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 1 · Lesson 1.1 · Introduction</div>
       <h2>Who the duty covers</h2>
-<p>The PCBU's responsibility doesn't stop at its own workers. It covers <strong>anyone who may be affected</strong> by the work.</p>
+<p data-cue="0.0">The PCBU's responsibility doesn't stop at its own workers. It covers <strong>anyone who may be affected</strong> by the work.</p>
 <div class="ssh-grid g-4 ssh-center">
-  <div class="ssh-card c-navy"><span class="ssh-icon">&#128119;</span><h4>Workers</h4></div>
-  <div class="ssh-card c-blue"><span class="ssh-icon">&#129523;</span><h4>Visitors</h4></div>
-  <div class="ssh-card c-green"><span class="ssh-icon">&#128101;</span><h4>Others at the workplace</h4></div>
-  <div class="ssh-card c-amber"><span class="ssh-icon">&#128694;</span><h4>Members of the public</h4></div>
+<div class="ssh-card c-navy" data-cue="0.0"><span class="ssh-icon">👷</span><h4>Workers</h4></div>
+<div class="ssh-card c-blue" data-cue="4.5"><span class="ssh-icon">🧳</span><h4>Visitors</h4></div>
+<div class="ssh-card c-green" data-cue="7.1"><span class="ssh-icon">👥</span><h4>Others at the workplace</h4></div>
+<div class="ssh-card c-amber" data-cue="7.1"><span class="ssh-icon">🚶</span><h4>Members of the public</h4></div>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -42,7 +43,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">This responsibility extends from their duty to workers to the health and safety of visitors, others at the workplace and members of the public who may be affected by the PCBU&#x27;s work activities.</div>
+    <div class="transcript" id="transcriptBox">This responsibility extends beyond the PCBU&#x27;s duty to workers. It covers the health and safety of visitors, others at the workplace, and members of the public who may be affected by the work.</div>
   </div>
 
   <div class="nav-row">
@@ -56,6 +57,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

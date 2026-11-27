@@ -14,11 +14,12 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 1 · Lesson 1.2 · Key terms</div>
       <h2>Commonly used phrases and definitions</h2>
-<p class="ssh-lead">Like every health and safety topic, risk assessment has its own language. Here are the five terms you'll use most.</p>
-<div class="ssh-chips"><span class="ssh-chip">Hazard</span><span class="ssh-chip b">Risk</span><span class="ssh-chip g">Potential</span><span class="ssh-chip b">Likelihood</span><span class="ssh-chip">Harm</span></div>
+<p class="ssh-lead" data-cue="0.0">Like every health and safety topic, risk assessment has its own language. Here are the five terms you'll use most.</p>
+<div class="ssh-chips"><span class="ssh-chip" data-cue="5.4">Hazard</span><span class="ssh-chip b" data-cue="5.4">Risk</span><span class="ssh-chip g" data-cue="10.0">Potential</span><span class="ssh-chip b" data-cue="12.5">Likelihood</span><span class="ssh-chip" data-cue="12.5">Harm</span></div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -37,7 +38,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Welcome to the video that is going to look at some of the commonly used phrases and definitions. As with all health and safety topics, there are many commonly used words and phrases. We are going to look at the top five today.</div>
+    <div class="transcript" id="transcriptBox">In this lesson we&#x27;ll look at some commonly used terms. Like every health and safety topic, risk assessment has its own language. Here are the five you&#x27;ll use most: hazard, risk, potential, likelihood and harm.</div>
   </div>
 
   <div class="nav-row">
@@ -51,6 +52,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

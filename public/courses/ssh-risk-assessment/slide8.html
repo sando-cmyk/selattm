@@ -14,14 +14,15 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 1 · Lesson 1.1 · Introduction</div>
       <h2>Where to get help</h2>
 <div class="ssh-grid g-3">
-  <div class="ssh-card c-navy"><span class="ssh-icon">&#128214;</span><h4>Industry standards &amp; regulations</h4>A good place to start. They point you to best-practice standards.</div>
-  <div class="ssh-card c-blue"><span class="ssh-icon">&#128203;</span><h4>Codes of practice</h4>Practical guidance on meeting your duties for particular risks.</div>
-  <div class="ssh-card c-green"><span class="ssh-icon">&#128161;</span><h4>WorkSafe NZ advisory material</h4>Often gives good guidance on practical control measures for specific workplace risks.</div>
+<div class="ssh-card c-navy" data-cue="0.0"><span class="ssh-icon">📖</span><h4>Industry standards &amp; regulations</h4>A good place to start. They point you to best-practice standards.</div>
+<div class="ssh-card c-blue" data-cue="7.3"><span class="ssh-icon">📋</span><h4>Codes of practice</h4>Practical guidance on meeting your duties for particular risks.</div>
+<div class="ssh-card c-green" data-cue="7.3"><span class="ssh-icon">💡</span><h4>WorkSafe NZ advisory material</h4>Often gives good guidance on practical control measures for specific workplace risks.</div>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -40,7 +41,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Where do we get help? The industry standards and regulations are a good place to start, as these guide us to the best practice standards. We can go to codes of practice or advisory material produced by WorkSafe, as these offer good guidance on practical control measures for specific workplace risks.</div>
+    <div class="transcript" id="transcriptBox">Where do you get help? Industry standards and regulations are a good place to start, because they point you to best practice. Codes of practice, and advisory material from WorkSafe, also give good guidance on practical control measures for specific workplace risks.</div>
   </div>
 
   <div class="nav-row">
@@ -54,6 +55,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

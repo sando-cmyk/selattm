@@ -14,16 +14,17 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 2: Evaluating Risk · Exercise</div>
       <h2>Control measures exercise: add a spotter</h2>
 <div class="ssh-grid">
-  <figure class="ssh-figure"><img src="img/hole-excavation.jpg" alt="The same open hole, now with a person watching for pedestrians"><figcaption>Same hole, but now a spotter is watching for pedestrians.</figcaption></figure>
-  <div class="ssh-exercise" data-ex-c="4" data-ex-l="C" data-ex-note="A fall would hurt just as much, so it's still <strong>Major (4)</strong>. With someone watching, a fall is now only <strong>Possible (C)</strong>. The rating drops from High to <strong>Medium</strong>.">
-    <h4 style="margin:0;color:var(--ssh-navy)">What's the rating now?</h4>
-    <p class="ssh-muted" style="margin:4px 0 0">Has the consequence changed? Has the likelihood?</p>
-  </div>
+<figure class="ssh-figure" data-cue="0.0"><img alt="The same open hole, now with a person watching for pedestrians" src="img/hole-excavation.jpg"/><figcaption>Same hole, but now a spotter is watching for pedestrians.</figcaption></figure>
+<div class="ssh-exercise" data-cue="5.3" data-ex-c="4" data-ex-l="C" data-ex-note="A fall would hurt just as much, so it's still &lt;strong&gt;Major (4)&lt;/strong&gt;. With someone watching, a fall is now only &lt;strong&gt;Possible (C)&lt;/strong&gt;. The rating drops from High to &lt;strong&gt;Medium&lt;/strong&gt;.">
+<h4 style="margin:0;color:var(--ssh-navy)">What's the rating now?</h4>
+<p class="ssh-muted" style="margin:4px 0 0">Has the consequence changed? Has the likelihood?</p>
 </div>
+</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -42,7 +43,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Now, using the exact same hole, we decide that we are going to have someone there to watch pedestrians, i.e. a spotter. What would our score be now? What is the rating of harm if someone was to fall in the hole, marginal to severe? The harm is not going to change, so it&#x27;s still going to be major. Now, if we look at this as having someone watching so people don&#x27;t walk into the hole, it is now only possible. So we&#x27;ve reduced the risk from high to medium in this example.</div>
+    <div class="transcript" id="transcriptBox">Now take the exact same hole, but this time we put someone there to watch for pedestrians: a spotter. What&#x27;s the score now? If someone fell in, the harm wouldn&#x27;t change, so it&#x27;s still major. But with someone watching so people don&#x27;t walk into the hole, a fall is now only possible. So we&#x27;ve reduced the risk from high to medium.</div>
   </div>
 
   <div class="nav-row">
@@ -56,6 +57,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

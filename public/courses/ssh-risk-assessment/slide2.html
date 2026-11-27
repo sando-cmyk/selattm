@@ -14,15 +14,16 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 1 · Lesson 1.1 · Introduction</div>
       <h2>What is a risk assessment?</h2>
-<p class="ssh-quote">A risk assessment is a careful examination of <strong>what could cause harm</strong> to people, property or the environment.</p>
+<p class="ssh-quote" data-cue="0.0">A risk assessment is a careful examination of <strong>what could cause harm</strong> to people, property or the environment.</p>
 <div class="ssh-grid g-3 ssh-center">
-  <div class="ssh-card c-blue"><span class="ssh-icon">&#128101;</span><h4>People</h4>Workers, visitors and the public</div>
-  <div class="ssh-card c-navy"><span class="ssh-icon">&#127959;</span><h4>Property</h4>Plant, equipment, buildings and vehicles</div>
-  <div class="ssh-card c-green"><span class="ssh-icon">&#127807;</span><h4>Environment</h4>Land, water and air around the work</div>
+<div class="ssh-card c-blue" data-cue="3.1"><span class="ssh-icon">👥</span><h4>People</h4>Workers, visitors and the public</div>
+<div class="ssh-card c-navy" data-cue="3.1"><span class="ssh-icon">🏗</span><h4>Property</h4>Plant, equipment, buildings and vehicles</div>
+<div class="ssh-card c-green" data-cue="3.1"><span class="ssh-icon">🌿</span><h4>Environment</h4>Land, water and air around the work</div>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -41,7 +42,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">What is the meaning and purpose of a risk assessment? A risk assessment is an examination of what could cause harm to people, property or the environment.</div>
+    <div class="transcript" id="transcriptBox">What is the meaning and purpose of a risk assessment? A risk assessment is a careful examination of what could cause harm to people, property or the environment.</div>
   </div>
 
   <div class="nav-row">
@@ -55,6 +56,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

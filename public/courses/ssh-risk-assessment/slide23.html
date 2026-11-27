@@ -14,29 +14,48 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 1 · Lesson 1.3 · The process</div>
       <h2>When should a risk assessment be done?</h2>
-<p>Carry out the risk management process at different stages of business activity, including when:</p>
+<p data-cue="0.0">Carry out the risk management process at different stages of business activity, including when:</p>
 <div class="ssh-grid">
 <ul class="ssh-list">
-  <li>Starting a new business, or expanding or buying an existing one</li>
-  <li>Changing work practices, procedures or the work environment</li>
-  <li>Changing organisational structure or job roles</li>
-  <li>Introducing new workers, or workers return to the workplace</li>
-  <li>Buying new or used equipment, or using new chemicals or substances</li>
-  <li>Working with a new supplier, or a new client commissioning your services</li>
+<li data-cue="9.5">Starting a new business, or expanding or buying an existing one</li>
+<li data-cue="13.5">Changing work practices, procedures or the work environment</li>
+<li data-cue="17.8">Changing organisational structure or job roles</li>
+<li data-cue="20.1">Introducing new workers, or workers return to the workplace</li>
+<li data-cue="23.7">Buying new or used equipment, or using new chemicals or substances</li>
+<li data-cue="28.3">Working with a new supplier, or a new client commissioning your services</li>
 </ul>
 <ul class="ssh-list blue">
-  <li>Planning to improve productivity or reduce costs</li>
-  <li>New information about workplace risks becomes available</li>
-  <li>Responding to workplace incidents, even ones where nobody was hurt</li>
-  <li>Responding to concerns from workers, health and safety representatives or others</li>
-  <li>Health and safety regulations or the regulator require it for specific hazards</li>
+<li data-cue="30.9">Planning to improve productivity or reduce costs</li>
+<li data-cue="34.1">New information about workplace risks becomes available</li>
+<li data-cue="38.6">Responding to workplace incidents, even ones where nobody was hurt</li>
+<li data-cue="42.4">Responding to concerns from workers, health and safety representatives or others</li>
+<li data-cue="42.4">Health and safety regulations or the regulator require it for specific hazards</li>
 </ul>
 </div>
-<div class="ssh-callout">That's the end of Module 1. Select <strong>Next</strong> for the Module 1 check.</div>
+<div class="ssh-callout" data-cue="50.6">That's the end of Module 1. Select <strong>Next</strong> for the Module 1 check.</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
+  </div>
+
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/slide23.mp3" preload="auto" autoplay></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+      <label>Speed:
+        <select id="speedSelect">
+          <option value="0.85">Slow</option>
+          <option value="1" selected>Normal</option>
+          <option value="1.25">Fast</option>
+        </select>
+      </label>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">A risk assessment isn&#x27;t something you do once and file away. Carry out the process whenever something changes, or whenever you learn something new about the risks. That includes starting, expanding or buying a business. Changing work practices, procedures or the work environment. Changing your structure or job roles. Bringing in new workers, or welcoming workers back. Buying new or used equipment, or using new chemicals or substances. Working with a new supplier or client. And planning to lift productivity or cut costs. It also includes when new information about workplace risks comes to light. After any incident, even one where nobody was hurt. When workers or health and safety representatives raise a concern. And whenever regulations, or the regulator, require it. That&#x27;s the end of Module 1. Select Next for the Module 1 check.</div>
   </div>
 
   <div class="nav-row">
@@ -50,6 +69,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

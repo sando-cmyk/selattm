@@ -14,13 +14,14 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls · Control measures</div>
       <h2>Physical barriers</h2>
 <div class="ssh-grid">
-  <div><p>Isolate the hazard from the user with a <strong>physical barrier</strong> such as a guard or gate.</p><p>It stops the worker from reaching the hazard at all.</p></div>
-  <figure class="ssh-figure"><img src="img/physical-barrier.jpg" alt="Yellow steel safety barriers in a warehouse"></figure>
+<div><p data-cue="0.0">Isolate the hazard from the user with a <strong>physical barrier</strong> such as a guard or gate.</p><p data-cue="9.3">It stops the worker from reaching the hazard at all.</p></div>
+<figure class="ssh-figure" data-cue="9.3"><img alt="Yellow steel safety barriers in a warehouse" src="img/physical-barrier.jpg"/></figure>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -39,7 +40,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">So now let&#x27;s have a look at those controls. Here in the picture you&#x27;ll see a physical barrier. Isolating the hazard from the user may be performed by a physical barrier such as a guard or gate. This stops the user or worker from gaining access to the hazard.</div>
+    <div class="transcript" id="transcriptBox">First, physical barriers, like the one in the picture. A physical barrier, such as a guard or a gate, isolates the hazard from the user. It stops the worker from reaching the hazard at all.</div>
   </div>
 
   <div class="nav-row">
@@ -53,6 +54,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

@@ -14,16 +14,17 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls · Level 1</div>
       <h2>Elimination</h2>
-<p><span class="ssh-level-tag p1">Elimination</span> <span class="ssh-muted">Physically remove the hazard</span></p>
-<p class="ssh-lead">Remove the hazard from the workplace altogether. Redesign the job, or remove the substance, so the risk to the worker is gone.</p>
+<p data-cue="0.0"><span class="ssh-level-tag p1">Elimination</span> <span class="ssh-muted">Physically remove the hazard</span></p>
+<p class="ssh-lead" data-cue="2.5">Remove the hazard from the workplace altogether. Redesign the job, or remove the substance, so the risk to the worker is gone.</p>
 <div class="ssh-grid g-3">
-  <div class="ssh-card c-blue">Removing a trip hazard</div>
-  <div class="ssh-card c-blue">Disposing of unwanted chemicals or substances</div>
-  <div class="ssh-card c-blue">Not working alone in an isolated or remote area</div>
+<div class="ssh-card c-blue" data-cue="2.5">Removing a trip hazard</div>
+<div class="ssh-card c-blue" data-cue="17.6">Disposing of unwanted chemicals or substances</div>
+<div class="ssh-card c-blue" data-cue="20.7">Not working alone in an isolated or remote area</div>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -42,7 +43,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Now let&#x27;s look at each in more detail. The first one we will look at is elimination. Eliminate is to remove the hazard from the workplace. So we need to redesign the job or substitute the substance so that the hazard is removed or eliminated, and it is no longer a risk for the worker. For example, this can be as simple as removing a trip hazard, disposing of unwanted chemicals or substances, or not working in an isolated or remote area by yourself.</div>
+    <div class="transcript" id="transcriptBox">Let&#x27;s look at each level in more detail, starting with elimination. To eliminate a hazard is to remove it from the workplace altogether. Redesign the job, or remove the substance, so the hazard is gone and there&#x27;s no longer a risk to the worker. It can be as simple as removing a trip hazard, disposing of unwanted chemicals or substances, or not working alone in an isolated or remote area.</div>
   </div>
 
   <div class="nav-row">
@@ -56,6 +57,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

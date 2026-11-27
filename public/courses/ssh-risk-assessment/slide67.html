@@ -14,13 +14,14 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 4: Workplace Assessment · What to look for</div>
       <h2>Changes in the workplace</h2>
 <div class="ssh-grid g-60">
-  <div><p class="ssh-quote">Have any changes in the workplace affected people's health and safety?</p><div class='ssh-callout amber'>Things are always changing. As you saw in earlier modules, <strong>monitor, adjust and record</strong>.</div></div>
-  <div class="ssh-card c-green ssh-center"><span class="ssh-icon" style="font-size:54px">&#128260;</span></div>
+<div><p class="ssh-quote" data-cue="0.0">Have any changes in the workplace affected people's health and safety?</p><div class="ssh-callout amber" data-cue="3.9">Things are always changing. As you saw in earlier modules, <strong>monitor, adjust and record</strong>.</div></div>
+<div class="ssh-card c-green ssh-center" data-cue="3.9"><span class="ssh-icon" style="font-size:54px">🔄</span></div>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -39,7 +40,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Have any changes occurred in the workplace which may affect the health and safety of people? Things are always changing, and as we&#x27;ve seen in previous presentations, we need to monitor and adjust and make sure this is recorded.</div>
+    <div class="transcript" id="transcriptBox">Have any changes in the workplace affected people&#x27;s health and safety? Things are always changing. As you saw in earlier modules, keep monitoring, adjust your controls, and make sure it&#x27;s recorded.</div>
   </div>
 
   <div class="nav-row">
@@ -53,6 +54,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

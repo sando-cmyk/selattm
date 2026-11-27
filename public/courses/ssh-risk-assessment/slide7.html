@@ -14,20 +14,21 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 1 · Lesson 1.1 · Introduction</div>
       <h2>What does ‘reasonably practicable’ mean?</h2>
 <div class="ssh-grid">
-  <div>
-    <p>“Reasonably practicable” is a balancing scale between the <strong>risk</strong> and the <strong>reward</strong>.</p>
-    <p>Weigh up every relevant matter and aim for the <strong>highest level of protection</strong> that is both possible and reasonable in the circumstances.</p>
-    <div class="ssh-scale"><div class="pan l"><span>Risk</span></div><div class="beam"></div><div class="pan r"><span>Reward / benefit</span></div></div>
-  </div>
-  <div>
-    <button type="button" class="ssh-reveal" aria-expanded="false"><span class="q">Can cost be a reason not to use a control?</span><span class="hint">Tap to reveal</span>
-      <span class="a">Only as a last consideration. Cost is weighed <strong>after</strong> everything else about the control has been evaluated, and it can only rule a control out when it is <strong>grossly disproportionate</strong> to the risk and the benefit gained.</span></button>
-  </div>
+<div>
+<p data-cue="0.0">“Reasonably practicable” is a balancing scale between the <strong>risk</strong> and the <strong>reward</strong>.</p>
+<p data-cue="9.5">Weigh up every relevant matter and aim for the <strong>highest level of protection</strong> that is both possible and reasonable in the circumstances.</p>
+<div class="ssh-scale" data-cue="22.2"><div class="pan l"><span>Risk</span></div><div class="beam"></div><div class="pan r"><span>Reward / benefit</span></div></div>
 </div>
+<div>
+<button aria-expanded="false" class="ssh-reveal" data-cue="22.2" type="button"><span class="q">Can cost be a reason not to use a control?</span><span class="hint">Tap to reveal</span>
+<span class="a">Only as a last consideration. Cost is weighed <strong>after</strong> everything else about the control has been evaluated, and it can only rule a control out when it is <strong>grossly disproportionate</strong> to the risk and the benefit gained.</span></button>
+</div>
+</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -46,7 +47,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">What does reasonably practicable mean? The term can be described as a balancing scale between the risk versus the reward. All of the relevant matters must be taken into account and a balance achieved that will provide the highest level of protection that is both possible and reasonable under the circumstances. Whilst cost can be a consideration, it can only be considered after all other aspects of implementing the control measures are evaluated. In addition, cost can only be used as a reason not to use a control measure when it is grossly disproportionate to the risk and the benefit gained.</div>
+    <div class="transcript" id="transcriptBox">What does reasonably practicable mean? Think of it as a balancing scale between the risk and the reward. All the relevant matters must be taken into account, and a balance struck that gives the highest level of protection that is both possible and reasonable in the circumstances. Cost can be a consideration, but only after every other aspect of the control measure has been evaluated. And cost can only be a reason not to use a control when it is grossly disproportionate to the risk and the benefit gained.</div>
   </div>
 
   <div class="nav-row">
@@ -60,6 +61,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

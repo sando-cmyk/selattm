@@ -14,20 +14,21 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls</div>
       <h2>The hierarchy of controls</h2>
-<div data-ssh-pyramid>
-  <div class="ssh-pyramid">
-    <button type="button" class="p1" data-info="Physically remove the hazard. Redesign the job, or remove the substance, so the hazard is gone. Most effective.">Elimination</button>
-    <button type="button" class="p2" data-info="Replace the hazard with a less hazardous condition, practice or process.">Substitution</button>
-    <button type="button" class="p3" data-info="Isolate people from the hazard with a physical change, such as guarding, extraction or remote controls.">Engineering controls</button>
-    <button type="button" class="p4" data-info="Change the way people work: procedures, training, signage, job rotation. These rely on human behaviour.">Administrative controls</button>
-    <button type="button" class="p5" data-info="Protect the worker with personal protective equipment. Least effective, so use it for whatever risk remains.">PPE</button>
-  </div>
-  <div class="ssh-effect"><span>&#9650; Most effective</span><span>Least effective &#9660;</span></div>
-  <div class="ssh-pyr-out ssh-card" style="margin-top:10px" aria-live="polite"><span class="ssh-muted">Tap a level to see what it means.</span></div>
+<div data-ssh-pyramid="">
+<div class="ssh-pyramid">
+<button class="p1" data-cue="0.0" data-info="Physically remove the hazard. Redesign the job, or remove the substance, so the hazard is gone. Most effective." type="button">Elimination</button>
+<button class="p2" data-cue="3.7" data-info="Replace the hazard with a less hazardous condition, practice or process." type="button">Substitution</button>
+<button class="p3" data-cue="6.2" data-info="Isolate people from the hazard with a physical change, such as guarding, extraction or remote controls." type="button">Engineering controls</button>
+<button class="p4" data-cue="6.2" data-info="Change the way people work: procedures, training, signage, job rotation. These rely on human behaviour." type="button">Administrative controls</button>
+<button class="p5" data-cue="9.8" data-info="Protect the worker with personal protective equipment. Least effective, so use it for whatever risk remains." type="button">PPE</button>
 </div>
+<div class="ssh-effect" data-cue="11.9"><span>▲ Most effective</span><span>Least effective ▼</span></div>
+<div aria-live="polite" class="ssh-pyr-out ssh-card" data-cue="11.9" style="margin-top:10px"><span class="ssh-muted">Tap a level to see what it means.</span></div>
+</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -46,7 +47,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">So here is the table that you most commonly see showing us the hierarchy of controls. It shows us elimination, substitution, engineering controls, administrative controls, and last, as we just said, PPE, working from the most effective control for keeping people safe to the least effective control.</div>
+    <div class="transcript" id="transcriptBox">Here&#x27;s the hierarchy of controls as you&#x27;ll most often see it. Elimination, substitution, engineering controls, administrative controls and, last of all, PPE. It runs from the most effective way of keeping people safe at the top, to the least effective at the bottom.</div>
   </div>
 
   <div class="nav-row">
@@ -60,6 +61,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

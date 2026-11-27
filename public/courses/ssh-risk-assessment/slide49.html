@@ -14,13 +14,14 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls · Control measures</div>
       <h2>Safety devices</h2>
 <div class="ssh-grid">
-  <div><p>Emergency controls and detection systems that warn workers of an imminent hazard, for example:</p><div class='ssh-chips'><span class='ssh-chip b'>Safety interlocks</span><span class='ssh-chip b'>Safety trips</span><span class='ssh-chip b'>Temperature alarms</span><span class='ssh-chip b'>Exposure level alarms</span><span class='ssh-chip b'>Fire or gas alarms</span><span class='ssh-chip b'>Pressure sensors</span><span class='ssh-chip b'>Motion detectors</span></div></div>
-  <figure class="ssh-figure"><img src="img/safety-devices.jpg" alt="Emergency stop buttons and control panel switches"></figure>
+<div><p data-cue="0.0">Emergency controls and detection systems that warn workers of an imminent hazard, for example:</p><div class="ssh-chips"><span class="ssh-chip b" data-cue="5.5">Safety interlocks</span><span class="ssh-chip b" data-cue="5.5">Safety trips</span><span class="ssh-chip b" data-cue="8.3">Temperature alarms</span><span class="ssh-chip b" data-cue="8.3">Exposure level alarms</span><span class="ssh-chip b" data-cue="11.9">Fire or gas alarms</span><span class="ssh-chip b" data-cue="11.9">Pressure sensors</span><span class="ssh-chip b" data-cue="11.9">Motion detectors</span></div></div>
+<figure class="ssh-figure" data-cue="11.9"><img alt="Emergency stop buttons and control panel switches" src="img/safety-devices.jpg"/></figure>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -39,7 +40,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Safety devices are another control measure: emergency controls or detection systems such as safety interlocks, safety trips, over- or under-temperature alarms, exposure level alarms, fire or gas alarms, pressure sensors or motion detectors. These are all safety devices that will warn the worker of an imminent hazard that has been introduced by the task.</div>
+    <div class="transcript" id="transcriptBox">Safety devices are another control. These are emergency controls or detection systems, such as safety interlocks, safety trips, over- or under-temperature alarms, exposure level alarms, fire or gas alarms, pressure sensors and motion detectors. They all warn the worker of an imminent hazard created by the task.</div>
   </div>
 
   <div class="nav-row">
@@ -53,6 +54,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

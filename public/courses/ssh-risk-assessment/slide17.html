@@ -14,25 +14,26 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 1 · Lesson 1.3 · Step 1</div>
       <h2>Step 1: Identify the hazards</h2>
 <div class="ssh-grid">
-  <div>
-    <p>Review the activity and identify anything that could cause harm. Hazards usually come from these aspects of work, and how they interact:</p>
-    <ul class="ssh-list"><li>The physical work environment</li><li>Equipment, materials, chemicals and substances used</li><li>Work tasks and how they are performed</li><li>Work design and management</li></ul>
-  </div>
-  <div>
-    <h3 style="margin-top:0">Watch for uncontrolled energy</h3>
-    <div class="ssh-grid" style="gap:8px">
-      <button type="button" class="ssh-reveal"><span class="q">Gravitational</span><span class="hint">Example?</span><span class="a">An object that could fall from a height.</span></button>
-      <button type="button" class="ssh-reveal"><span class="q">Chemical</span><span class="hint">Example?</span><span class="a">A runaway chemical reaction.</span></button>
-      <button type="button" class="ssh-reveal"><span class="q">Pressure / heat</span><span class="hint">Example?</span><span class="a">Release of compressed gas or steam.</span></button>
-      <button type="button" class="ssh-reveal"><span class="q">Kinetic</span><span class="hint">Example?</span><span class="a">Hair or clothing caught in rotating equipment.</span></button>
-      <button type="button" class="ssh-reveal"><span class="q">Electrical</span><span class="hint">Example?</span><span class="a">Contact with the electrodes of a battery or capacitor.</span></button>
-    </div>
-  </div>
+<div>
+<p data-cue="0.0">Review the activity and identify anything that could cause harm. Hazards usually come from these aspects of work, and how they interact:</p>
+<ul class="ssh-list"><li data-cue="11.7">The physical work environment</li><li data-cue="15.0">Equipment, materials, chemicals and substances used</li><li data-cue="19.0">Work tasks and how they are performed</li><li data-cue="21.1">Work design and management</li></ul>
 </div>
+<div>
+<h3 data-cue="21.1" style="margin-top:0">Watch for uncontrolled energy</h3>
+<div class="ssh-grid" style="gap:8px">
+<button class="ssh-reveal" data-cue="28.3" type="button"><span class="q">Gravitational</span><span class="hint">Example?</span><span class="a">An object that could fall from a height.</span></button>
+<button class="ssh-reveal" data-cue="33.9" type="button"><span class="q">Chemical</span><span class="hint">Example?</span><span class="a">A runaway chemical reaction.</span></button>
+<button class="ssh-reveal" data-cue="36.0" type="button"><span class="q">Pressure / heat</span><span class="hint">Example?</span><span class="a">Release of compressed gas or steam.</span></button>
+<button class="ssh-reveal" data-cue="42.4" type="button"><span class="q">Kinetic</span><span class="hint">Example?</span><span class="a">Hair or clothing caught in rotating equipment.</span></button>
+<button class="ssh-reveal" data-cue="45.3" type="button"><span class="q">Electrical</span><span class="hint">Example?</span><span class="a">Contact with the electrodes of a battery or capacitor.</span></button>
+</div>
+</div>
+</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -51,7 +52,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Step one. Identify the hazards and decide who might be harmed and how. Identify the hazards: review the activity to be performed and identify any hazards which may pose a threat, or what could cause harm. Hazards generally arise from the following aspects of work and their interaction: the physical work environment; equipment, materials, chemicals and substances used; work tasks and how they are performed; work design and management. Workplace hazards also include practices or conditions that release uncontrolled energy, like: an object that could fall from a height (potential or gravitational energy); a runaway chemical reaction (chemical energy); the release of compressed gas or steam (pressure; high temperature); entanglement of hair or clothing in rotating equipment (kinetic energy); contact with the electrodes of a battery or capacitor (electrical energy).</div>
+    <div class="transcript" id="transcriptBox">Step one: identify the hazards, and decide who might be harmed and how. Review the activity and identify anything that could cause harm. Hazards usually come from these aspects of work, and how they interact: the physical work environment; the equipment, materials, chemicals and substances used; the work tasks and how they&#x27;re done; and work design and management. Workplace hazards also include practices or conditions that release uncontrolled energy. For example: an object that could fall from a height, which is gravitational energy. A runaway chemical reaction, which is chemical energy. The release of compressed gas or steam, which is pressure and high temperature. Hair or clothing caught in rotating equipment, which is kinetic energy. And contact with the electrodes of a battery or capacitor, which is electrical energy.</div>
   </div>
 
   <div class="nav-row">
@@ -65,6 +66,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

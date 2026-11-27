@@ -14,13 +14,14 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls · Control measures</div>
       <h2>Housekeeping</h2>
 <div class="ssh-grid">
-  <div><ul class='ssh-list'><li>Keep walkways <strong>clear and unobstructed</strong> at all times.</li><li>Remove waste from site regularly.</li><li>Remove slip, trip and fall hazards, such as electrical leads across walkways.</li></ul><div class='ssh-callout'>Good housekeeping reduces the risk.</div></div>
-  <figure class="ssh-figure"><img src="img/housekeeping.jpg" alt="A dog lying among scattered stuffing from a torn toy"></figure>
+<div><ul class="ssh-list"><li data-cue="0.0">Keep walkways <strong>clear and unobstructed</strong> at all times.</li><li data-cue="5.3">Remove waste from site regularly.</li><li data-cue="10.5">Remove slip, trip and fall hazards, such as electrical leads across walkways.</li></ul><div class="ssh-callout" data-cue="14.5">Good housekeeping reduces the risk.</div></div>
+<figure class="ssh-figure" data-cue="14.5"><img alt="A dog lying among scattered stuffing from a torn toy" src="img/housekeeping.jpg"/></figure>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -39,7 +40,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Housekeeping as a control measure. Walkways should be kept clear and unobstructed at all times. Waste should be removed from the site regularly, and hazards that present risks of slips, trips or falls, such as electrical leads across walkways, should be removed. Good housekeeping reduces the risk.</div>
+    <div class="transcript" id="transcriptBox">Housekeeping as a control. Keep walkways clear and unobstructed at all times. Remove waste from site regularly. And remove anything that creates a risk of slips, trips or falls, such as electrical leads across walkways. Good housekeeping reduces the risk.</div>
   </div>
 
   <div class="nav-row">
@@ -53,6 +54,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

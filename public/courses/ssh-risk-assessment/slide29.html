@@ -14,20 +14,21 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 2: Evaluating Risk</div>
       <h2>Reading the matrix</h2>
 <div class="ssh-grid g-60">
-  <div data-ssh-matrix="calc" data-highlight="5A,1E"></div>
-  <div>
-    <p>Two very different hazards can land on the same rating:</p>
-    <ul class="ssh-list blue">
-      <li><strong>Severe × Rare = Medium.</strong> It rarely happens, but the outcome is so serious that you still need to think about controls.</li>
-      <li><strong>Marginal × Almost Certain = Medium.</strong> A minor outcome that happens all the time also needs to come down into the low range.</li>
-    </ul>
-    <p class="ssh-muted">Try it: tap any cell to see its rating and what it means.</p>
-  </div>
+<div data-cue="0.0" data-highlight="5A,1E" data-ssh-matrix="calc"></div>
+<div>
+<p data-cue="5.0">Two very different hazards can land on the same rating:</p>
+<ul class="ssh-list blue">
+<li data-cue="5.0"><strong>Severe × Rare = Medium.</strong> It rarely happens, but the outcome is so serious that you still need to think about controls.</li>
+<li data-cue="9.1"><strong>Marginal × Almost Certain = Medium.</strong> A minor outcome that happens all the time also needs to come down into the low range.</li>
+</ul>
+<p class="ssh-muted" data-cue="9.1">Try it: tap any cell to see its rating and what it means.</p>
 </div>
+</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -46,7 +47,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">So let&#x27;s look at the table again. You&#x27;ll see that a severe outcome, even though it may rarely occur, has a medium risk, so we should be thinking about what our control is. But if something is marginal and it almost certainly will happen, it is also a medium risk, and we need to get those into the low range.</div>
+    <div class="transcript" id="transcriptBox">Let&#x27;s look at the table again. A severe outcome, even if it rarely occurs, is still a medium risk, so you should be thinking about your controls. And something marginal that is almost certain to happen is also a medium risk. Both need to come down into the low range.</div>
   </div>
 
   <div class="nav-row">
@@ -60,6 +61,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

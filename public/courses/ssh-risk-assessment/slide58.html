@@ -14,11 +14,12 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls · Monitoring</div>
       <h2>Proactive monitoring</h2>
-<p class="ssh-quote">Proactive monitoring checks the <strong>design, development, installation and operation</strong> of your health and safety management arrangements.</p>
-<p class="ssh-muted">In other words: are your systems set up properly and working <em>before</em> anything goes wrong?</p>
+<p class="ssh-quote" data-cue="0.0">Proactive monitoring checks the <strong>design, development, installation and operation</strong> of your health and safety management arrangements.</p>
+<p class="ssh-muted" data-cue="0.0">In other words: are your systems set up properly and working <em>before</em> anything goes wrong?</p>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -37,7 +38,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Proactive monitoring. Proactive monitoring is the monitoring of the design, development, installation and operation of management arrangements. Let&#x27;s have a look at what that means and some ideas.</div>
+    <div class="transcript" id="transcriptBox">Proactive monitoring. This is monitoring the design, development, installation and operation of your health and safety arrangements. Let&#x27;s look at what that means in practice.</div>
   </div>
 
   <div class="nav-row">
@@ -51,6 +52,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

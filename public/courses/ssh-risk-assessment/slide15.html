@@ -14,20 +14,21 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 1 · Lesson 1.2 · Key terms</div>
       <h2>Harm</h2>
 <div class="ssh-grid"><div>
-<p class="ssh-quote">Harm</p>
-<ul class="ssh-list"><li>Physical or other injury, or damage to a person's health.</li></ul>
+<p class="ssh-quote" data-cue="0.0">Harm</p>
+<ul class="ssh-list"><li data-cue="0.0">Physical or other injury, or damage to a person's health.</li></ul>
 </div><div>
-<h3 style="margin-top:0">Quick recap: tap each term</h3>
+<h3 data-cue="0.0" style="margin-top:0">Quick recap: tap each term</h3>
 <div class="ssh-grid" style="gap:8px">
-<button type="button" class="ssh-reveal"><span class="q">Hazard</span><span class="hint">Tap</span><span class="a">A danger, or potential source of danger, that could cause injury or illness.</span></button>
-<button type="button" class="ssh-reveal"><span class="q">Risk</span><span class="hint">Tap</span><span class="a">Exposure to a hazard, and the possibility that something unwelcome will happen.</span></button>
-<button type="button" class="ssh-reveal"><span class="q">Potential</span><span class="hint">Tap</span><span class="a">The capacity to develop into something in the future. What could happen?</span></button>
-<button type="button" class="ssh-reveal"><span class="q">Likelihood</span><span class="hint">Tap</span><span class="a">The chance that something will happen.</span></button>
+<button class="ssh-reveal" data-cue="0.0" type="button"><span class="q">Hazard</span><span class="hint">Tap</span><span class="a">A danger, or potential source of danger, that could cause injury or illness.</span></button>
+<button class="ssh-reveal" data-cue="0.0" type="button"><span class="q">Risk</span><span class="hint">Tap</span><span class="a">Exposure to a hazard, and the possibility that something unwelcome will happen.</span></button>
+<button class="ssh-reveal" data-cue="0.0" type="button"><span class="q">Potential</span><span class="hint">Tap</span><span class="a">The capacity to develop into something in the future. What could happen?</span></button>
+<button class="ssh-reveal" data-cue="0.0" type="button"><span class="q">Likelihood</span><span class="hint">Tap</span><span class="a">The chance that something will happen.</span></button>
 </div></div></div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -46,7 +47,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Harm. Physical or other injury or damage to one&#x27;s health.</div>
+    <div class="transcript" id="transcriptBox">Harm. Physical or other injury, or damage to a person&#x27;s health.</div>
   </div>
 
   <div class="nav-row">
@@ -60,6 +61,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

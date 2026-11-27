@@ -14,13 +14,14 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 1 · Lesson 1.2 · Key terms</div>
       <h2>Hazard</h2>
 <div class="ssh-grid g-60"><div>
-<p class="ssh-quote">Hazard</p>
-<ul class="ssh-list"><li>A danger.</li><li>A potential source of danger.</li><li>Something that could cause a risk of injury or illness to somebody.</li></ul>
-</div><div class="ssh-card c-amber"><h4>Example</h4>An open excavation beside a footpath is a hazard. It's a source of danger whether or not anyone is near it.</div></div>
+<p class="ssh-quote" data-cue="0.0">Hazard</p>
+<ul class="ssh-list"><li data-cue="0.0">A danger.</li><li data-cue="0.0">A potential source of danger.</li><li data-cue="4.1">Something that could cause a risk of injury or illness to somebody.</li></ul>
+</div><div class="ssh-card c-amber" data-cue="4.1"><h4>Example</h4>An open excavation beside a footpath is a hazard. It's a source of danger whether or not anyone is near it.</div></div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -39,7 +40,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Hazard. A danger. A potential source of danger. A hazard that could cause a risk of injury or illness to somebody.</div>
+    <div class="transcript" id="transcriptBox">Hazard. A danger. A potential source of danger. Something that could cause a risk of injury or illness to somebody.</div>
   </div>
 
   <div class="nav-row">
@@ -53,6 +54,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

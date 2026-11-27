@@ -14,20 +14,21 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 2: Evaluating Risk</div>
       <h2>Preventive and protective measures</h2>
 <div class="ssh-grid">
-  <div>
-    <p>All PCBUs must make sure <strong>preventive and protective measures</strong> are in place to reduce the risk from any hazard.</p>
-    <p>Once the risk has been eliminated, or any <strong>residual risk</strong> has been evaluated and controlled, the work can start.</p>
-    <div class="ssh-callout amber"><strong>Reassess every time the hazard or task changes</strong> to make sure the controls are still right.</div>
-  </div>
-  <div class="ssh-grid" style="gap:10px">
-    <figure class="ssh-figure"><img src="img/umbrella-calm.jpg" alt="People sheltering under umbrellas in light rain"><figcaption>Light rain: an umbrella works.</figcaption></figure>
-    <figure class="ssh-figure"><img src="img/umbrella-wind.jpg" alt="A person struggling with an umbrella in strong wind and rain"><figcaption>Wind and sideways rain: the same control no longer works.</figcaption></figure>
-  </div>
+<div>
+<p data-cue="0.0">All PCBUs must make sure <strong>preventive and protective measures</strong> are in place to reduce the risk from any hazard.</p>
+<p data-cue="13.4">Once the risk has been eliminated, or any <strong>residual risk</strong> has been evaluated and controlled, the work can start.</p>
+<div class="ssh-callout amber" data-cue="21.6"><strong>Reassess every time the hazard or task changes</strong> to make sure the controls are still right.</div>
 </div>
+<div class="ssh-grid" style="gap:10px">
+<figure class="ssh-figure" data-cue="29.6"><img alt="People sheltering under umbrellas in light rain" src="img/umbrella-calm.jpg"/><figcaption>Light rain: an umbrella works.</figcaption></figure>
+<figure class="ssh-figure" data-cue="33.5"><img alt="A person struggling with an umbrella in strong wind and rain" src="img/umbrella-wind.jpg"/><figcaption>Wind and sideways rain: the same control no longer works.</figcaption></figure>
+</div>
+</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -46,7 +47,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Preventive and protective measures when managing risk in the workplace. All PCBUs must ensure preventive and protective measures are implemented to reduce the risk of any hazards, so we must make sure there&#x27;s something to prevent it or protect people from the hazards. After either eliminating the risk altogether, i.e. stopping it, or evaluating any residual risk, like putting an umbrella up to stop the water, the work can commence. But remember, you need to assess the risk every time the hazard or task changes to make sure the control measures are still correct. For example, if the weather is nice an umbrella might be the right control, but if the wind picks up and the rain comes in sideways, that control may no longer be the correct one.</div>
+    <div class="transcript" id="transcriptBox">Preventive and protective measures. All PCBUs must make sure preventive and protective measures are in place to reduce the risk from any hazard. There must be something that prevents the harm, or protects people from the hazard. Once the risk has been eliminated, or any remaining risk has been evaluated and controlled, like putting up an umbrella to keep off the rain, the work can start. But remember to reassess the risk every time the hazard or the task changes, to make sure the controls are still right. If the weather is fine, an umbrella might be the right control. But if the wind picks up and the rain comes in sideways, that control may no longer work.</div>
   </div>
 
   <div class="nav-row">
@@ -60,6 +61,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

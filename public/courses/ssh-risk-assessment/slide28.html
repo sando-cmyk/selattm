@@ -14,14 +14,15 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 2: Evaluating Risk</div>
       <h2>What the ratings mean</h2>
 <div class="ssh-grid g-3 ssh-meaning">
-  <div class="L"><h4>Low risk</h4>No additional controls needed unless they cost very little in time, money and effort. Further action is low priority, but keep it under periodic review so it doesn't escalate to medium.</div>
-  <div class="M"><h4>Medium risk</h4>Look at whether the risk can be lowered, and make a substantial effort to reduce it as soon as possible, within a defined time. Consider interim control measures.</div>
-  <div class="H"><h4>High risk</h4>Needs immediate attention because it is an immediate risk to life or limb. Controls must improve substantially to eliminate or reduce the risk. <strong>Halt the work until controls are in place.</strong></div>
+<div class="L" data-cue="0.0"><h4>Low risk</h4>No additional controls needed unless they cost very little in time, money and effort. Further action is low priority, but keep it under periodic review so it doesn't escalate to medium.</div>
+<div class="M" data-cue="19.6"><h4>Medium risk</h4>Look at whether the risk can be lowered, and make a substantial effort to reduce it as soon as possible, within a defined time. Consider interim control measures.</div>
+<div class="H" data-cue="28.9"><h4>High risk</h4>Needs immediate attention because it is an immediate risk to life or limb. Controls must improve substantially to eliminate or reduce the risk. <strong>Halt the work until controls are in place.</strong></div>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -40,7 +41,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Matrix meaning. Low risk: no additional controls are required unless they can be implemented at a very low cost in terms of time, money and effort. Actions to further reduce these risks are assigned low priority but need to be kept under periodic review to ensure they do not escalate to a medium risk level. Medium risk: consideration should be given as to whether the risks can be lowered, and substantial effort should be made to reduce risks as soon as possible and within a defined time period. Consideration might need to be given to an interim control measure to manage the risk. High risk: high risk hazards usually require immediate attention as they present an immediate risk to life or limb. Substantial improvements in risk controls are necessary so that the risk is eliminated or reduced. The work activity should be halted until risk controls are implemented.</div>
+    <div class="transcript" id="transcriptBox">What do the ratings mean? Low risk: no additional controls are needed, unless they can be put in place at very low cost in time, money and effort. Further action is low priority, but keep the risk under periodic review so it doesn&#x27;t escalate to medium. Medium risk: look at whether the risk can be lowered, and make a substantial effort to reduce it as soon as possible, within a defined time. You may need interim control measures to manage the risk in the meantime. High risk: high-risk hazards usually need immediate attention, because they present an immediate risk to life or limb. Controls must improve substantially, so the risk is eliminated or reduced. The work activity should be halted until those controls are in place.</div>
   </div>
 
   <div class="nav-row">
@@ -54,6 +55,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

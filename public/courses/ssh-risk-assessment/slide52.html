@@ -14,13 +14,14 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls · Control measures</div>
       <h2>Training and competency</h2>
 <div class="ssh-grid">
-  <div><ul class='ssh-list blue'><li>Give workers full training on the task so they can do it safely.</li><li>Make sure workers know the hazards, the risks and the emergency procedures, and have enough training and competency to work safely.</li><li>Develop safe working procedures for every hazardous task, <strong>in consultation with the people who will do the work</strong>.</li></ul></div>
-  <figure class="ssh-figure"><img src="img/training.jpg" alt="Diagram linking training, knowledge, skills and competencies"></figure>
+<div><ul class="ssh-list blue"><li data-cue="0.0">Give workers full training on the task so they can do it safely.</li><li data-cue="2.6">Make sure workers know the hazards, the risks and the emergency procedures, and have enough training and competency to work safely.</li><li data-cue="16.0">Develop safe working procedures for every hazardous task, <strong>in consultation with the people who will do the work</strong>.</li></ul></div>
+<figure class="ssh-figure" data-cue="16.0"><img alt="Diagram linking training, knowledge, skills and competencies" src="img/training.jpg"/></figure>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -39,7 +40,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Training and competency as a control measure. Providing full training on the task to workers or others will help ensure that they are able to undertake their jobs safely. Workers must be made fully aware of hazards, risks and any emergency procedures, and must have sufficient training and levels of competency to undertake their work in a safe manner. Safe working procedures should also be developed for all hazardous tasks, and these are best developed in consultation with the persons who will be required to undertake the work.</div>
+    <div class="transcript" id="transcriptBox">Training and competency as a control. Giving workers full training on the task helps make sure they can do their job safely. Workers must be fully aware of the hazards, the risks and any emergency procedures, and must have enough training and competency to work safely. Develop safe working procedures for every hazardous task. These work best when they&#x27;re developed together with the people who will do the work.</div>
   </div>
 
   <div class="nav-row">
@@ -53,6 +54,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

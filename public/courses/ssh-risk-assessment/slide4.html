@@ -14,18 +14,19 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 1 · Lesson 1.1 · Introduction</div>
       <h2>Why do you need to assess risk?</h2>
-<p class="ssh-lead">It's a legal duty.</p>
-<p>The <strong>person conducting a business or undertaking (PCBU)</strong>, duty holder or responsible person must make a <strong>suitable and sufficient</strong> assessment of the risks people are exposed to at work.</p>
+<p class="ssh-lead" data-cue="0.0">It's a legal duty.</p>
+<p data-cue="8.7">The <strong>person conducting a business or undertaking (PCBU)</strong>, duty holder or responsible person must make a <strong>suitable and sufficient</strong> assessment of the risks people are exposed to at work.</p>
 <div class="ssh-flow">
-  <div><strong>Assess</strong>the risks people are exposed to at work</div>
-  <div class="op">&#8594;</div>
-  <div class="b"><strong>Control</strong>using reasonable and practical steps</div>
-  <div class="op">=</div>
-  <div class="g"><strong>Reasonably practicable</strong>the standard you are held to</div>
+<div><strong data-cue="8.7">Assess</strong>the risks people are exposed to at work</div>
+<div class="op" data-cue="13.5">→</div>
+<div class="b" data-cue="13.5"><strong>Control</strong>using reasonable and practical steps</div>
+<div class="op" data-cue="13.5">=</div>
+<div class="g" data-cue="13.5"><strong>Reasonably practicable</strong>the standard you are held to</div>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -44,7 +45,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Why do you need to assess risk? There is a requirement placed on the person conducting a business or undertaking (PCBU), duty holder or responsible person to make a suitable and sufficient assessment of the risks that people are exposed to at work. The assessment should reflect reasonable and practical steps to control those risks, which are generally referred to as being reasonably practicable.</div>
+    <div class="transcript" id="transcriptBox">Why do you need to assess risk? The person conducting a business or undertaking, the PCBU, or the duty holder or responsible person, must make a suitable and sufficient assessment of the risks people are exposed to at work. The assessment should reflect reasonable and practical steps to control those risks. This is generally referred to as reasonably practicable.</div>
   </div>
 
   <div class="nav-row">
@@ -58,6 +59,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

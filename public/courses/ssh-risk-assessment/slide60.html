@@ -14,16 +14,17 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls · Monitoring</div>
       <h2>Reactive monitoring</h2>
-<p>Reactive monitoring looks at <strong>evidence of poor health and safety practice</strong>. It can also uncover better practices that can be shared across the organisation.</p>
+<p data-cue="0.0">Reactive monitoring looks at <strong>evidence of poor health and safety practice</strong>. It can also uncover better practices that can be shared across the organisation.</p>
 <ul class="ssh-list blue">
-  <li>Investigating incidents</li>
-  <li>Monitoring injury and illness cases, and sickness absence records</li>
-  <li>Reviewing incident reports and compensation claims</li>
+<li data-cue="11.0">Investigating incidents</li>
+<li data-cue="13.5">Monitoring injury and illness cases, and sickness absence records</li>
+<li data-cue="17.4">Reviewing incident reports and compensation claims</li>
 </ul>
-<div class="ssh-callout amber">The goal: once something has happened, stop it happening again.</div>
+<div class="ssh-callout amber" data-cue="20.9">The goal: once something has happened, stop it happening again.</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -42,7 +43,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Now let&#x27;s look at some reactive monitoring. Reactive monitoring is monitoring evidence of poor health and safety practice, but it can also identify better practices that may be transferred to other parts of an organisation. That is: investigating incidents; monitoring cases of injury and illness, and sickness absence records; reviewing incident reports and compensation claims, so that once something has happened, we can help prevent it from happening again and causing harm or damage to others.</div>
+    <div class="transcript" id="transcriptBox">Now, reactive monitoring. Reactive monitoring looks at evidence of poor health and safety practice, but it can also uncover better practices that can be shared across the organisation. It includes investigating incidents; monitoring injury and illness cases and sickness absence records; and reviewing incident reports and compensation claims. Once something has happened, it helps stop it happening again and harming others.</div>
   </div>
 
   <div class="nav-row">
@@ -56,6 +57,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

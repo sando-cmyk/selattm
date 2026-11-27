@@ -14,36 +14,55 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Welcome</div>
       <h2>Welcome to Risk Assessment</h2>
-<img class="ssh-hero-logo" src="img/sela-skills-hub-logo.png" alt="Sela Skills Hub">
-<p class="ssh-lead ssh-center">Identify hazards, evaluate risk and put the right controls in place.</p>
+<img alt="Sela Skills Hub" class="ssh-hero-logo" data-cue="0.0" src="img/sela-skills-hub-logo.png"/>
+<p class="ssh-lead ssh-center" data-cue="4.2">Identify hazards, evaluate risk and put the right controls in place.</p>
 <div class="ssh-grid">
-  <div>
-    <h3>Who this course is for</h3>
-    <p>Persons conducting a business or undertaking (PCBUs), contractors and the self-employed all have a duty of care for the people affected by their work. This course is for managers and supervisors who carry out risk assessments, or who make sure they get done.</p>
-    <p>A person can hold more than one duty, and more than one person can hold the same duty at the same time.</p>
-    <h3>How to complete it</h3>
-    <ul class="ssh-list blue">
-      <li>Work through every slide. Each one has narration, so turn your sound on.</li>
-      <li>Pass the short check at the end of each module. You need 80%, and you can try again.</li>
-      <li>Finish by submitting three risk assessments from your own workplace. A Sela assessor reviews them and signs them off.</li>
-      <li>Allow about 45–60 minutes online, plus time to do your workplace assessments.</li>
-    </ul>
-  </div>
-  <div>
-    <h3>Your four modules</h3>
-    <ul class="ssh-list num">
-      <li><strong>Introduction to Risk Assessment:</strong> purpose, duties, key terms and the four-step process</li>
-      <li><strong>Evaluating Risk:</strong> consequence, likelihood and the risk matrix</li>
-      <li><strong>Understanding the Hierarchy of Controls:</strong> choosing and monitoring controls</li>
-      <li><strong>Workplace Assessment:</strong> putting it all together in your own workplace</li>
-    </ul>
-    <div class="ssh-callout">Select <strong>Next</strong> to begin.</div>
-  </div>
+<div>
+<h3 data-cue="4.2">Who this course is for</h3>
+<p data-cue="10.7">Persons conducting a business or undertaking (PCBUs), contractors and the self-employed all have a duty of care for the people affected by their work. This course is for managers and supervisors who carry out risk assessments, or who make sure they get done.</p>
+<p data-cue="16.8">A person can hold more than one duty, and more than one person can hold the same duty at the same time.</p>
+<h3 data-cue="16.8">How to complete it</h3>
+<ul class="ssh-list blue">
+<li data-cue="16.8">Work through every slide. Each one has narration, so turn your sound on.</li>
+<li data-cue="16.8">Pass the short check at the end of each module. You need 80%, and you can try again.</li>
+<li data-cue="16.8">Finish by submitting three risk assessments from your own workplace. A Sela assessor reviews them and signs them off.</li>
+<li data-cue="16.8">Allow about 45–60 minutes online, plus time to do your workplace assessments.</li>
+</ul>
 </div>
+<div>
+<h3 data-cue="16.8">Your four modules</h3>
+<ul class="ssh-list num">
+<li data-cue="16.8"><strong>Introduction to Risk Assessment:</strong> purpose, duties, key terms and the four-step process</li>
+<li data-cue="16.8"><strong>Evaluating Risk:</strong> consequence, likelihood and the risk matrix</li>
+<li data-cue="20.5"><strong>Understanding the Hierarchy of Controls:</strong> choosing and monitoring controls</li>
+<li data-cue="23.7"><strong>Workplace Assessment:</strong> putting it all together in your own workplace</li>
+</ul>
+<div class="ssh-callout" data-cue="42.3">Select <strong>Next</strong> to begin.</div>
+</div>
+</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
+  </div>
+
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/slide1.mp3" preload="auto" autoplay></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+      <label>Speed:
+        <select id="speedSelect">
+          <option value="0.85">Slow</option>
+          <option value="1" selected>Normal</option>
+          <option value="1.25">Fast</option>
+        </select>
+      </label>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">Kia ora, and welcome to Risk Assessment from Sela Skills Hub. In this course you&#x27;ll learn how to spot hazards, rate the risk they pose, and put the right controls in place. It&#x27;s for managers, supervisors and anyone with a duty of care for the people affected by their work. There are four modules: an introduction to risk assessment, evaluating risk, the hierarchy of controls, and a workplace assessment where you put it all together. Every slide has narration, so turn your sound on. Each module ends with a short check. You need eighty percent to pass, and you can try again. To finish, you&#x27;ll send in three risk assessments from your own workplace for a Sela assessor to review. When you&#x27;re ready, select Next to begin.</div>
   </div>
 
   <div class="nav-row">
@@ -57,6 +76,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

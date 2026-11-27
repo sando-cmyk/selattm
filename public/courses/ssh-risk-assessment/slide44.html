@@ -14,13 +14,14 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls · Level 5</div>
       <h2>Personal protective equipment (PPE)</h2>
-<p><span class="ssh-level-tag p5">PPE</span> <span class="ssh-muted">Protect the worker with personal protective equipment</span></p>
-<p>If any risk remains after the higher-level controls are in place, <strong>PPE must be used</strong>.</p>
-<div class="ssh-callout"><strong>Example:</strong> a hazardous chemical has been swapped for a less hazardous one, but some risk remains, so a suitable respirator and gloves must be worn.</div>
-<p>PPE should be <strong>selected and fitted by the person who uses it</strong>.</p>
+<p data-cue="0.0"><span class="ssh-level-tag p5">PPE</span> <span class="ssh-muted">Protect the worker with personal protective equipment</span></p>
+<p data-cue="4.6">If any risk remains after the higher-level controls are in place, <strong>PPE must be used</strong>.</p>
+<div class="ssh-callout" data-cue="8.3"><strong>Example:</strong> a hazardous chemical has been swapped for a less hazardous one, but some risk remains, so a suitable respirator and gloves must be worn.</div>
+<p data-cue="20.9">PPE should be <strong>selected and fitted by the person who uses it</strong>.</p>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -39,7 +40,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Last but not least is PPE, personal protective equipment, in the hierarchy of control measures. If there are any remaining risks after all the higher-level controls have been implemented, PPE must be used. For example, where a hazardous chemical has been substituted with a less hazardous chemical but a risk still remains, suitable PPE such as a respirator and gloves must be worn. If chosen, PPE should be selected and fitted by the person who uses it.</div>
+    <div class="transcript" id="transcriptBox">Last in the hierarchy is PPE, personal protective equipment. If any risk remains after the higher-level controls are in place, PPE must be used. For example, a hazardous chemical may have been swapped for a less hazardous one, but some risk still remains. Then suitable PPE, such as a respirator and gloves, must be worn. PPE should be selected and fitted by the person who uses it.</div>
   </div>
 
   <div class="nav-row">
@@ -53,6 +54,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

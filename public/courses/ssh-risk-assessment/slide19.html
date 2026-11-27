@@ -14,17 +14,18 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 1 · Lesson 1.3 · Step 2</div>
       <h2>Step 2: Evaluate the risks and decide on precautions</h2>
-<p>Evaluate each risk by asking:</p>
+<p data-cue="0.0">Evaluate each risk by asking:</p>
 <div class="ssh-grid">
-  <div class="ssh-card c-blue"><h4>1. How likely is it that harm will occur?</h4></div>
-  <div class="ssh-card c-navy"><h4>2. How serious could the harm be?</h4></div>
-  <div class="ssh-card c-green"><h4>3. Are the current precautions enough?</h4></div>
-  <div class="ssh-card c-amber"><h4>4. What else could you do to reduce the risk?</h4></div>
+<div class="ssh-card c-blue" data-cue="4.3"><h4>1. How likely is it that harm will occur?</h4></div>
+<div class="ssh-card c-navy" data-cue="4.3"><h4>2. How serious could the harm be?</h4></div>
+<div class="ssh-card c-green" data-cue="8.0"><h4>3. Are the current precautions enough?</h4></div>
+<div class="ssh-card c-amber" data-cue="12.7"><h4>4. What else could you do to reduce the risk?</h4></div>
 </div>
-<div class="ssh-callout">You may need further action to eliminate the risk or reduce it to <strong>as low as reasonably practicable</strong>.</div>
+<div class="ssh-callout" data-cue="15.8">You may need further action to eliminate the risk or reduce it to <strong>as low as reasonably practicable</strong>.</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -43,7 +44,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Step two. Evaluate the risks and decide on the precautions. Evaluate the risks by considering: how likely is it that harm will occur? How serious can the harm caused be to an individual? Are the precautions currently in place sufficient? What else could you do to further reduce the risks? Further actions may need to be taken to eliminate or reduce the risks to as low as reasonably practicable.</div>
+    <div class="transcript" id="transcriptBox">Step two: evaluate the risks and decide on the precautions. Ask yourself: how likely is it that harm will occur? How serious could the harm be? Are the precautions already in place enough? And what else could you do to reduce the risk further? You may need to take further action to eliminate the risks, or reduce them to as low as reasonably practicable.</div>
   </div>
 
   <div class="nav-row">
@@ -57,6 +58,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

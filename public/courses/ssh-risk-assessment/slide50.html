@@ -14,13 +14,14 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls · Control measures</div>
       <h2>Maintenance</h2>
 <div class="ssh-grid">
-  <div><p>Regular inspection and maintenance keep risks controlled and reduce costs, because equipment is less likely to fail.</p><ul class='ssh-list'><li>Inspect and maintain all plant and equipment <strong>to the manufacturer's instructions</strong>.</li><li>Replace safety-critical parts <strong>before</strong> they become dangerous: loose covers, worn belts, leaking seals.</li><li>Even tightening the covers on a powered machine can cut vibration and noise exposure.</li></ul></div>
-  <figure class="ssh-figure"><img src="img/maintenance.jpg" alt="Model workers with cones repairing equipment"></figure>
+<div><p data-cue="0.0">Regular inspection and maintenance keep risks controlled and reduce costs, because equipment is less likely to fail.</p><ul class="ssh-list"><li data-cue="10.9">Inspect and maintain all plant and equipment <strong>to the manufacturer's instructions</strong>.</li><li data-cue="20.6">Replace safety-critical parts <strong>before</strong> they become dangerous: loose covers, worn belts, leaking seals.</li><li data-cue="27.8">Even tightening the covers on a powered machine can cut vibration and noise exposure.</li></ul></div>
+<figure class="ssh-figure" data-cue="27.8"><img alt="Model workers with cones repairing equipment" src="img/maintenance.jpg"/></figure>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -39,7 +40,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Maintenance as a control measure. Regular plant and equipment inspections and maintenance ensure potential risks are controlled and costs are reduced. If we have regular maintenance of our plant and equipment, the risk of failure is reduced, and thus the cost is also reduced. All plant and equipment must be regularly inspected and maintained correctly in accordance with the manufacturer&#x27;s instructions. This will identify potential hazards and ensure replacement of safety-critical parts before they become dangerous, e.g. loose covers, worn belts and leaking seals. Even the simple task of tightening covers on a powered machine can reduce vibration and noise levels, thus reducing the noise exposure to workers and others at the workplace.</div>
+    <div class="transcript" id="transcriptBox">Maintenance as a control. Regular inspection and maintenance of plant and equipment keeps risks under control, and it reduces costs, because equipment is less likely to fail. All plant and equipment must be inspected regularly and maintained correctly, following the manufacturer&#x27;s instructions. That way, potential hazards are found, and safety-critical parts are replaced before they become dangerous: things like loose covers, worn belts and leaking seals. Even a simple job like tightening the covers on a powered machine can cut vibration and noise, reducing noise exposure for workers and others at the workplace.</div>
   </div>
 
   <div class="nav-row">
@@ -53,6 +54,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

@@ -14,19 +14,20 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls · Monitoring</div>
       <h2>Two forms of monitoring</h2>
 <ul class="ssh-list">
-  <li>Monitor to make sure the control measures are <strong>effective</strong>.</li>
-  <li><strong>Reassess</strong> whenever a change could affect the risk level in any way.</li>
-  <li>Maintaining health and safety is <strong>everyone's responsibility</strong>.</li>
-  <li>Always monitor the workplace to make sure good practice is being followed.</li>
+<li data-cue="0.0">Monitor to make sure the control measures are <strong>effective</strong>.</li>
+<li data-cue="8.7"><strong>Reassess</strong> whenever a change could affect the risk level in any way.</li>
+<li data-cue="12.5">Maintaining health and safety is <strong>everyone's responsibility</strong>.</li>
+<li data-cue="20.7">Always monitor the workplace to make sure good practice is being followed.</li>
 </ul>
 <div class="ssh-grid">
-  <div class="ssh-card c-green"><h4>Proactive</h4>Checks <strong>before</strong> something goes wrong</div>
-  <div class="ssh-card c-amber"><h4>Reactive</h4>Learning <strong>after</strong> something has happened</div>
+<div class="ssh-card c-green" data-cue="20.7"><h4>Proactive</h4>Checks <strong>before</strong> something goes wrong</div>
+<div class="ssh-card c-amber" data-cue="20.7"><h4>Reactive</h4>Learning <strong>after</strong> something has happened</div>
 </div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -45,7 +46,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">We have two forms of monitoring in the workplace. To ensure that the risks are being suitably controlled, monitoring must be undertaken to ensure the control measures are effective. A reassessment must be carried out if any changes have been made that may impact the risk level in any way. It is everybody&#x27;s responsibility to ensure that the health and safety requirements are maintained. Monitoring is both proactive and reactive. The workplace should always be monitored to ensure good practice is being followed. So now let&#x27;s have a look at reactive and proactive monitoring and what those methods mean.</div>
+    <div class="transcript" id="transcriptBox">There are two forms of monitoring in the workplace. To make sure risks are being properly controlled, you need to monitor whether the controls are effective. And if anything changes that could affect the level of risk in any way, you need to reassess it. Maintaining health and safety is everyone&#x27;s responsibility. Monitoring is both proactive and reactive, and the workplace should always be monitored to make sure good practice is being followed. Let&#x27;s look at what proactive and reactive monitoring mean.</div>
   </div>
 
   <div class="nav-row">
@@ -59,6 +60,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

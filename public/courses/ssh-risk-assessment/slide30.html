@@ -14,17 +14,18 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 2: Evaluating Risk</div>
       <h2>Risk reduction</h2>
 <div class="ssh-flow">
-  <div><strong>1. Rate the risk</strong>Use the matrix to set the risk rating for the hazard.</div>
-  <div class="op">&#8594;</div>
-  <div class="b"><strong>2. Eliminate or reduce it</strong>Look for ways to remove the risk or bring it down.</div>
-  <div class="op">&#8594;</div>
-  <div class="g"><strong>3. Add control measures</strong>Until the risk is <em>as low as reasonably practicable</em>.</div>
+<div><strong data-cue="0.0">1. Rate the risk</strong>Use the matrix to set the risk rating for the hazard.</div>
+<div class="op" data-cue="2.6">→</div>
+<div class="b" data-cue="2.6"><strong>2. Eliminate or reduce it</strong>Look for ways to remove the risk or bring it down.</div>
+<div class="op" data-cue="5.6">→</div>
+<div class="g" data-cue="5.6"><strong>3. Add control measures</strong>Until the risk is <em>as low as reasonably practicable</em>.</div>
 </div>
-<p class="ssh-muted">Module 3 covers how to choose controls using the hierarchy of controls.</p>
+<p class="ssh-muted" data-cue="12.1">Module 3 covers how to choose controls using the hierarchy of controls.</p>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -43,7 +44,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Once you have established the risk rating for the hazard, you can then look at the ways in which you can eliminate or reduce the risk. All risks should be reduced to as low as reasonably practicable. This can be achieved by adding control measures. A following workshop reviews how this should be performed for your resulting risk.</div>
+    <div class="transcript" id="transcriptBox">Once you&#x27;ve set the risk rating for a hazard, look for ways to eliminate the risk or reduce it. All risks should be reduced to as low as is reasonably practicable, and you do that by adding control measures. Module 3 shows you how to choose them, using the hierarchy of controls.</div>
   </div>
 
   <div class="nav-row">
@@ -57,6 +58,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {

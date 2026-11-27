@@ -14,23 +14,24 @@
 
 <div class="container">
   <div class="slide-image-wrap">
-    <div class="ssh-slide">
+    <div class="ssh-slide ssh-anim">
       <div class="ssh-kicker">Module 2: Evaluating Risk · Exercise</div>
       <h2>Control measures exercise: fence the hole</h2>
 <div class="ssh-grid">
-  <div>
-    <div class="ssh-exercise" data-ex-c="4" data-ex-l="A" data-ex-note="Still <strong>Major (4)</strong> if someone fell in, but with a fence all the way round a fall becomes <strong>Rare (A)</strong>, which gives a <strong>Low</strong> rating.">
-      <h4 style="margin:0;color:var(--ssh-navy)">A fence now goes all the way round the hole</h4>
-    </div>
-  </div>
-  <div class="ssh-card"><h4>One hazard, three different controls</h4>
-    <table class="ssh-form" style="font-size:14px"><thead><tr><th>Control</th><th>Rating</th></tr></thead><tbody>
-      <tr><td>None</td><td><span class="ssh-rating H">High</span></td></tr>
-      <tr><td>Spotter watching</td><td><span class="ssh-rating M">Medium</span></td></tr>
-      <tr><td>Fenced off</td><td><span class="ssh-rating L">Low</span></td></tr>
-    </tbody></table>
-  </div>
+<div>
+<div class="ssh-exercise" data-cue="0.0" data-ex-c="4" data-ex-l="A" data-ex-note="Still &lt;strong&gt;Major (4)&lt;/strong&gt; if someone fell in, but with a fence all the way round a fall becomes &lt;strong&gt;Rare (A)&lt;/strong&gt;, which gives a &lt;strong&gt;Low&lt;/strong&gt; rating.">
+<h4 style="margin:0;color:var(--ssh-navy)">A fence now goes all the way round the hole</h4>
 </div>
+</div>
+<div class="ssh-card" data-cue="15.8"><h4>One hazard, three different controls</h4>
+<table class="ssh-form" style="font-size:14px"><thead><tr><th>Control</th><th>Rating</th></tr></thead><tbody>
+<tr><td>None</td><td><span class="ssh-rating H">High</span></td></tr>
+<tr><td>Spotter watching</td><td><span class="ssh-rating M">Medium</span></td></tr>
+<tr><td>Fenced off</td><td><span class="ssh-rating L">Low</span></td></tr>
+</tbody></table>
+</div>
+</div>
+      <noscript><style>.ssh-anim [data-cue]{opacity:1!important;transform:none!important}</style></noscript>
     </div>
   </div>
 
@@ -49,7 +50,7 @@
       </label>
     </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Now let&#x27;s look at this example again, and let&#x27;s say we put a fence around the hole to prevent pedestrians getting to it. The severity of harm should someone fall in the hole would still be major, but with a fence all the way around the hole it would be a rare occurrence for someone to be able to fall in the hole, so that would now give us a low rating. We now have three examples of the same hazard but with different controls in place: from no control at all giving us a high rating, a medium with someone watching, and a low result if we fence off the hole.</div>
+    <div class="transcript" id="transcriptBox">Let&#x27;s look at the same example again, and this time put a fence all the way around the hole to keep pedestrians away. If someone did fall in, the harm would still be major. But with a fence all the way round, a fall becomes rare. That gives us a low rating. So we now have three examples of the same hazard with different controls in place: no control at all gives a high rating, a spotter gives medium, and fencing off the hole gives low.</div>
   </div>
 
   <div class="nav-row">
@@ -63,6 +64,7 @@
 <script src="../../js/course-progress.js"></script>
 <script src="js/audio_narration.js"></script>
 <script src="js/ssh-interactive.js"></script>
+<script src="js/ssh-anim.js"></script>
 <script>
   var audioEl = document.getElementById('narrationAudio');
   if (audioEl) {
