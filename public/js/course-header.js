@@ -33,6 +33,10 @@
                                         top bar (defaults to "SELA CIVIL
                                         ADVISORY", so courses that don't set
                                         it are unchanged)
+     data-brand-logo="img/logo.png" -- show this logo (on a small white
+                                        badge) instead of the coloured dots
+                                        and wordmark; data-brand becomes its
+                                        alt text. Path is relative to the page.
    ========================================================================== */
 (function () {
   "use strict";
@@ -48,14 +52,21 @@
     var title = mount.getAttribute("data-title") || document.title || "";
     var menuHref = mount.getAttribute("data-menu-href") || "menu.html";
     var brand = mount.getAttribute("data-brand") || "SELA CIVIL ADVISORY";
+    // Optional logo in place of the coloured dots + wordmark. Shown on a white
+    // badge so a dark logo reads on the navy bar; data-brand is its alt text.
+    var logo = mount.getAttribute("data-brand-logo");
+    var brandHtml = logo
+      ? '<span class="brand-logo-badge" style="display:inline-flex;align-items:center;background:#fff;border-radius:6px;padding:3px 8px;flex-shrink:0;">' +
+          '<img src="' + escapeHtml(logo) + '" alt="' + escapeHtml(brand) + '" style="height:28px;width:auto;display:block;"></span>'
+      : '<span class="dots"><span class="dot r"></span><span class="dot a"></span><span class="dot g"></span></span>' +
+          '<span class="brand">' + escapeHtml(brand) + '</span>';
     var hideMenuLink = mount.getAttribute("data-hide-menu-link") === "true";
     var menuSlot = hideMenuLink ? "<div></div>" : '<div><a href="' + menuHref + '">Menu</a></div>';
 
     mount.innerHTML =
       '<div class="topbar">' +
         '<div style="display:flex;align-items:center;">' +
-          '<span class="dots"><span class="dot r"></span><span class="dot a"></span><span class="dot g"></span></span>' +
-          '<span class="brand">' + escapeHtml(brand) + '</span>' +
+          brandHtml +
         "</div>" +
         '<div class="title">' + escapeHtml(title) + "</div>" +
         menuSlot +
