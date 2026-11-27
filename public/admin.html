@@ -346,6 +346,7 @@
       <button class="admin-tab" role="tab" data-tab="access">Course Access</button>
       <button class="admin-tab" role="tab" data-tab="inquiries">Inquiries <span class="tab-count" id="tab-count-inquiries"></span></button>
       <button class="admin-tab" role="tab" data-tab="tmpps">TMP Sign-off <span class="tab-count" id="tab-count-tmpps"></span></button>
+      <button class="admin-tab" role="tab" data-tab="wpa">Workplace Assessments <span class="tab-count" id="tab-count-wpa"></span></button>
       <button class="admin-tab" role="tab" data-tab="courses">Courses</button>
     </nav>
     <div class="tab-panel" id="tab-learners" data-tab="learners" hidden>
@@ -577,6 +578,39 @@
         </div>
       </section>
     </div>
+    <div class="tab-panel" id="tab-wpa" data-tab="wpa" hidden>
+      <!-- Risk Assessment (SSH-RA-01) workplace assessments (js/admin-workplace.js) -->
+      <section class="panel-card">
+        <h2>Workplace Assessments</h2>
+        <p class="subtitle">Three risk assessments from each learner's own workplace, submitted at the end of the Risk Assessment course (SSH-RA-01). Select <strong>Review</strong> to read them, open any uploaded files, add feedback and sign them off. Sign-off lets the learner complete the course; then issue the certificate from Results &amp; Certificates as usual.</p>
+        <div style="display:flex;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
+          <select id="wpa-filter" style="padding:10px;border-radius:6px;">
+            <option value="open">Waiting to be reviewed</option>
+            <option value="all">All submissions</option>
+          </select>
+          <button id="btn-refresh-wpa" class="btn-action">Refresh</button>
+        </div>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Learner</th>
+                <th>Workplace</th>
+                <th>Content</th>
+                <th>Submitted</th>
+                <th>Status</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="wpa-tbody">
+              <tr>
+                <td colspan="6" style="text-align: center; color: var(--text-muted);">Loading...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
     <div class="tab-panel" id="tab-courses" data-tab="courses" hidden>
     <!-- Active Course Catalog -->
     <section class="panel-card">
@@ -643,6 +677,7 @@
   <script type="module" src="./js/admin-companies.js"></script>
   <script type="module" src="./js/admin-rca.js"></script>
   <script type="module" src="./js/admin-tmp-signoff.js"></script>
+  <script type="module" src="./js/admin-workplace.js"></script>
 
   <!-- Ingestion Script Wiring -->
   <script type="module">

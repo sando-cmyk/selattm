@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The hierarchy of controls — Risk Assessment — Sela Skills Hub</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="../../css/course-base.css">
+<link rel="stylesheet" href="css/ssh-course.css">
+</head>
+<body data-course-id="ssh-ra-01" data-course-total-slides="68" data-course-quiz-ids="quiz1,quiz2,quiz3,quiz4" data-slide="39">
+
+<div id="course-header" data-title="Slide 39: The hierarchy of controls" data-brand="SELA SKILLS HUB"></div>
+
+<div class="container">
+  <div class="slide-image-wrap">
+    <div class="ssh-slide">
+      <div class="ssh-kicker">Module 3: Understanding the Hierarchy of Controls</div>
+      <h2>The hierarchy of controls</h2>
+<div data-ssh-pyramid>
+  <div class="ssh-pyramid">
+    <button type="button" class="p1" data-info="Physically remove the hazard. Redesign the job, or remove the substance, so the hazard is gone. Most effective.">Elimination</button>
+    <button type="button" class="p2" data-info="Replace the hazard with a less hazardous condition, practice or process.">Substitution</button>
+    <button type="button" class="p3" data-info="Isolate people from the hazard with a physical change, such as guarding, extraction or remote controls.">Engineering controls</button>
+    <button type="button" class="p4" data-info="Change the way people work: procedures, training, signage, job rotation. These rely on human behaviour.">Administrative controls</button>
+    <button type="button" class="p5" data-info="Protect the worker with personal protective equipment. Least effective, so use it for whatever risk remains.">PPE</button>
+  </div>
+  <div class="ssh-effect"><span>&#9650; Most effective</span><span>Least effective &#9660;</span></div>
+  <div class="ssh-pyr-out ssh-card" style="margin-top:10px" aria-live="polite"><span class="ssh-muted">Tap a level to see what it means.</span></div>
+</div>
+    </div>
+  </div>
+
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/slide39.mp3" preload="auto" autoplay></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+      <label>Speed:
+        <select id="speedSelect">
+          <option value="0.85">Slow</option>
+          <option value="1" selected>Normal</option>
+          <option value="1.25">Fast</option>
+        </select>
+      </label>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">So here is the table that you most commonly see showing us the hierarchy of controls. It shows us elimination, substitution, engineering controls, administrative controls, and last, as we just said, PPE, working from the most effective control for keeping people safe to the least effective control.</div>
+  </div>
+
+  <div class="nav-row">
+    <a class="btn" href="menu.html">&larr; Menu</a>
+    <span style="color:#888;font-size:13px;">Slide 39 of 68</span>
+    <a class="btn amber" href="slide40.html">Next &rarr;</a>
+  </div>
+</div>
+
+<script src="../../js/course-header.js"></script>
+<script src="../../js/course-progress.js"></script>
+<script src="js/audio_narration.js"></script>
+<script src="js/ssh-interactive.js"></script>
+<script>
+  var audioEl = document.getElementById('narrationAudio');
+  if (audioEl) {
+    Narration.init({
+      audio: audioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      speedSelect: document.getElementById('speedSelect'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox')
+    });
+  }
+</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

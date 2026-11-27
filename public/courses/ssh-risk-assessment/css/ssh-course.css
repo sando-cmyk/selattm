@@ -1,0 +1,195 @@
+/* =====================================================================
+   Sela Skills Hub — Risk Assessment course: CONTENT styles only.
+   The header, buttons, page layout, quiz and narration styling all come
+   from /css/course-base.css (shared kit). Nothing here redefines those —
+   this file only styles what sits INSIDE .slide-image-wrap and the
+   menu/complete page brand cards.
+   ===================================================================== */
+:root {
+  --ssh-navy: #19315D;
+  --ssh-blue: #3A7FC4;
+  --ssh-blue-dark: #175F9F;
+  --ssh-green: #58A638;
+  --ssh-green-light: #80BB3B;
+  --ssh-slate: #394251;
+  --ssh-grey: #BFC4C8;
+  --ssh-amber: #F8B72F;
+  --ssh-paper: #F7F9FB;
+  --risk-low: #58A638;
+  --risk-med: #F8B72F;
+  --risk-high: #D7322B;
+}
+
+/* ---------- Slide canvas ---------- */
+.ssh-slide { background:#fff; padding:26px 30px 54px; min-height:440px; position:relative; color:var(--ssh-slate); line-height:1.55; font-size:16px; }
+.ssh-slide::before { content:""; position:absolute; left:0; top:0; right:0; height:6px; background:linear-gradient(90deg,var(--ssh-navy) 0 33%,var(--ssh-blue) 33% 66%,var(--ssh-green) 66% 100%); }
+.ssh-slide::after { content:""; position:absolute; right:16px; bottom:12px; width:118px; height:36px; background:url(../img/sela-skills-hub-logo.png) no-repeat right bottom/contain; opacity:.9; }
+.ssh-kicker { font-size:12px; font-weight:bold; letter-spacing:1.2px; text-transform:uppercase; color:var(--ssh-blue); margin:4px 0 6px; }
+.ssh-slide h2 { color:var(--ssh-navy); font-size:27px; line-height:1.2; margin:0 0 16px; }
+.ssh-slide h3 { color:var(--ssh-navy); font-size:18px; margin:18px 0 8px; }
+.ssh-slide p { margin:0 0 12px; }
+.ssh-lead { font-size:19px; color:var(--ssh-navy); }
+.ssh-muted { color:#6b7685; font-size:14px; }
+
+.ssh-grid { display:grid; grid-template-columns:1fr 1fr; gap:22px; align-items:start; }
+.ssh-grid.g-60 { grid-template-columns:3fr 2fr; }
+.ssh-grid.g-3 { grid-template-columns:repeat(3,1fr); gap:14px; }
+.ssh-grid.g-4 { grid-template-columns:repeat(4,1fr); gap:12px; }
+.ssh-grid.g-5 { grid-template-columns:repeat(5,1fr); gap:10px; }
+
+.ssh-card { background:var(--ssh-paper); border:1px solid #e1e6ec; border-radius:8px; padding:14px 16px; }
+.ssh-card h4 { margin:0 0 6px; color:var(--ssh-navy); font-size:16px; }
+.ssh-card.c-blue { border-top:4px solid var(--ssh-blue); }
+.ssh-card.c-green { border-top:4px solid var(--ssh-green); }
+.ssh-card.c-navy { border-top:4px solid var(--ssh-navy); }
+.ssh-card.c-amber { border-top:4px solid var(--ssh-amber); }
+.ssh-icon { font-size:30px; line-height:1; margin-bottom:6px; display:block; }
+.ssh-center { text-align:center; }
+
+.ssh-callout { border-left:5px solid var(--ssh-green); background:#EEF6E9; padding:12px 16px; border-radius:0 8px 8px 0; margin:12px 0; }
+.ssh-callout.blue { border-color:var(--ssh-blue); background:#EAF2FA; }
+.ssh-callout.amber { border-color:var(--ssh-amber); background:#FFF6E0; }
+.ssh-quote { font-size:21px; color:var(--ssh-navy); border-left:6px solid var(--ssh-blue); padding:6px 0 6px 18px; margin:10px 0 18px; }
+
+.ssh-list { list-style:none; padding:0; margin:0 0 12px; }
+.ssh-list li { position:relative; padding:5px 0 5px 28px; }
+.ssh-list li::before { content:""; position:absolute; left:4px; top:12px; width:12px; height:12px; border-radius:3px; background:var(--ssh-green); }
+.ssh-list.blue li::before { background:var(--ssh-blue); }
+.ssh-list.num { counter-reset:n; }
+.ssh-list.num li { counter-increment:n; padding-left:36px; }
+.ssh-list.num li::before { content:counter(n); width:24px; height:24px; top:5px; left:0; border-radius:50%; background:var(--ssh-navy); color:#fff; font-size:13px; font-weight:bold; text-align:center; line-height:24px; }
+
+.ssh-figure { margin:0; }
+.ssh-figure img { width:100%; max-height:420px; object-fit:cover; height:auto; border-radius:8px; display:block; border:1px solid #e1e6ec; }
+.ssh-figure figcaption { font-size:13px; color:#6b7685; margin-top:6px; }
+
+.ssh-chips { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0 14px; }
+.ssh-chip { background:var(--ssh-navy); color:#fff; border-radius:20px; padding:6px 14px; font-size:14px; font-weight:bold; }
+.ssh-chip.g { background:var(--ssh-green); } .ssh-chip.b { background:var(--ssh-blue); }
+
+/* Flow / equation */
+.ssh-flow { display:flex; align-items:stretch; gap:10px; flex-wrap:wrap; margin:12px 0; }
+.ssh-flow > div { flex:1 1 150px; border-radius:8px; padding:14px; color:#fff; background:var(--ssh-navy); }
+.ssh-flow > div.b { background:var(--ssh-blue); } .ssh-flow > div.g { background:var(--ssh-green); }
+.ssh-flow > div strong { display:block; font-size:18px; margin-bottom:4px; }
+.ssh-flow .op { flex:0 0 auto; background:none !important; color:var(--ssh-navy); font-size:30px; font-weight:bold; display:flex; align-items:center; padding:0 2px; }
+
+/* Balance scale (reasonably practicable) */
+.ssh-scale { display:flex; align-items:flex-end; justify-content:center; gap:0; margin:6px auto 10px; max-width:360px; }
+.ssh-scale .pan { width:44%; text-align:center; }
+.ssh-scale .pan span { display:block; border-radius:8px; padding:12px 8px; color:#fff; font-weight:bold; }
+.ssh-scale .pan.l span { background:var(--risk-high); } .ssh-scale .pan.r span { background:var(--ssh-green); }
+.ssh-scale .beam { width:12%; height:70px; border-left:4px solid var(--ssh-navy); margin-left:6%; }
+
+/* Gauge */
+.ssh-gauge { display:flex; height:16px; border-radius:10px; overflow:hidden; margin:8px 0 4px; }
+.ssh-gauge span { flex:1; } .ssh-gauge .l{background:var(--risk-low);} .ssh-gauge .m{background:var(--risk-med);} .ssh-gauge .h{background:var(--risk-high);}
+.ssh-gauge-labels { display:flex; justify-content:space-between; font-size:12px; color:#6b7685; }
+
+/* ---------- Reveal cards ---------- */
+.ssh-reveal { cursor:pointer; background:var(--ssh-navy); color:#fff; border-radius:8px; padding:14px; min-height:92px; border:none; text-align:left; font:inherit; width:100%; transition:background .2s; }
+.ssh-reveal .q { font-weight:bold; font-size:16px; display:block; }
+.ssh-reveal .a { display:none; margin-top:6px; font-size:14px; line-height:1.45; }
+.ssh-reveal .hint { display:block; font-size:12px; opacity:.75; margin-top:6px; }
+.ssh-reveal.open { background:var(--ssh-blue-dark); }
+.ssh-reveal.open .a { display:block; } .ssh-reveal.open .hint { display:none; }
+
+/* ---------- Steps / tabs ---------- */
+.ssh-steps { display:flex; gap:8px; flex-wrap:wrap; margin:6px 0 12px; }
+.ssh-steps button { flex:1 1 140px; border:2px solid var(--ssh-navy); background:#fff; color:var(--ssh-navy); border-radius:8px; padding:10px; font:inherit; font-weight:bold; cursor:pointer; }
+.ssh-steps button.active { background:var(--ssh-navy); color:#fff; }
+.ssh-step-panel { display:none; } .ssh-step-panel.active { display:block; }
+
+/* ---------- Risk matrix ---------- */
+.ssh-matrix-wrap { overflow-x:auto; }
+.ssh-matrix { border-collapse:separate; border-spacing:3px; width:100%; font-size:14px; }
+.ssh-matrix th { font-weight:bold; color:var(--ssh-navy); background:#EEF1F5; padding:6px; border-radius:4px; text-align:center; }
+.ssh-matrix th.row { text-align:left; white-space:nowrap; }
+.ssh-matrix td { text-align:center; padding:9px 4px; border-radius:4px; font-weight:bold; color:#1d2633; transition:transform .1s, box-shadow .1s; }
+.ssh-matrix td.L { background:var(--risk-low); color:#fff; } .ssh-matrix td.M { background:var(--risk-med); } .ssh-matrix td.H { background:var(--risk-high); color:#fff; }
+.ssh-matrix .axis { background:none; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--ssh-blue); }
+.ssh-matrix td.hl { box-shadow:0 0 0 3px var(--ssh-navy); transform:scale(1.04); }
+.ssh-matrix.calc td { cursor:pointer; }
+.ssh-matrix.calc td:hover { box-shadow:0 0 0 3px var(--ssh-blue); }
+.ssh-matrix td.dim { opacity:.35; }
+.ssh-calc-out { margin-top:10px; min-height:58px; }
+
+.ssh-rating { display:inline-block; padding:3px 12px; border-radius:14px; font-weight:bold; color:#fff; }
+.ssh-rating.L { background:var(--risk-low); } .ssh-rating.M { background:var(--risk-med); color:#1d2633; } .ssh-rating.H { background:var(--risk-high); }
+
+.ssh-meaning > div { border-radius:8px; padding:12px 14px; font-size:14px; }
+.ssh-meaning h4 { margin:0 0 6px; font-size:16px; }
+.ssh-meaning .L { background:#EEF6E9; border-top:5px solid var(--risk-low); }
+.ssh-meaning .M { background:#FFF6E0; border-top:5px solid var(--risk-med); }
+.ssh-meaning .H { background:#FDECEC; border-top:5px solid var(--risk-high); }
+
+/* ---------- Exercise ---------- */
+.ssh-exercise { background:var(--ssh-paper); border:1px solid #e1e6ec; border-radius:8px; padding:14px 16px; }
+.ssh-exercise label { display:block; font-size:14px; font-weight:bold; color:var(--ssh-navy); margin:8px 0 4px; }
+.ssh-exercise select, .ssh-form input, .ssh-form select, .ssh-form textarea { width:100%; padding:8px; border:1px solid #c9d1da; border-radius:6px; font:inherit; font-size:14px; background:#fff; }
+.ssh-btn { display:inline-block; margin-top:10px; background:var(--ssh-blue); color:#fff; border:none; padding:9px 16px; border-radius:6px; font:inherit; font-size:14px; font-weight:bold; cursor:pointer; }
+.ssh-btn:hover { background:var(--ssh-blue-dark); }
+.ssh-btn.ghost { background:#fff; color:var(--ssh-blue); border:2px solid var(--ssh-blue); }
+.ssh-feedback { margin-top:10px; display:none; } .ssh-feedback.show { display:block; }
+.ssh-scen { margin-bottom:14px; }
+.ssh-scen h4 { margin:0 0 4px; color:var(--ssh-navy); }
+
+/* ---------- Hierarchy pyramid ---------- */
+.ssh-pyramid { display:flex; flex-direction:column; align-items:center; gap:5px; margin:6px 0 10px; }
+.ssh-pyramid button { border:none; color:#fff; font:inherit; font-weight:bold; padding:11px 8px; border-radius:6px; cursor:pointer; text-align:center; transition:transform .1s; }
+.ssh-pyramid button:hover, .ssh-pyramid button.active { transform:scale(1.03); box-shadow:0 0 0 3px var(--ssh-navy); }
+.ssh-pyramid .p1 { width:100%; background:#2F6DB3; } .ssh-pyramid .p2 { width:86%; background:var(--ssh-green); }
+.ssh-pyramid .p3 { width:72%; background:#E9A21C; } .ssh-pyramid .p4 { width:58%; background:#E06A2B; } .ssh-pyramid .p5 { width:44%; background:#D7322B; }
+.ssh-effect { display:flex; justify-content:space-between; font-size:12px; color:#6b7685; margin-top:-4px; }
+.ssh-level-tag { display:inline-block; color:#fff; font-weight:bold; border-radius:6px; padding:4px 12px; margin-bottom:8px; font-size:14px; }
+.ssh-level-tag.p1{background:#2F6DB3;} .ssh-level-tag.p2{background:var(--ssh-green);} .ssh-level-tag.p3{background:#E9A21C;} .ssh-level-tag.p4{background:#E06A2B;} .ssh-level-tag.p5{background:#D7322B;}
+
+/* ---------- Sorter ---------- */
+.ssh-sort-item { background:var(--ssh-paper); border:1px solid #e1e6ec; border-radius:8px; padding:10px 12px; margin-bottom:8px; }
+.ssh-sort-item p { margin:0 0 6px; font-weight:bold; color:var(--ssh-navy); }
+.ssh-sort-opts { display:flex; flex-wrap:wrap; gap:6px; }
+.ssh-sort-opts button { border:1px solid #c9d1da; background:#fff; border-radius:16px; padding:5px 11px; font:inherit; font-size:13px; cursor:pointer; }
+.ssh-sort-opts button.right { background:var(--risk-low); border-color:var(--risk-low); color:#fff; }
+.ssh-sort-opts button.wrong { background:#FDECEC; border-color:var(--risk-high); color:var(--risk-high); }
+.ssh-sort-msg { font-size:13px; margin-top:6px; }
+
+/* ---------- Workplace form ---------- */
+.ssh-form { width:100%; min-width:860px; border-collapse:collapse; font-size:14px; }
+.ssh-form th { background:var(--ssh-navy); color:#fff; padding:8px; text-align:left; font-size:13px; }
+.ssh-form td { border-bottom:1px solid #e1e6ec; padding:6px; vertical-align:top; }
+.ssh-form .rt { text-align:center; min-width:74px; }
+.ssh-downloads { display:flex; flex-wrap:wrap; gap:10px; margin-top:10px; }
+.ssh-downloads a { background:#EAF2FA; border:1px solid var(--ssh-blue); color:var(--ssh-blue-dark); border-radius:6px; padding:8px 12px; text-decoration:none; font-size:14px; font-weight:bold; }
+
+/* ---------- Welcome / menu / complete brand card ---------- */
+.ssh-brandcard { background:#fff; border:1px solid #e1e6ec; border-radius:8px; padding:18px 22px; margin-bottom:18px; display:flex; align-items:center; gap:22px; flex-wrap:wrap; }
+.ssh-brandcard img { width:260px; max-width:100%; height:auto; }
+.ssh-brandcard p { margin:0; color:var(--ssh-slate); font-size:15px; }
+.ssh-hero-logo { display:block; width:min(440px,90%); margin:6px auto 16px; }
+.complete-logo { display:block; width:min(300px,80%); margin:0 auto 10px; }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 700px) {
+  .ssh-slide { padding:20px 16px 52px; font-size:15px; min-height:0; }
+  .ssh-slide h2 { font-size:22px; }
+  .ssh-lead, .ssh-quote { font-size:17px; }
+  .ssh-grid, .ssh-grid.g-60 { grid-template-columns:1fr; gap:14px; }
+  .ssh-grid.g-3, .ssh-grid.g-4, .ssh-grid.g-5 { grid-template-columns:1fr 1fr; }
+  .ssh-matrix { font-size:11px; border-spacing:2px; }
+  .ssh-matrix td { padding:7px 1px; }
+  .ssh-matrix th { padding:4px 2px; }
+  .ssh-flow .op { width:100%; justify-content:center; padding:0; font-size:22px; }
+  .ssh-pyramid button { font-size:13px; padding:9px 4px; }
+  .ssh-pyramid .p5 { width:56%; } .ssh-pyramid .p4 { width:66%; }
+  .ssh-form { min-width:0; }
+  .ssh-form, .ssh-form tbody, .ssh-form tr, .ssh-form td { display:block; width:100%; }
+  .ssh-form thead { display:none; }
+  .ssh-form tr { border:1px solid #e1e6ec; border-radius:8px; padding:6px; margin-bottom:10px; }
+  .ssh-form td { border:none; padding:4px; }
+  .ssh-form td[data-label]::before { content:attr(data-label); display:block; font-size:12px; font-weight:bold; color:var(--ssh-navy); }
+  .ssh-slide::after { width:92px; height:28px; }
+}
+@media print {
+  #course-header, .nav-row, .narration-panel, .ssh-noprint { display:none !important; }
+  .ssh-slide { min-height:0; }
+}

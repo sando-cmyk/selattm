@@ -1,8 +1,9 @@
 rules_version = '2';
 // Firebase Storage rules for selattm.com.
-// Only used for the TMP Design Practical Sign-off: learners upload their TMP
-// files to tmp-signoff/{uid}/{submissionId}/ and only they and admins can
-// read them. Everything else is closed.
+// Used for the TMP Design Practical Sign-off (tmp-signoff/{uid}/{submissionId}/)
+// and the Risk Assessment course's workplace assessments
+// (workplace-assessments/{uid}/{submissionId}/). Only the learner and admins
+// can read their files. Everything else is closed.
 service firebase.storage {
   match /b/{bucket}/o {
     function isAdmin() {
@@ -11,6 +12,15 @@ service firebase.storage {
     }
 
     match /tmp-signoff/{uid}/{submissionId}/{fileName} {
+      allow read: if request.auth != null && (request.auth.uid == uid || isAdmin());
+      // New files only (no overwrite), 25 MB max, from the owner.
+      allow create: if request.auth != null && request.auth.uid == uid &&
+        request.resource.size < 25 * 1024 * 1024;
+      allow update: if false;
+      allow delete: if isAdmin();
+    }
+
+    match /workplace-assessments/{uid}/{submissionId}/{fileName} {
       allow read: if request.auth != null && (request.auth.uid == uid || isAdmin());
       // New files only (no overwrite), 25 MB max, from the owner.
       allow create: if request.auth != null && request.auth.uid == uid &&

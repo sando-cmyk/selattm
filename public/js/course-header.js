@@ -29,6 +29,10 @@
                                         the menu page itself, since a "Menu"
                                         link back to the page you're already
                                         on is pointless)
+     data-brand="SELA SKILLS HUB"   -- override the wordmark text in the
+                                        top bar (defaults to "SELA CIVIL
+                                        ADVISORY", so courses that don't set
+                                        it are unchanged)
    ========================================================================== */
 (function () {
   "use strict";
@@ -43,6 +47,7 @@
 
     var title = mount.getAttribute("data-title") || document.title || "";
     var menuHref = mount.getAttribute("data-menu-href") || "menu.html";
+    var brand = mount.getAttribute("data-brand") || "SELA CIVIL ADVISORY";
     var hideMenuLink = mount.getAttribute("data-hide-menu-link") === "true";
     var menuSlot = hideMenuLink ? "<div></div>" : '<div><a href="' + menuHref + '">Menu</a></div>';
 
@@ -50,7 +55,7 @@
       '<div class="topbar">' +
         '<div style="display:flex;align-items:center;">' +
           '<span class="dots"><span class="dot r"></span><span class="dot a"></span><span class="dot g"></span></span>' +
-          '<span class="brand">SELA CIVIL ADVISORY</span>' +
+          '<span class="brand">' + escapeHtml(brand) + '</span>' +
         "</div>" +
         '<div class="title">' + escapeHtml(title) + "</div>" +
         menuSlot +

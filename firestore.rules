@@ -163,6 +163,26 @@ service cloud.firestore {
       allow update, delete: if isAdmin();
     }
 
+    // -- Risk Assessment (SSH-RA-01) workplace assessments ------------
+    // courses/ssh-risk-assessment/submit.html creates one per submission;
+    // the assessor marks it in admin.html -> Workplace Assessments
+    // (js/admin-workplace.js). Learners can only create their own, can't
+    // set a result, and can't edit after submitting.
+    match /workplace_assessments/{subId} {
+      allow create: if isSignedIn() &&
+        request.resource.data.userId == request.auth.uid &&
+        request.resource.data.courseId == "ssh-ra-01" &&
+        request.resource.data.status == "submitted" &&
+        request.resource.data.attempt is int &&
+        request.resource.data.attempt >= 1 && request.resource.data.attempt <= 20 &&
+        request.resource.data.rows is list && request.resource.data.rows.size() <= 20 &&
+        request.resource.data.files is list && request.resource.data.files.size() <= 6 &&
+        !request.resource.data.keys().hasAny(["result", "rowComments", "overallComment", "assessedAt", "assessorEmail", "voided"]);
+      allow read: if isSignedIn() &&
+        (resource.data.userId == request.auth.uid || isAdmin());
+      allow update, delete: if isAdmin();
+    }
+
     // -- every quiz / test attempt, pass or fail (js/attempt-logger.js) --
     // A learner can log their own attempts; only admins read them all.
     match /attempts/{attemptId} {

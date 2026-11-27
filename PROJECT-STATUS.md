@@ -1,6 +1,6 @@
 # selattm.com — Project Status
 
-*Last updated: 18 November 2026. Written as a handoff so a new chat can pick up without re-explaining the project. Read this file first, then `COMMANDS-REFERENCE.md` for how-to commands and `MANUAL-CHANGES-LOG.md` for the history of console-only (non-code) changes.*
+*Last updated: 27 November 2026. Written as a handoff so a new chat can pick up without re-explaining the project. Read this file first, then `COMMANDS-REFERENCE.md` for how-to commands and `MANUAL-CHANGES-LOG.md` for the history of console-only (non-code) changes.*
 
 ## What this project is
 
@@ -25,6 +25,43 @@ Deliberately **not** run yet: `node scripts/sync-courses.js`. The three new cour
 No one has purchased or completed any of these courses yet, so all of this was safe to do directly rather than staging behind a flag.
 
 ## What's been done recently (most recent first)
+
+**Sela Skills Hub Risk Assessment course SSH-RA-01, priced and with assessor-reviewed workplace assessments (27-28 Nov 2026, not yet committed or deployed).** Joseph asked for the RISS "5 2 16" Risk Assessment material (four modules of PowerPoints, narrated MP4s, Word and Excel files, in his `Risk Assessment/` OneDrive folder) to be turned into a Sela Skills Hub course. His decisions:
+- A course for the site on the shared kit, rebuilt as interactive slides rather than embedded videos, with a quiz per module and his Sela Skills Hub logo.
+- **$75 + GST** (Stripe price `price_1UgXRl0flJvw3UeNflDgUSIa`, created by Joseph).
+- An upload step, so learners' workplace assessments are reviewed by a Sela assessor.
+
+What was built:
+- **Course** `public/courses/ssh-risk-assessment/` (id `ssh-ra-01`, code `SSH-RA-01`, title "Risk Assessment", category "Health & Safety"):
+  - 68 slides, each keeping its original per-slide voice-over from the decks: 65 mp3s, about 36 min. Transcripts were machine-transcribed from the audio; none of it mentions RISS.
+  - 4 module quizzes, 80% to pass.
+  - Modules: 1 Intro, 2 Evaluating Risk, 3 Hierarchy of Controls, 4 Workplace Assessment. Workplace Assessment was module 2 in the source folders, but its narration says it ties the other three together, so it moved to last.
+  - Interactive parts in `js/ssh-interactive.js`: tap-a-cell risk matrix, rate-it-then-reveal excavation exercise, hierarchy pyramid, control-level sorter.
+  - Content styling is in `css/ssh-course.css` only.
+  - Shared kit and `/js/home-button.js` on every page, so the gate, progress-sync, attempt logging and the sequence guard all work.
+- **Workplace assessment step:** quiz4 now leads to `submit.html`.
+  - Learners submit 3 workplace risk assessments, typed into the auto-rating form and/or uploaded (up to 6 files of 25 MB) and/or as a share link.
+  - Submissions save to the new `workplace_assessments` collection, with files in Storage at `workplace-assessments/{uid}/{id}/`. This mirrors the TMP sign-off.
+  - New function `notifyOnWorkplaceAssessment` emails Joseph.
+  - The assessor reviews in the new admin tab **Workplace Assessments** (`js/admin-workplace.js`): per-assessment feedback plus an overall summary, Signed off / Not yet competent, and void. The learner is emailed through `mail` and sees the feedback on `submit.html`. They can resubmit after "Not yet", with no attempt limit.
+  - `complete.html` is the template block plus one course-specific gate: it only records the result in `submissions` once the workplace assessments are signed off. The certificate is then issued from Results & Certificates as usual.
+- **Catalog:** active, $75, real Stripe price, in `courses-import.json` and `public/data/courses.json`.
+  - `store.html` has a static fallback card and `GROUP_BY_ID` puts it in the "Other Training" tab.
+  - Also added to `js/course-map.js` and `js/course-summaries.js`.
+- **`js/course-header.js`:** new optional `data-brand` attribute. The default is unchanged; this course shows "SELA SKILLS HUB".
+- **Downloads:** `downloads/` has a corrected Risk Assessment Tool. The original form headers swapped Likelihood (1-5) and Consequence (A-E); the matrix uses numbers for consequence and letters for likelihood. There's also a branded risk-matrix PDF.
+- **Images:** the Module 4 GIF clips and most stock photos were dropped (some had third-party watermarks). Joseph to confirm rights to the photos that were kept, and to listen to slide 66, whose narration mentions a clip that's no longer there.
+
+Verified:
+- The whole course end to end against the real repo `course-progress.js`, `course-gate.js`, `course-header.js` and `course-base.css`: all 68 gates cleared, all quizzes passed. Also checked at phone width.
+- `submit.html` and the completion gate with Firebase mocked: validation, the saved document shape, and gating messages.
+- The new rules, the function and the admin tab were syntax-checked only. Test them live after deploy.
+
+Commit message: `.git-commit-msg-risk-assessment.txt`.
+
+**Deploy:** `firebase deploy --only hosting,firestore:rules,storage,functions:notifyOnWorkplaceAssessment`, then `node scripts/sync-courses.js` so the store's Firestore catalog has the course. That sync also pushes any other pending changes in `courses-import.json`. After deploy, do one real test submission as a learner, review it in admin, then complete the course.
+
+Generator scripts are in Joseph's `Risk Assessment/Sela Skills Hub course/` zip, under `_source/`. That zip is the first version; the repo copy is current.
 
 **Course Library "RCAs & TAOs" tab (19 Nov 2026, not yet deployed).** Pathway for RCA staff acting as the TAO under NZGTTM (peer review of risk assessments, regulatory approval of TMPs but not design approval, network access coordination, assurance). `PATHWAYS.rca` in store.html: steps TTM-ROLES-01, NZGTTM-01, NZGTTM-RA-01, NZGTTM-TLD-01, NZGTTM-VRU-01 (recommended), NZGTTM-SA-01 (if you audit sites); extra card for the free RCA Certificate Check (rca.html); coming soon NZGTTM-RCA-01 Reviewing a Risk-Based TMP for RCAs, NZGTTM-NAC-01 Network Access Coordination, NZGTTM-LEG-01 The Legal Framework for RCAs, NZGTTM-APM-01 Running a TTM Assurance Programme (shared with the Site Assurance tab; the All-courses total now counts shared coming-soon courses once). Sub-menu link in navigation.js. Also done this session and now live: the full release (learner IDs, companies, Company Portal, RCA check, My Certificates app, demo page with voice-over and music) and `sync-courses.js` (PTS-01 catalog fix). Deploy: hosting only.
 

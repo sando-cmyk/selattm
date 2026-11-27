@@ -134,6 +134,53 @@ exports.notifyOnTmpSignoff = onDocumentCreated(
   }
 );
 
+// notifyOnWorkplaceAssessment: a learner has submitted their three workplace
+// risk assessments for the Risk Assessment course (courses/ssh-risk-assessment).
+// Email the assessor so it can be reviewed from admin.html -> Workplace
+// Assessments.
+exports.notifyOnWorkplaceAssessment = onDocumentCreated(
+  { document: "workplace_assessments/{submissionId}", region: "australia-southeast1", database: "(default)" },
+  async (event) => {
+    const sub = event.data && event.data.data();
+    if (!sub) return;
+    const id = event.params.submissionId;
+
+    let name = "";
+    if (sub.userId) {
+      try {
+        const u = await db.collection("users").doc(sub.userId).get();
+        if (u.exists) name = [u.data().firstName, u.data().lastName].filter(Boolean).join(" ");
+      } catch (e) {
+        logger.warn("Learner profile lookup failed", { id, error: e.message });
+      }
+    }
+    const who = name || sub.email || "A learner";
+    const url = `${ADMIN_URL}#wpa`;
+    const lines = [
+      ["Learner", name || "(name not entered yet)"],
+      ["Email", sub.email || "--"],
+      ["Workplace", sub.workplace || "--"],
+      ["Submission", String(sub.attempt || "?")],
+      ["Typed assessments", String((sub.rows || []).length)],
+      ["Files", String((sub.files || []).length) + (sub.link ? " + share link" : "")],
+    ];
+    await db.collection("mail").add({
+      to: NOTIFY_TO,
+      message: {
+        subject: `Workplace assessments submitted: ${who} (Risk Assessment)`,
+        text: `${who} has submitted their workplace risk assessments for the Risk Assessment course (SSH-RA-01).\n\n` +
+          lines.map(([k, v]) => `${k}: ${v}`).join("\n") + `\n\nReview them: ${url}`,
+        html: `<p><strong>${esc(who)}</strong> has submitted their workplace risk assessments for the Risk Assessment course (SSH-RA-01).</p>` +
+          `<table cellpadding="4" style="border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px;">` +
+          lines.map(([k, v]) => `<tr><td style="color:#666;padding-right:14px;">${esc(k)}</td><td>${esc(v)}</td></tr>`).join("") +
+          `</table><p><a href="${url}">Open Admin to review them</a></p>`,
+      },
+      meta: { type: "workplace-assessment-submitted", submissionId: id, queuedAt: new Date().toISOString() },
+    });
+    logger.info("Workplace assessment notice queued", { id, email: sub.email });
+  }
+);
+
 // ============================================================================
 // Learner IDs: SELA1000 (Craig), then SELA1001, SELA1002 ... in join order.
 // Stored on learner_profiles/{email}.learnerId. The next number lives in

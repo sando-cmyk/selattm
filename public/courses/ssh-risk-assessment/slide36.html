@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Practice: rate the risk — Risk Assessment — Sela Skills Hub</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="../../css/course-base.css">
+<link rel="stylesheet" href="css/ssh-course.css">
+</head>
+<body data-course-id="ssh-ra-01" data-course-total-slides="68" data-course-quiz-ids="quiz1,quiz2,quiz3,quiz4" data-slide="36">
+
+<div id="course-header" data-title="Slide 36: Practice: rate the risk" data-brand="SELA SKILLS HUB"></div>
+
+<div class="container">
+  <div class="slide-image-wrap">
+    <div class="ssh-slide">
+      <div class="ssh-kicker">Module 2: Evaluating Risk · Practice</div>
+      <h2>Practice: rate the risk</h2>
+<p>Rate each hazard before and after the control. Compare your answer with the trainer's. In real life, reasonable people can sometimes rate differently. What matters is your reasoning.</p>
+<div class="ssh-grid">
+  <div class="ssh-scen ssh-exercise" data-ex-c="3" data-ex-l="C" data-ex-note="From the course's Risk Assessment Tool: a trip over the cable could cause a <strong>Moderate (3)</strong> injury, and with people using the walkway all day a trip is <strong>Possible (C)</strong>. That's <strong>Medium</strong>.">
+    <h4>A. Extension cable across a walkway</h4>
+  </div>
+  <div class="ssh-scen ssh-exercise" data-ex-c="1" data-ex-l="A" data-ex-note="The cable now runs along the same side as the work, so nobody has to step over it. The worst outcome is <strong>Marginal (1)</strong> and it's <strong>Rare (A)</strong>, so the rating is <strong>Low</strong>, with no further action needed.">
+    <h4>A (after control). Cable rerouted and plugged in on the same side as the work</h4>
+  </div>
+</div>
+    </div>
+  </div>
+
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/slide36.mp3" preload="auto" autoplay></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+      <label>Speed:
+        <select id="speedSelect">
+          <option value="0.85">Slow</option>
+          <option value="1" selected>Normal</option>
+          <option value="1.25">Fast</option>
+        </select>
+      </label>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">Now it is time to complete the following exercises to identify hazards and provide risk ratings, to demonstrate the process of risk reduction like we&#x27;ve just done. Feel free to go back over this module again if you think it will help you understand better before completing these exercises.</div>
+  </div>
+
+  <div class="nav-row">
+    <a class="btn" href="menu.html">&larr; Menu</a>
+    <span style="color:#888;font-size:13px;">Slide 36 of 68</span>
+    <a class="btn amber" href="quiz2.html">Module check &rarr;</a>
+  </div>
+</div>
+
+<script src="../../js/course-header.js"></script>
+<script src="../../js/course-progress.js"></script>
+<script src="js/audio_narration.js"></script>
+<script src="js/ssh-interactive.js"></script>
+<script>
+  var audioEl = document.getElementById('narrationAudio');
+  if (audioEl) {
+    Narration.init({
+      audio: audioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      speedSelect: document.getElementById('speedSelect'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox')
+    });
+  }
+</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

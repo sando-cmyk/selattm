@@ -1,0 +1,12 @@
+{
+  "id": "ssh-ra-01",
+  "code": "SSH-RA-01",
+  "title": "Risk Assessment",
+  "description": "For managers and supervisors: identify hazards, rate risk with a risk matrix and choose controls using the hierarchy of controls, then submit three risk assessments from your own workplace for review and sign-off by a Sela assessor.",
+  "category": "Health & Safety",
+  "price": 75,
+  "currency": "NZD",
+  "status": "active",
+  "stripePriceId": "price_1UgXRl0flJvw3UeNflDgUSIa",
+  "launchPath": "/courses/ssh-risk-assessment/index.html"
+}

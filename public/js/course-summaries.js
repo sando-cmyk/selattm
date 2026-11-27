@@ -321,6 +321,27 @@ export const COURSE_SUMMARIES = {
     ],
     assessment: "A check-in question after each module. The formal course test (30 multiple-choice questions, open book, 60 minutes, 80% pass mark) is taken separately in Moodle, followed by an e-logbook and interview for the Lantra qualification.",
   },
+
+  "ssh-ra-01": {
+    format: "Online, self-paced · 4 modules, 68 narrated slides · approx. 45–60 minutes, plus a workplace activity",
+    audience: "Managers, supervisors, PCBUs, contractors and the self-employed who carry out risk assessments or make sure they are done.",
+    overview: "A general workplace risk assessment course: what a risk assessment is and why it is a legal duty, how to rate risk with a risk matrix, how to choose controls using the hierarchy of controls, and how to assess your own workplace.",
+    covers: [
+      "The purpose of a risk assessment, PCBU duties, 'reasonably practicable' and consultation with workers",
+      "Key terms: hazard, risk, potential, likelihood and harm",
+      "The four-step process: identify, assess, control and review",
+      "Evaluating risk with a 5x5 consequence and likelihood matrix, and what Low, Medium and High mean",
+      "The hierarchy of controls, example control measures, and proactive and reactive monitoring",
+      "Workplace assessment: environment, tools, how work is performed, people and change",
+    ],
+    demonstrates: [
+      "Identifies hazards and who might be harmed, including people at greater risk",
+      "Rates a risk by consequence and likelihood, and re-rates it with controls in place",
+      "Chooses controls in hierarchy order and explains why PPE is the last resort",
+      "Completes three workplace risk assessments with controls and residual risk, signed off by a Sela assessor",
+    ],
+    assessment: "A knowledge check at the end of each of the 4 modules (6–8 questions), 80% required to pass each. Every slide must be completed. Then three risk assessments from the learner's own workplace, submitted online (typed into the course form and/or uploaded), reviewed and signed off by a Sela assessor with written feedback.",
+  },
 };
 
 const esc = v => String(v ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));

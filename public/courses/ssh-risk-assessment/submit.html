@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Submit your workplace assessments — Risk Assessment — Sela Skills Hub</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="../../css/course-base.css">
+<link rel="stylesheet" href="css/ssh-course.css">
+</head>
+<body data-course-id="ssh-ra-01" data-course-total-slides="68" data-course-quiz-ids="quiz1,quiz2,quiz3,quiz4">
+
+<div id="course-header" data-title="Submit your workplace assessments" data-brand="SELA SKILLS HUB"></div>
+
+<div class="container">
+  <div class="slide-image-wrap">
+    <div class="ssh-slide">
+      <div class="ssh-kicker">Module 4 · Workplace assessment</div>
+      <h2>Submit your workplace assessments</h2>
+      <div id="wpa-status" class="ssh-callout blue" aria-live="polite">Checking your submission&hellip;</div>
+
+      <div id="wpa-howto">
+        <p>Send in your <strong>three risk assessments from your own workplace</strong> for review by a Sela assessor. You can:</p>
+        <ul class="ssh-list blue">
+          <li><strong>type them into the form below</strong>: the ratings work themselves out from the risk matrix, or</li>
+          <li><strong>upload your completed form</strong>: the course Risk Assessment Tool or your company's own, as a photo, PDF, Word or Excel file, or</li>
+          <li>both, if you'd like to add photos of the hazards.</li>
+        </ul>
+        <p class="ssh-muted">The assessor checks that each hazard is clearly described, rated sensibly with the matrix, controlled using the hierarchy of controls, and re-rated with the control in place. You'll get an email when it has been reviewed, usually within 5 working days. Remove personal or client-confidential information you don't have permission to share.</p>
+      </div>
+
+      <form id="wpa-form" hidden>
+        <h3>Your three assessments</h3>
+        <div data-ssh-form data-rows="3">
+          <div class="ssh-matrix-wrap"><table class="ssh-form">
+            <thead><tr><th>#</th><th>Hazard / risk</th><th>Consequence (1–5)</th><th>Likelihood (A–E)</th><th>Rating</th><th>Control / action</th><th>Consequence after</th><th>Likelihood after</th><th>Residual rating</th></tr></thead>
+            <tbody></tbody>
+          </table></div>
+          <div class="ssh-noprint"><button type="button" class="ssh-btn ghost" data-add-row>+ Add a row</button></div>
+        </div>
+
+        <h3>Upload your form or photos (optional)</h3>
+        <input type="file" id="wpa-files" multiple accept=".pdf,.doc,.docx,.xls,.xlsx,.png,.jpg,.jpeg,.heic">
+        <p class="ssh-muted">Up to 6 files, 25&nbsp;MB each. Photos from your phone are fine.</p>
+        <ul class="ssh-list blue" id="wpa-file-list"></ul>
+
+        <label class="ssh-muted" for="wpa-link" style="display:block;margin-top:10px;">Or a share link (OneDrive, Google Drive or Dropbox the assessor can open)</label>
+        <input type="url" id="wpa-link" maxlength="500" placeholder="https://" style="width:100%;padding:8px;border:1px solid #c9d1da;border-radius:6px;">
+
+        <label class="ssh-muted" for="wpa-workplace" style="display:block;margin-top:10px;">Workplace and your role</label>
+        <input type="text" id="wpa-workplace" maxlength="200" placeholder="e.g. Whangamatā depot, site supervisor" style="width:100%;padding:8px;border:1px solid #c9d1da;border-radius:6px;">
+
+        <label class="ssh-muted" for="wpa-notes" style="display:block;margin-top:10px;">Notes for the assessor (optional)</label>
+        <textarea id="wpa-notes" maxlength="3000" rows="3" style="width:100%;padding:8px;border:1px solid #c9d1da;border-radius:6px;font:inherit;" placeholder="Anything the assessor should know. On a resubmission, say what you changed."></textarea>
+
+        <label style="display:block;margin-top:12px;"><input type="checkbox" id="wpa-declare"> I declare these assessments are my own work, from my own workplace, and I have permission to share the information in them.</label>
+        <div class="ssh-gauge" id="wpa-bar" style="display:none;background:#e1e6ec;"><span class="l" style="flex:0 0 0%;"></span></div>
+        <p id="wpa-err" style="color:var(--risk-high);font-weight:bold;"></p>
+        <button type="submit" class="ssh-btn" id="wpa-submit">Submit for review</button>
+      </form>
+
+      <div id="wpa-history" hidden>
+        <h3>Your submissions</h3>
+        <div id="wpa-history-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="nav-row">
+    <a class="btn" href="menu.html">&larr; Menu</a>
+    <span style="color:#888;font-size:13px;">Workplace assessment</span>
+    <a class="btn amber" href="complete.html">Course completion &rarr;</a>
+  </div>
+</div>
+
+<script src="../../js/course-header.js"></script>
+<script src="../../js/course-progress.js"></script>
+<script src="js/ssh-interactive.js"></script>
+<script type="module">
+import { app, auth, db, onAuthStateChanged, doc, getDoc, setDoc, collection, getDocs } from "/js/firebase-init.js";
+import { query, where } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+import { getStorage, ref, uploadBytesResumable } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-storage.js";
+
+const COURSE = { courseId: "ssh-ra-01", courseCode: "SSH-RA-01", courseTitle: "Risk Assessment" };
+const COLL = "workplace_assessments";
+const MAX_FILES = 6, MAX_MB = 25, ROWS_NEEDED = 3;
+
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" }[c]));
+const fmt = iso => iso ? new Date(iso).toLocaleString("en-NZ", { dateStyle:"medium", timeStyle:"short" }) : "--";
+const badge = r => r ? `<span class="ssh-rating ${r[0]}">${esc(r)}</span>` : "–";
+function status(cls, html) { const el = $("wpa-status"); el.className = "ssh-callout " + cls; el.innerHTML = html; }
+
+async function hasAccess(user) {
+  try { if ((await getDoc(doc(db, "admins", user.uid))).exists()) return true; } catch (e) {}
+  const email = (user.email || "").trim().toLowerCase();
+  try {
+    const g = await getDoc(doc(db, "grants", email));
+    if (g.exists()) { const d = g.data(); if (d.allCourses || (d.courseIds || []).includes(COURSE.courseId)) return true; }
+  } catch (e) {}
+  try {
+    const c = await getDoc(doc(db, "courses", COURSE.courseId));
+    const ids = c.exists() ? [c.data().stripePriceId, ...(c.data().legacyStripePriceIds || [])].filter(Boolean) : [];
+    if (ids.length) {
+      const pays = await getDocs(query(collection(db, "customers", user.uid, "payments"), where("status", "==", "succeeded")));
+      let ok = false;
+      pays.forEach(p => (p.data().items || []).forEach(i => { if (i && i.price && ids.includes(i.price.id)) ok = true; }));
+      if (ok) return true;
+    }
+  } catch (e) {}
+  return false;
+}
+
+function rowsTable(rows, comments) {
+  if (!rows || !rows.length) return "";
+  return `<div class="ssh-matrix-wrap"><table class="ssh-form" style="min-width:0"><thead><tr><th>#</th><th>Hazard</th><th>Rating</th><th>Control</th><th>Residual</th></tr></thead><tbody>` +
+    rows.map((r, i) => `<tr><td>${i + 1}</td><td>${esc(r.hazard)}</td><td>${badge(r.rating)}</td><td>${esc(r.control)}</td><td>${badge(r.residualRating)}</td></tr>` +
+      (comments && comments[i] ? `<tr><td></td><td colspan="4"><div class="ssh-callout amber" style="margin:0"><strong>Assessor:</strong> ${esc(comments[i])}</div></td></tr>` : "")).join("") +
+    `</tbody></table></div>`;
+}
+
+function renderHistory(subs) {
+  if (!subs.length) return;
+  $("wpa-history").hidden = false;
+  $("wpa-history-list").innerHTML = subs.slice().reverse().map(s => {
+    const res = s.status === "assessed"
+      ? (s.result === "competent" ? '<span class="ssh-rating L">Signed off</span>' : '<span class="ssh-rating H">Not yet competent</span>')
+      : '<span class="ssh-rating M">Awaiting review</span>';
+    return `<div class="ssh-card" style="margin-bottom:12px"><h4>Submission ${esc(s.attempt)} ${res}</h4>
+      <div class="ssh-muted">Submitted ${fmt(s.submittedAt)}${s.assessedAt ? ` · Reviewed ${fmt(s.assessedAt)}` : ""} · ${(s.files || []).length} file(s)${s.link ? " + share link" : ""}</div>
+      ${s.status === "assessed" && s.overallComment ? `<div class="ssh-callout blue"><strong>Assessor's summary:</strong> ${esc(s.overallComment).replace(/\n/g, "<br>")}</div>` : ""}
+      ${rowsTable(s.rows, s.status === "assessed" ? s.rowComments : null)}</div>`;
+  }).join("");
+}
+
+let selected = [];
+$("wpa-files").addEventListener("change", e => {
+  selected = Array.from(e.target.files || []);
+  $("wpa-file-list").innerHTML = selected.map(f => `<li>${esc(f.name)} (${(f.size / 1048576).toFixed(1)} MB)</li>`).join("");
+});
+
+onAuthStateChanged(auth, async user => {
+  if (!user || user.isAnonymous) {
+    return status("amber", `<strong>Please sign in first.</strong> Your submission is saved against your Sela account. <a href="/login.html">Sign in</a>, then open this course again from Your Courses.`);
+  }
+  let subs = [];
+  try {
+    const snap = await getDocs(query(collection(db, COLL), where("userId", "==", user.uid)));
+    snap.forEach(d => subs.push({ _id: d.id, ...d.data() }));
+  } catch (e) { console.warn("[SSH-RA-01] history load failed", e); }
+  subs = subs.filter(s => !s.voided).sort((a, b) => (a.attempt || 0) - (b.attempt || 0));
+  renderHistory(subs);
+
+  const passed = subs.find(s => s.result === "competent");
+  const pending = subs.find(s => s.status !== "assessed");
+  if (passed) {
+    $("wpa-howto").hidden = true;
+    return status("", `<strong>Signed off.</strong> Your workplace assessments were signed off on ${fmt(passed.assessedAt)}. Go to <a href="complete.html">Course completion</a> to finish the course.`);
+  }
+  if (pending) {
+    $("wpa-howto").hidden = true;
+    return status("amber", `<strong>Awaiting review.</strong> You submitted on ${fmt(pending.submittedAt)}. You'll get an email when the assessor has reviewed it.`);
+  }
+  if (!(await hasAccess(user))) {
+    return status("amber", `<strong>You don't have access to this course yet.</strong> Purchase it from the <a href="/store.html">course library</a>, or ask your company to allocate it to you.`);
+  }
+  const attempt = subs.length + 1;
+  status("blue", attempt === 1
+    ? "<strong>Ready to submit.</strong> Fill in the form, upload your form, or both."
+    : "<strong>Ready to resubmit.</strong> Read the assessor's feedback below, update your assessments, then submit again.");
+  $("wpa-form").hidden = false;
+
+  $("wpa-form").addEventListener("submit", async e => {
+    e.preventDefault();
+    const err = $("wpa-err"); err.textContent = "";
+    const rows = SSH.readForm();
+    const complete = rows.filter(r => r.hazard && r.rating && r.control && r.residualRating);
+    const link = $("wpa-link").value.trim();
+    const hasUpload = selected.length || link;
+    if (complete.length < ROWS_NEEDED && !hasUpload) {
+      return (err.textContent = `Fill in all columns for ${ROWS_NEEDED} assessments (${complete.length} done so far), or upload your completed form.`);
+    }
+    if (selected.length > MAX_FILES) return (err.textContent = `Please attach no more than ${MAX_FILES} files.`);
+    const big = selected.find(f => f.size > MAX_MB * 1048576);
+    if (big) return (err.textContent = `${big.name} is over ${MAX_MB} MB. Please make it smaller or use a share link.`);
+    if (!$("wpa-declare").checked) return (err.textContent = "Please tick the declaration.");
+
+    const btn = $("wpa-submit"); btn.disabled = true; btn.textContent = "Uploading...";
+    const subRef = doc(collection(db, COLL));
+    const files = [];
+    try {
+      if (selected.length) {
+        const storage = getStorage(app);
+        const total = selected.reduce((n, f) => n + f.size, 0); let done = 0;
+        const bar = $("wpa-bar"); bar.style.display = "flex";
+        for (const f of selected) {
+          const safe = f.name.replace(/[^\w.\- ]+/g, "_").slice(-120);
+          const path = `workplace-assessments/${user.uid}/${subRef.id}/${safe}`;
+          await new Promise((resolve, reject) => {
+            const task = uploadBytesResumable(ref(storage, path), f, { contentType: f.type || "application/octet-stream" });
+            task.on("state_changed", s => { bar.firstElementChild.style.flexBasis = Math.round(((done + s.bytesTransferred) / total) * 100) + "%"; }, reject, resolve);
+          });
+          done += f.size;
+          files.push({ name: f.name, path, size: f.size, contentType: f.type || "" });
+        }
+      }
+      btn.textContent = "Submitting...";
+      await setDoc(subRef, {
+        userId: user.uid,
+        email: (user.email || "").toLowerCase(),
+        name: user.displayName || "",
+        courseId: COURSE.courseId,
+        attempt,
+        workplace: $("wpa-workplace").value.trim(),
+        rows,
+        link,
+        notes: $("wpa-notes").value.trim(),
+        files,
+        declaration: true,
+        status: "submitted",
+        submittedAt: new Date().toISOString(),
+      });
+      location.reload();
+    } catch (ex) {
+      console.error("[SSH-RA-01] submit failed", ex);
+      err.textContent = selected.length && !files.length
+        ? "Your files couldn't be uploaded. Try again, or use a share link instead."
+        : "Your submission couldn't be saved: " + (ex.message || ex);
+      btn.disabled = false; btn.textContent = "Submit for review";
+    }
+  });
+});
+</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>
