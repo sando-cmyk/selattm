@@ -324,7 +324,7 @@ export const COURSE_SUMMARIES = {
 
   "ssh-ra-01": {
     format: "Online, self-paced · 4 modules, 68 narrated slides · approx. 45–60 minutes, plus a workplace activity",
-    audience: "Managers, supervisors, PCBUs, contractors and the self-employed who carry out risk assessments or make sure they are done.",
+    audience: "Staff at every level, from frontline workers and team leaders to supervisors and managers, plus PCBUs, contractors and the self-employed. It lets everyone demonstrate their understanding of risk assessment, whether they carry out assessments or work under them.",
     overview: "A general workplace risk assessment course: what a risk assessment is and why it is a legal duty, how to rate risk with a risk matrix, how to choose controls using the hierarchy of controls, and how to assess your own workplace.",
     covers: [
       "The purpose of a risk assessment, PCBU duties, 'reasonably practicable' and consultation with workers",
