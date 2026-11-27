@@ -297,6 +297,7 @@
       <a href="#all" data-group="all">All courses <span class="tab-count"></span></a>
       <a href="#barrier" data-group="barrier">Barrier Training <span class="tab-count"></span></a>
       <a href="#ttm" data-group="ttm">TTM Training <span class="tab-count"></span></a>
+      <a href="#risk" data-group="risk">Risk Assessment <span class="tab-count"></span></a>
       <a href="#tmp" data-group="tmp">TMP Planners &amp; Designers <span class="tab-count"></span></a>
       <a href="#assurance" data-group="assurance">TTM Site Assurance <span class="tab-count"></span></a>
       <a href="#rca" data-group="rca">RCAs &amp; TAOs <span class="tab-count"></span></a>
@@ -526,6 +527,7 @@
     const LIBRARY_GROUPS = [
       { key: "barrier", label: "Barrier Training" },
       { key: "ttm", label: "TTM Training" },
+      { key: "risk", label: "Risk Assessment" },
       { key: "tmp", label: "TMP Planners & Designers" },
       { key: "assurance", label: "TTM Site Assurance" },
       { key: "rca", label: "RCAs & TAOs" },
@@ -605,6 +607,20 @@
           desc: "What an RCA can and can't require: the Land Transport Act, the Traffic Control Devices Rule, temporary speed limits under the Setting of Speed Limits Rule 2024, utility access, and overlapping duties under HSWA." },
         { code: "NZGTTM-APM-01", title: "Running a TTM Assurance Programme",
           desc: "For clients, RCAs and principals: setting up assurance under the NZGTTM quality assurance and control guidance, who does what, choosing which sites to check by risk, reporting trends and closing out corrective actions." },
+      ],
+    };
+    // Risk Assessment pathway (added 28 Nov 2026): the general Sela Skills Hub
+    // Risk Assessment course first, then the TTM courses that apply risk
+    // assessment to road work. Courses keep their own category tab as well.
+    PATHWAYS.risk = {
+      intro: "Start with <strong>Risk Assessment</strong>, the core skills for any workplace: identify hazards, rate risk with a risk matrix, choose controls using the hierarchy of controls, and have three assessments from your own workplace signed off by a Sela assessor. Working in temporary traffic management? Carry on with <strong>NZGTTM Essentials</strong> and <strong>NZGTTM Risk Assessment &amp; TMP Fundamentals</strong> to apply the same thinking to road work, add <strong>Force &amp; the Body</strong> and <strong>Vulnerable Road Users</strong> to understand who gets hurt and how badly, and take <strong>Site Assurance Assessor</strong> if you check other people's sites.",
+      steps: [
+        { id: "ssh-ra-01", step: "Step 1 · Start here" },
+        { id: "nzgttm-01", step: "Step 2 · TTM foundation" },
+        { id: "nzgttm-ra-01", step: "Step 3 · TTM risk assessment" },
+        { id: "ttm-fb-01", step: "Option · Severity of harm", optional: true },
+        { id: "nzgttm-vru-01", step: "Option · Who is at risk", optional: true },
+        { id: "nzgttm-sa-01", step: "Option · If you check sites", optional: true },
       ],
     };
     // Explicit placement by course id; anything new falls back to its category.

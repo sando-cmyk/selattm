@@ -26,6 +26,8 @@ No one has purchased or completed any of these courses yet, so all of this was s
 
 ## What's been done recently (most recent first)
 
+**Course Library "Risk Assessment" tab (28 Nov 2026, not yet committed).** Joseph asked for a Risk Assessment category that also offers related TTM courses. Added as a pathway (`PATHWAYS.risk` in store.html, same mechanism as TMP Planners / Site Assurance / RCAs), placed after TTM Training: SSH-RA-01 (start here), NZGTTM-01, NZGTTM-RA-01, then options TTM-FB-01, NZGTTM-VRU-01, NZGTTM-SA-01. Link added to the library sub-menu in navigation.js. Checked rendering with the static fallback catalog: tab shows 6 courses with step badges. Commit: `.git-commit-msg-risk-tab.txt`. Deploy: push only (GitHub deploys hosting).
+
 **Sela Skills Hub Risk Assessment course SSH-RA-01, priced and with assessor-reviewed workplace assessments (27-28 Nov 2026, not yet committed or deployed).** Joseph asked for the RISS "5 2 16" Risk Assessment material (four modules of PowerPoints, narrated MP4s, Word and Excel files, in his `Risk Assessment/` OneDrive folder) to be turned into a Sela Skills Hub course. His decisions:
 - A course for the site on the shared kit, rebuilt as interactive slides rather than embedded videos, with a quiz per module and his Sela Skills Hub logo.
 - **$75 + GST** (Stripe price `price_1UgXRl0flJvw3UeNflDgUSIa`, created by Joseph).

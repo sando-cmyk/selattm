@@ -22,6 +22,16 @@ Why: the problem it was fixing, or the reason for the change
 
 ---
 
+## 2026-11-28 — Stripe — Risk Assessment (SSH-RA-01) price created
+Who: Joseph, in the Stripe Dashboard
+What: Created price `price_1UgXRl0flJvw3UeNflDgUSIa`, $75 NZD + GST, for the Sela Skills Hub Risk Assessment course (`ssh-ra-01`).
+Why: New course going on sale (commit 92faa80). Catalog synced to Firestore with `node scripts/sync-courses.js` the same day.
+
+## 2026-11-28 — Firebase — Storage set up
+Who: Joseph, Firebase Console -> Storage -> Get Started, then `firebase deploy --only storage`
+What: Created the project's default Storage bucket and deployed `storage.rules`. Answered Yes when the CLI asked to grant Cloud Storage an IAM role for cross-service rules (needed because the rules check the Firestore `admins` collection).
+Why: The first deploy for the Risk Assessment course (commit 92faa80) failed with "Firebase Storage has not been set up". Learner file uploads for the Risk Assessment workplace assessments and the TMP Design Practical Sign-off both need Storage, so TMP sign-off uploads can't have worked before this either.
+
 ## 2026-11-18 — Firebase — Stripe webhook secret updated (paid learners not getting access)
 Who: Joseph, in Firebase Console → Extensions → Run Payments with Stripe → Reconfigure
 What: Copied the signing secret (`whsec_…`) from Stripe → Workbench → Webhooks →

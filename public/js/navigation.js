@@ -29,6 +29,7 @@ const NAV_LINKS = [
     children: [
       { href: "store.html#barrier", label: "Barrier Training" },
       { href: "store.html#ttm", label: "TTM Training" },
+      { href: "store.html#risk", label: "Risk Assessment" },
       { href: "store.html#tmp", label: "TMP Planners & Designers" },
       { href: "store.html#assurance", label: "TTM Site Assurance" },
       { href: "store.html#rca", label: "RCAs & TAOs" },
