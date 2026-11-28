@@ -27,12 +27,11 @@ const NAV_LINKS = [
     href: "store.html", label: "Public Course Library",
     // Sub-menu: opens the library on that category's tab (store.html#...).
     children: [
-      { href: "store.html#barrier", label: "Barrier Training" },
-      { href: "store.html#ttm", label: "TTM Training" },
-      { href: "store.html#risk", label: "Risk Assessment" },
+      { href: "store.html#frontline", label: "Frontline TTM Workers" },
       { href: "store.html#tmp", label: "TMP Planners & Designers" },
-      { href: "store.html#assurance", label: "TTM Site Assurance" },
-      { href: "store.html#rca", label: "RCAs & TAOs" },
+      { href: "store.html#assurance", label: "TTM Assurance" },
+      { href: "store.html#rca", label: "RCA / TAO" },
+      { href: "store.html#barrier", label: "Barrier Training" },
       { href: "store.html#other", label: "Other Training" },
     ],
   },

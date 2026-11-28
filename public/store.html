@@ -295,12 +295,11 @@
          store.html#barrier / #ttm / #tmp / #assurance / #rca / #other) -->
     <nav class="library-tabs" id="library-tabs" aria-label="Course categories" style="display:none;">
       <a href="#all" data-group="all">All courses <span class="tab-count"></span></a>
-      <a href="#barrier" data-group="barrier">Barrier Training <span class="tab-count"></span></a>
-      <a href="#ttm" data-group="ttm">TTM Training <span class="tab-count"></span></a>
-      <a href="#risk" data-group="risk">Risk Assessment <span class="tab-count"></span></a>
+      <a href="#frontline" data-group="frontline">Frontline TTM Workers <span class="tab-count"></span></a>
       <a href="#tmp" data-group="tmp">TMP Planners &amp; Designers <span class="tab-count"></span></a>
-      <a href="#assurance" data-group="assurance">TTM Site Assurance <span class="tab-count"></span></a>
-      <a href="#rca" data-group="rca">RCAs &amp; TAOs <span class="tab-count"></span></a>
+      <a href="#assurance" data-group="assurance">TTM Assurance <span class="tab-count"></span></a>
+      <a href="#rca" data-group="rca">RCA / TAO <span class="tab-count"></span></a>
+      <a href="#barrier" data-group="barrier">Barrier Training <span class="tab-count"></span></a>
       <a href="#other" data-group="other">Other Training <span class="tab-count"></span></a>
     </nav>
 
@@ -520,19 +519,23 @@
     import { courseOutlineHtml } from "./js/course-summaries.js";
 
     // ---- Course Library sub-menus ------------------------------------------
-    // Barrier / TTM / Other are categories: every live course sits in one.
-    // TMP Planners and TTM Site Assurance are pathways: copies of the relevant
-    // course cards in order (the course keeps its own category too), any extra
-    // cards, then "Coming soon" placeholders with a "Register interest" link.
+    // Every tab is a pathway (restructured 28 Nov 2026): copies of the
+    // relevant course cards in order, with a step badge, any extra cards, then
+    // "Coming soon" placeholders with a "Register interest" link. A course can
+    // sit in several tabs (e.g. SSH-RA-01 Risk Assessment is in most of them).
+    // "All courses" lists every live course once, plus each coming-soon course
+    // once. "Other Training" also picks up any live course that isn't in any
+    // other tab, so a new course never disappears from the library.
     const LIBRARY_GROUPS = [
-      { key: "barrier", label: "Barrier Training" },
-      { key: "ttm", label: "TTM Training" },
-      { key: "risk", label: "Risk Assessment" },
+      { key: "frontline", label: "Frontline TTM Workers" },
       { key: "tmp", label: "TMP Planners & Designers" },
-      { key: "assurance", label: "TTM Site Assurance" },
-      { key: "rca", label: "RCAs & TAOs" },
+      { key: "assurance", label: "TTM Assurance" },
+      { key: "rca", label: "RCA / TAO" },
+      { key: "barrier", label: "Barrier Training" },
       { key: "other", label: "Other Training" },
     ];
+    // Old tab links (#ttm, #risk) still land somewhere sensible.
+    const TAB_ALIASES = { ttm: "frontline", risk: "frontline" };
     const PATHWAYS = {
       tmp: {
         intro: "For people who write TMPs and draw TMDs. Work through these in order: <strong>NZGTTM Essentials</strong>, then <strong>Risk Assessment</strong> to choose the controls, <strong>Vulnerable Road Users</strong> (recommended), then <strong>Layouts and Dimensions</strong> to turn them into a layout. Finish with the <strong>Practical Sign-off</strong>: submit a real TMP for assessment by a Sela assessor. More planner courses are on the way &ndash; register your interest below.",
@@ -542,6 +545,8 @@
           { id: "nzgttm-vru-01", step: "Step 3 · Recommended", optional: true },
           { id: "nzgttm-tld-01", step: "Step 4 · Layouts and dimensions" },
           { id: "nzgttm-tmp-ps", step: "Step 5 · Practical sign-off" },
+          { id: "ttm-eng-01", step: "Option · Engineering behind the rules", optional: true },
+          { id: "ssh-ra-01", step: "Option · Risk assessment basics", optional: true },
         ],
         // When one is built, delete it here and add it to steps instead.
         soon: [
@@ -560,6 +565,7 @@
         steps: [
           { id: "nzgttm-sa-01", step: "Step 1 · Assessor course" },
           { id: "sela-sat-01", step: "Step 2 · The Sela app" },
+          { id: "ssh-ra-01", step: "Recommended · Risk assessment basics", optional: true },
         ],
         extras: [
           { step: "Step 3 · Endorsement", code: "NZGTTM-SA-FA", title: "Supervised Field Assessments",
@@ -591,6 +597,7 @@
         { id: "nzgttm-tld-01", step: "Step 4 · Layouts and dimensions" },
         { id: "nzgttm-vru-01", step: "Recommended · Vulnerable road users", optional: true },
         { id: "nzgttm-sa-01", step: "If you audit sites", optional: true },
+        { id: "ssh-ra-01", step: "Option · Risk assessment basics", optional: true },
       ],
       extras: [
         { step: "Free for RCAs", code: "SELA-RCA", title: "RCA Certificate Check",
@@ -609,56 +616,55 @@
           desc: "For clients, RCAs and principals: setting up assurance under the NZGTTM quality assurance and control guidance, who does what, choosing which sites to check by risk, reporting trends and closing out corrective actions." },
       ],
     };
-    // Risk Assessment pathway (added 28 Nov 2026): the general Sela Skills Hub
-    // Risk Assessment course first, then the TTM courses that apply risk
-    // assessment to road work. Courses keep their own category tab as well.
-    PATHWAYS.risk = {
-      intro: "Start with <strong>Risk Assessment</strong>, open to staff at every level, from frontline workers to managers. It covers the core skills for any workplace: identify hazards, rate risk with a risk matrix, choose controls using the hierarchy of controls, and have three assessments from your own workplace signed off by a Sela assessor. Working in temporary traffic management? Carry on with <strong>NZGTTM Essentials</strong> and <strong>NZGTTM Risk Assessment &amp; TMP Fundamentals</strong> to apply the same thinking to road work, add <strong>Force &amp; the Body</strong> and <strong>Vulnerable Road Users</strong> to understand who gets hurt and how badly, and take <strong>Site Assurance Assessor</strong> if you check other people's sites.",
+    // Frontline TTM Workers pathway (added 28 Nov 2026): TCs, crew and
+    // operatives working on or near live traffic. Private courses listed
+    // here (tmw-side-road-safety, 40233-ttm-road-reserve) only show once
+    // they are made public; until then the store skips them.
+    PATHWAYS.frontline = {
+      intro: "For traffic controllers, crew and operatives who work on or near live traffic. Start with <strong>NZGTTM Essentials</strong> and <strong>Roles &amp; Responsibilities</strong> so you know how sites work and who does what. Then take <strong>Force &amp; the Body</strong> to understand why speed and separation matter, and <strong>Risk Assessment</strong> to spot hazards and show you understand the controls. Add <strong>Vulnerable Road Users</strong>, plus the equipment courses for the work you do: portable traffic signals or barrier systems.",
       steps: [
-        { id: "ssh-ra-01", step: "Step 1 · Start here" },
-        { id: "nzgttm-01", step: "Step 2 · TTM foundation" },
-        { id: "nzgttm-ra-01", step: "Step 3 · TTM risk assessment" },
-        { id: "ttm-fb-01", step: "Option · Severity of harm", optional: true },
-        { id: "nzgttm-vru-01", step: "Option · Who is at risk", optional: true },
-        { id: "nzgttm-sa-01", step: "Option · If you check sites", optional: true },
+        { id: "nzgttm-01", step: "Step 1 · Foundation" },
+        { id: "ttm-roles-01", step: "Step 2 · Who does what" },
+        { id: "ttm-fb-01", step: "Step 3 · Why speed matters" },
+        { id: "ssh-ra-01", step: "Step 4 · Risk assessment" },
+        { id: "40233-ttm-road-reserve", step: "Qualification · US 40233" },
+        { id: "nzgttm-vru-01", step: "Recommended · Vulnerable road users", optional: true },
+        { id: "tmw-side-road-safety", step: "Option · Side-road staging", optional: true },
+        { id: "pts-01", step: "Option · If you run portable signals", optional: true },
+        { id: "basic-barrier-safety", step: "Option · If you work near barriers", optional: true },
+        { id: "ashtas-01", step: "Option · If you install barriers", optional: true },
       ],
     };
-    // Explicit placement by course id; anything new falls back to its category.
-    const GROUP_BY_ID = {
-      "ashtas-01": "barrier",
-      "basic-barrier-safety": "barrier",
-      "nzgttm-01": "ttm",
-      "nzgttm-ra-01": "ttm",
-      "nzgttm-tld-01": "ttm",
-      "nzgttm-tmp-ps": "ttm",
-      "nzgttm-vru-01": "ttm",
-      "ttm-fb-01": "ttm",
-      "nzgttm-sa-01": "ttm",
-      "sela-sat-01": "ttm",
-      "ttm-roles-01": "ttm",
-      "ttm-eng-01": "ttm",
-      "pts-01": "ttm",
-      "tmw-side-road-safety": "ttm",
-      "40233-ttm-road-reserve": "ttm",
-      "ssh-ra-01": "other",
-      "book-01": "other",
+    // Barrier Training pathway.
+    PATHWAYS.barrier = {
+      intro: "For crews who work near road safety barriers, and operatives who install, maintain or repair them. Start with <strong>Working Safely Near Barrier Systems</strong>; installers go on to <strong>ASHTAS Operative</strong>. Add <strong>Risk Assessment</strong> to show you can spot hazards and choose controls on any site.",
+      steps: [
+        { id: "basic-barrier-safety", step: "Step 1 · Working near barriers" },
+        { id: "ashtas-01", step: "Step 2 · If you install barriers" },
+        { id: "ssh-ra-01", step: "Option · Risk assessment basics", optional: true },
+      ],
     };
-    function groupForCard(card) {
-      const id = card.querySelector("[data-id]")?.dataset.id || card.dataset.courseId || "";
-      if (GROUP_BY_ID[id]) return GROUP_BY_ID[id];
-      const cat = (card.dataset.category || "").toLowerCase();
-      if (/barrier/.test(cat) || /barrier/.test(id)) return "barrier";
-      if (/ttm|traffic/.test(cat)) return "ttm";
-      return "other";
-    }
+    // Other Training: Risk Assessment plus any live course in no other tab
+    // (added automatically in setupLibraryTabs).
+    PATHWAYS.other = {
+      intro: "Courses that suit any workplace, not just TTM. <strong>Risk Assessment</strong> lets staff at every level demonstrate their understanding of risk assessment.",
+      steps: [
+        { id: "ssh-ra-01", step: "All staff levels" },
+      ],
+    };
     function setupLibraryTabs() {
       const grid = document.getElementById("store-catalog-grid");
       const tabs = document.getElementById("library-tabs");
       if (!grid || !tabs) return;
       grid.querySelectorAll(".library-group-heading, .library-group-intro, .pathway-copy").forEach(h => h.remove());
       const cards = [...grid.querySelectorAll(".course-card")];
-      cards.forEach(c => { c.dataset.group = groupForCard(c); });
-      const idOf = c => c.querySelector("[data-id]")?.dataset.id || c.dataset.courseId || "";
+      // Original cards are the "All courses" list; tabs show copies.
+      cards.forEach(c => { c.dataset.group = "home"; });
+      const idOf = c => c.querySelector("[data-id]")?.dataset.id || c.dataset.courseId || (c.querySelector(".course-code")?.textContent || "").trim().toLowerCase();
+      const inSomeTab = new Set(Object.entries(PATHWAYS).filter(([k]) => k !== "other")
+        .flatMap(([, p]) => (p.steps || []).map(s => s.id)));
+      const otherSteps = PATHWAYS.other.steps.slice(0, 1).concat(
+        cards.map(idOf).filter(id => id && !inSomeTab.has(id) && id !== "ssh-ra-01").map(id => ({ id, step: "Other training" })));
       const esc = v => String(v).replace(/[&<>"]/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
       const stepBadge = (text, cls) => `<span class="pathway-step${cls ? " " + cls : ""}">${esc(text)}</span><br>`;
       const card = (group, cls, badge, c, priceHtml, ctaHtml) => {
@@ -672,8 +678,9 @@
         return el;
       };
       const pathwayCards = [];
+      const soonSeen = new Set();
       Object.entries(PATHWAYS).forEach(([group, p]) => {
-        (p.steps || []).forEach(s => {
+        (group === "other" ? otherSteps : (p.steps || [])).forEach(s => {
           const src = cards.find(c => idOf(c) === s.id);
           if (!src) return;
           const copy = src.cloneNode(true);
@@ -685,8 +692,12 @@
         });
         (p.extras || []).forEach(x => pathwayCards.push(card(group, "", stepBadge(x.step), x, esc(x.price),
           `<a class="btn-interest" href="${x.href}">${esc(x.cta)}</a>`)));
-        (p.soon || []).forEach(x => pathwayCards.push(card(group, "coming-soon", stepBadge("Coming soon", "soon"), x, "In development",
-          `<a class="btn-interest" href="contact.html?interest=${encodeURIComponent(x.title)}">Register interest</a>`)));
+        (p.soon || []).forEach(x => {
+          const el = card(group, "coming-soon", stepBadge("Coming soon", "soon"), x, "In development",
+            `<a class="btn-interest" href="contact.html?interest=${encodeURIComponent(x.title)}">Register interest</a>`);
+          if (!soonSeen.has(x.code)) { soonSeen.add(x.code); el.classList.add("soon-primary"); }
+          pathwayCards.push(el);
+        });
       });
       const allCards = cards.concat(pathwayCards);
       // Group the cards in menu order, each group under its own heading.
@@ -726,13 +737,17 @@
       const grid = document.getElementById("store-catalog-grid");
       const tabs = document.getElementById("library-tabs");
       if (!grid || !tabs) return;
-      const want = (location.hash || "#all").slice(1);
+      let want = (location.hash || "#all").slice(1);
+      want = TAB_ALIASES[want] || want;
       const key = LIBRARY_GROUPS.some(g => g.key === want) ? want : "all";
       tabs.querySelectorAll("a").forEach(a => a.classList.toggle("active", a.dataset.group === key));
-      grid.querySelectorAll(".course-card").forEach(c => { c.style.display = key === "all" || c.dataset.group === key ? "" : "none"; });
-      grid.querySelectorAll(".library-group-heading").forEach(h => { h.style.display = key === "all" ? "" : "none"; });
-      // A pathway's intro shows on its own tab, and in "All courses" under its heading.
-      grid.querySelectorAll(".library-group-intro").forEach(p => { p.style.display = key === "all" || key === p.dataset.group ? "" : "none"; });
+      // "All courses": every live course once, then each coming-soon course once.
+      grid.querySelectorAll(".course-card").forEach(c => {
+        const show = key === "all" ? (c.dataset.group === "home" || c.classList.contains("soon-primary")) : c.dataset.group === key;
+        c.style.display = show ? "" : "none";
+      });
+      grid.querySelectorAll(".library-group-heading").forEach(h => { h.style.display = "none"; });
+      grid.querySelectorAll(".library-group-intro").forEach(p => { p.style.display = key === p.dataset.group ? "" : "none"; });
     }
     window.addEventListener("hashchange", applyLibraryFilter);
 
