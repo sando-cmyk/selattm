@@ -24,19 +24,19 @@ const db = getFirestore();
 
 const NAV_LINKS = [
   {
-    href: "store.html", label: "Public Course Library",
+    href: "/store.html", label: "Public Course Library",
     // Sub-menu: opens the library on that category's tab (store.html#...).
     children: [
-      { href: "store.html#frontline", label: "Frontline TTM Workers" },
-      { href: "store.html#tmp", label: "TMP Planners & Designers" },
-      { href: "store.html#assurance", label: "TTM Assurance" },
-      { href: "store.html#rca", label: "RCA / TAO" },
-      { href: "store.html#barrier", label: "Barrier Training" },
-      { href: "store.html#other", label: "Other Training" },
+      { href: "/store.html#frontline", label: "Frontline TTM Workers" },
+      { href: "/store.html#tmp", label: "TMP Planners & Designers" },
+      { href: "/store.html#assurance", label: "TTM Assurance" },
+      { href: "/store.html#rca", label: "RCA / TAO" },
+      { href: "/store.html#barrier", label: "Barrier Training" },
+      { href: "/store.html#other", label: "Other Training" },
     ],
   },
-  { href: "about-us.html", label: "About" },
-  { href: "contact.html", label: "Contact" }
+  { href: "/about-us.html", label: "About" },
+  { href: "/contact.html", label: "Contact" }
 ];
 
 function escapeHtml(str) {
@@ -47,7 +47,7 @@ function escapeHtml(str) {
 
 function isCurrentPage(href) {
   const current = window.location.pathname.split("/").pop() || "index.html";
-  return current === href;
+  return current === href.replace(/^\//, "");
 }
 
 // Dropdown styles live here (not in a CSS file) because pages use either
@@ -92,13 +92,13 @@ function renderHeader() {
   header.innerHTML = `
     <div class="nav-container">
       <div class="logo-box">
-        <a href="index.html"><img src="img/sela-logo-transparent.png" alt="Sela Civil Advisory Ltd" class="site-logo"></a>
+        <a href="/index.html"><img src="/img/sela-logo-transparent.png" alt="Sela Civil Advisory Ltd" class="site-logo"></a>
       </div>
       <nav class="main-nav">
         <ul>
           ${linksHtml}
           <li id="nav-dynamic-links"></li>
-          <li id="nav-auth-slot"><a href="login.html" class="btn-secondary">Sign In</a></li>
+          <li id="nav-auth-slot"><a href="/login.html" class="btn-secondary">Sign In</a></li>
         </ul>
       </nav>
     </div>
@@ -109,7 +109,7 @@ function renderFooter() {
   const footer = document.getElementById("global-footer");
   if (!footer) return;
   footer.innerHTML = `<p>&copy; ${new Date().getFullYear()} Sela Civil Advisory Ltd. All rights reserved.</p>
-    <p style="font-size: 0.85rem; margin-top: 0.25rem;"><a href="rca.html" style="color: inherit;">Road Controlling Authorities: check a worker's Sela certificates</a></p>
+    <p style="font-size: 0.85rem; margin-top: 0.25rem;"><a href="/rca.html" style="color: inherit;">Road Controlling Authorities: check a worker's Sela certificates</a></p>
     <p style="font-size: 0.8rem; opacity: 0.75; margin-top: 0.25rem;">This site uses Google Analytics to count visits and see which pages are useful. We don&#39;t send your name, email or course results to Google.</p>`;
 }
 
@@ -121,7 +121,7 @@ function bindAuthState() {
 
     if (!user || user.isAnonymous) {
       if (dynamicLinks) dynamicLinks.innerHTML = "";
-      authSlot.innerHTML = `<a href="login.html" class="btn-secondary">Sign In</a>`;
+      authSlot.innerHTML = `<a href="/login.html" class="btn-secondary">Sign In</a>`;
       return;
     }
 
@@ -145,15 +145,15 @@ function bindAuthState() {
     } catch (_) {}
 
     if (dynamicLinks) {
-      let links = `<a href="learner.html"${isCurrentPage("learner.html") ? ' class="active"' : ""}>Your Courses</a>`;
+      let links = `<a href="/learner.html"${isCurrentPage("/learner.html") ? ' class="active"' : ""}>Your Courses</a>`;
       if (isCompanyContact || isAdmin) {
-        links += ` <a href="enterprise.html"${isCurrentPage("enterprise.html") ? ' class="active"' : ""}>Company Portal</a>`;
+        links += ` <a href="/enterprise.html"${isCurrentPage("/enterprise.html") ? ' class="active"' : ""}>Company Portal</a>`;
       }
       if (isRca || isAdmin) {
-        links += ` <a href="rca.html"${isCurrentPage("rca.html") ? ' class="active"' : ""}>Certificate Check</a>`;
+        links += ` <a href="/rca.html"${isCurrentPage("/rca.html") ? ' class="active"' : ""}>Certificate Check</a>`;
       }
       if (isAdmin) {
-        links += ` <a href="admin.html" style="color: var(--primary-color);"${isCurrentPage("admin.html") ? ' class="active"' : ""}>Admin</a>`;
+        links += ` <a href="/admin.html" style="color: var(--primary-color);"${isCurrentPage("/admin.html") ? ' class="active"' : ""}>Admin</a>`;
       }
       dynamicLinks.innerHTML = links;
     }
@@ -171,7 +171,7 @@ function bindAuthState() {
       signOutBtn.addEventListener("click", async () => {
         try {
           await signOut(auth);
-          window.location.href = "index.html";
+          window.location.href = "/index.html";
         } catch (err) {
           console.error("[nav] sign out error:", err);
         }

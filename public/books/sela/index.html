@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SELA TTM | SELA: How an ICU Bed, Whitebait Fritters, and an Army of AIs Built a Civil Disruptor</title>
+<meta name="description" content="Founder’s Edition by Craig (Sando) Sanders, Founding Director of Sela Civil Advisory Limited. Read it free, answer the seven Sela Field Questions, and claim the Secret Sauce at Sela Skills.">
+<meta property="og:title" content="SELA: How an ICU Bed, Whitebait Fritters, and an Army of AIs Built a Civil Disruptor">
+<meta property="og:description" content="Founder’s Edition by Craig (Sando) Sanders. Read it free and claim the Secret Sauce at Sela Skills.">
+<meta property="og:type" content="book">
+<link rel="stylesheet" href="/css/site-header.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#0f172a; --ink:#f8fafc; --muted:#94a3b8; --rule:rgba(255,255,255,.10);
+  --navy:#111c33; --navy-ink:#e2e8f0; --cone:#F2A900; --cone-deep:#F2A900;
+  --blue:#0284c7; --blue-hover:#0369a1; --sky:#38bdf8;
+  --card:rgba(30,41,59,.7); --field:#0b1222;
+  color-scheme:dark;
+  --serif:'Literata',Georgia,'Times New Roman',serif;
+  --sign:'Barlow Condensed','Arial Narrow',Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 1rem)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:1.125rem;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-color:var(--sky);text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:var(--sky)}
+:focus-visible{outline:3px solid var(--cone);outline-offset:3px}
+img{max-width:100%}
+
+/* Hero: the name, set like a road sign, with a lane line running under it */
+.hero{background:linear-gradient(180deg,#111c33,#0f172a);border-bottom:1px solid var(--rule);color:var(--navy-ink);padding:clamp(2.5rem,7vw,5rem) 1.25rem clamp(2.5rem,6vw,4rem);overflow:hidden}
+.hero-inner{max-width:62rem;margin:0 auto}
+.edition{font-family:var(--sign);font-weight:600;font-size:1.05rem;letter-spacing:.04em;color:#AEBCC8;margin:0 0 .5rem}
+.wordmark{font-family:var(--sign);font-weight:800;font-size:clamp(7rem,30vw,17rem);line-height:.8;letter-spacing:.02em;margin:0;color:#fff}
+.lane{height:.7rem;margin:1.1rem 0 1.6rem;background:repeating-linear-gradient(90deg,var(--cone) 0 3.2rem,transparent 3.2rem 5.2rem)}
+.subtitle{font-family:var(--serif);font-style:italic;font-size:clamp(1.25rem,3.2vw,1.85rem);line-height:1.35;max-width:36rem;margin:0 0 1.4rem}
+.byline{font-family:var(--sign);font-weight:500;font-size:1.25rem;margin:0;color:#D6DEE5}
+.byline strong{font-weight:700;color:#fff}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:.6rem 1.25rem;border-radius:6px;font-family:var(--sign);font-weight:700;font-size:1.15rem;letter-spacing:.02em;text-decoration:none;border:2px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer}
+.btn:hover{background:var(--blue-hover);border-color:var(--blue-hover);color:#fff}
+.btn.line{background:transparent;color:inherit;border-color:currentColor}
+.btn.line:hover{color:var(--sky);border-color:var(--sky);background:transparent}
+
+/* Reading column */
+main{max-width:40rem;margin:0 auto;padding:0 1.25rem 4rem}
+.contents{margin:3rem 0 1rem;padding:0;list-style:none;counter-reset:ch;border-top:1px solid var(--rule)}
+.contents li{border-bottom:1px solid var(--rule)}
+.contents a{display:flex;gap:1rem;align-items:baseline;padding:.7rem 0;text-decoration:none}
+.contents .n{font-family:var(--sign);font-weight:700;font-size:1.05rem;color:var(--cone-deep);min-width:5.5rem}
+.contents a:hover .t{text-decoration:underline;text-decoration-color:var(--cone)}
+.progress{font-size:.95rem;color:var(--muted);margin:.4rem 0 0}
+
+article section{padding-top:3.5rem}
+.chap-no{font-family:var(--sign);font-weight:600;font-size:1.1rem;color:var(--cone-deep);margin:0}
+h2{font-family:var(--sign);font-weight:700;font-size:clamp(2.2rem,6vw,3rem);line-height:1.02;margin:.15rem 0 1.4rem;letter-spacing:.005em}
+h3{font-family:var(--sign);font-weight:700;font-size:1.6rem;line-height:1.1;margin:2.2rem 0 .8rem}
+p{margin:0 0 1.15rem}
+blockquote{margin:1.6rem 0;padding:0 0 0 1.1rem;border-left:4px solid var(--cone);font-size:1.25rem;font-style:italic;line-height:1.5}
+blockquote p{margin:0}
+ol.principles{padding-left:1.4rem}
+ol.principles li{margin:0 0 1rem;padding-left:.3rem}
+ul.roster{padding-left:1.2rem}
+ul.roster li{margin:0 0 .5rem}
+
+/* Sela Field Question: the one interactive device, styled like a hi-vis site board */
+.fq{margin:2.4rem 0 .5rem;background:var(--card);border:2px solid var(--cone);border-radius:6px;overflow:hidden}
+.fq-head{background:var(--cone);color:#1B1B1B;font-family:var(--sign);font-weight:700;font-size:1.15rem;padding:.45rem 1rem;letter-spacing:.02em;display:flex;justify-content:space-between;gap:1rem}
+.fq-head .saved{font-weight:500;opacity:.85}
+.fq-body{padding:1rem 1rem 1.1rem}
+.fq-q{margin:0 0 .8rem;font-weight:600;line-height:1.5}
+.fq textarea{width:100%;min-height:4.2rem;resize:vertical;font:inherit;font-size:1rem;line-height:1.5;padding:.6rem .7rem;border:1.5px solid var(--rule);border-radius:4px;background:var(--field);color:var(--ink)}
+.fq textarea:focus{border-color:var(--sky);outline:none;box-shadow:0 0 0 3px rgba(56,189,248,.3)}
+.fq-note{font-size:.85rem;color:var(--muted);margin:.45rem 0 0}
+
+/* Claim the Secret Sauce */
+.claim{background:var(--navy);border:1px solid var(--rule);border-radius:12px;color:var(--navy-ink);margin:3rem 0 0;padding:2.2rem 1.25rem 2.4rem}
+.claim h3{margin-top:0;color:#fff}
+.claim ol{padding-left:1.4rem}
+.claim li{margin:0 0 .5rem}
+.claim .btn{margin-top:.5rem}
+.answers{width:100%;border-collapse:collapse;margin:1.6rem 0 1rem;font-size:.98rem}
+.answers th,.answers td{text-align:left;vertical-align:top;padding:.65rem .5rem;border-bottom:1px solid rgba(255,255,255,.18)}
+.answers th{font-family:var(--sign);font-weight:700;font-size:1.05rem;color:#AEBCC8;white-space:nowrap}
+.answers td.ans{color:#fff}
+.answers td.empty{color:#8C9BA8;font-style:italic}
+.claim-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1rem}
+.status{min-height:1.5em;font-size:.95rem;color:#C9D4DD;margin:.6rem 0 0}
+.dedication{margin-top:3rem;font-style:italic}
+.signoff{font-family:var(--sign);font-weight:600;font-size:1.25rem;line-height:1.3;margin-top:1.5rem}
+.signoff span{display:block;font-weight:500;font-size:1.05rem;color:var(--muted)}
+.local-note{text-align:center;font-size:.92rem;color:var(--muted);margin:0 0 2rem;padding:0 1.25rem}
+.scroll{overflow-x:auto}
+
+@media print{
+  .hero{background:none;color:#000}.wordmark,.subtitle,.byline,.byline strong{color:#000}
+  .actions,.claim-actions,.fq-note,.contents{display:none}
+  .claim{background:none;color:#000;margin:2rem 0 0}.claim h3,.answers td.ans{color:#000}
+  .fq{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="global-header"></header>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="edition">Founder’s Edition</p>
+    <h1 class="wordmark">SELA</h1>
+    <div class="lane" aria-hidden="true"></div>
+    <p class="subtitle">How an ICU Bed, Whitebait Fritters, and an Army of AIs Built a Civil Disruptor</p>
+    <p class="byline"><strong>Craig (Sando) Sanders</strong>, Founding Director, Sela Civil Advisory Limited</p>
+    <div class="actions">
+      <a class="btn" href="#preface">Start reading</a>
+      <a class="btn line" href="sela-founders-edition.pdf" download>Download the PDF</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <nav aria-label="Contents">
+    <ol class="contents">
+      <li><a href="#preface"><span class="n">Preface</span><span class="t">Author’s Note &amp; A Fair Warning</span></a></li>
+      <li><a href="#chapter-1"><span class="n">Chapter 1</span><span class="t">Buried or Cremated?</span></a></li>
+      <li><a href="#chapter-2"><span class="n">Chapter 2</span><span class="t">The Meaning of Sela</span></a></li>
+      <li><a href="#chapter-3"><span class="n">Chapter 3</span><span class="t">No Painkillers, Pure Signal</span></a></li>
+      <li><a href="#chapter-4"><span class="n">Chapter 4</span><span class="t">Taking Joseph’s IP &amp; The Handover Pact</span></a></li>
+      <li><a href="#chapter-5"><span class="n">Chapter 5</span><span class="t">The Glorified Search Engine Trap</span></a></li>
+      <li><a href="#chapter-6"><span class="n">Chapter 6</span><span class="t">The Evander Holyfield Method</span></a></li>
+      <li><a href="#chapter-7"><span class="n">Chapter 7</span><span class="t">Brushing Aside the Noise</span></a></li>
+      <li><a href="#chapter-8"><span class="n">Chapter 8</span><span class="t">The Footprint Ahead — And How to Claim the Secret Sauce</span></a></li>
+    </ol>
+    <p class="progress" id="progress" aria-live="polite"></p>
+  </nav>
+
+  <article>
+    <section id="preface">
+      <p class="chap-no">Preface</p>
+      <h2>Author’s Note &amp; A Fair Warning Before You Turn the Page</h2>
+      <p>This is not a book written by a Silicon Valley theorist, an academic hiding behind forty-page footnotes, or a self-appointed “AI guru” trying to flog you a $997 prompt pack.</p>
+      <p>It was born in an Intensive Care Unit bed at Waikato Hospital in Hamilton, New Zealand, while I was wired up to a wall of noisy monitors with no painkillers, an uncertain heartbeat, and a daughter calmly asking whether I wanted to be buried or cremated.</p>
+      <p>Everything inside these pages is real. The company is real. The systems are live. The results are commercial.</p>
+      <p>One ground rule before we start: as you read through these chapters, you will notice a single Sela Field Question at the end of each section. Write your answers down and keep them safe. At the back of this book, you will find out how those answers unlock the actual “Secret Sauce”—the portable, permanent plain-text blueprints we use inside Sela Civil Advisory Limited to run an army of artificial intelligence models without ever losing our intellectual property when the tech changes.</p>
+      <p>And if you are thinking about being a spoiler—posting the answers online or leaking the vault key—consider yourself warned: Sela will be hunting you down. Around here, we don’t carry passengers. You earn the right to get the recipe for the sauce.</p>
+    </section>
+
+    <section id="chapter-1">
+      <p class="chap-no">Chapter 1</p>
+      <h2>Buried or Cremated?</h2>
+      <p>If you want a reliable measure of how badly your body is misbehaving, pay attention to the nurses in the Intensive Care Unit at Waikato Hospital.</p>
+      <p>When things are routine, they chat about the weekend, the weather in Hamilton, or whatever rugby game is on that night. When things are not routine, they stop chatting and start hovering around the foot of your bed like mechanics staring at a blown gearbox.</p>
+      <p>Back in May and June of 2026, I was that blown gearbox.</p>
+      <p>Now, I will be the first to admit I am a bit of a hypochondriac and a terrible patient. I hate needles hanging out of my arms. I hate tubes. Most of all, I hate being wired up to a wall of bloody noisy machines that play a little musical chime every time my heart decides to skip a beat or wander off-script. Lying there under fluorescent lights, my primary medical diagnosis for myself was simple: there’s not really that much wrong with me, I just need to harden up a bit.</p>
+      <p>That theory held up right until my daughter, Caitlin, walked into the room, pulled up a chair, looked me dead in the eye, and asked a question I will remember for the rest of my life.</p>
+      <blockquote><p>“Dad, do you want to be buried or cremated?”</p></blockquote>
+      <p>No warm-up. No bedside manner. Just straight to logistics.</p>
+      <p>It is amazing how quickly a single sentence from your own kid can cut through fifty-four years of stubbornness. Lying there listening to the monitors beep, a cold, unmistakable thought hit me: <em>Oh, fuck. I might actually be in a bit of shit here.</em></p>
+      <p>I could write an entire chapter on the mental gymnastics that followed over the next forty-eight hours, though most of it wasn’t pretty. When you are flat on your back in ICU, you don’t get the luxury of numbing out—especially when you have cirrhosis of the liver and can’t even take a basic paracetamol for the discomfort. Everything is sharp. Every sound is loud. Every thought echoes.</p>
+      <p>To make matters worse, my mum, Gael, decided the hospital menu was an insult to human recovery and smuggled in homemade whitebait fritters. They were almost certainly contraband under every Waikato DHB dietary guideline ever written, and they were the best medicine in the building.</p>
+      <p>Between Caitlin’s blunt reality check and Mum’s contraband fritters, my heart finally started beating like it had somewhere to be.</p>
+      <p>By day three, the self-pity had worn off and been replaced by plain Kiwi bloody-mindedness. I looked at the ceiling, listened to the machines play their little symphony, and made an executive decision: <em>They can all get fucked. I’m not going to die.</em></p>
+      <p>Ironically enough, the moment I decided to live, my brain immediately started thinking about roads.</p>
+      <p>A few months later, here I am. Slightly modified with an Implantable Cardioverter-Defibrillator (ICD) wired straight into my heart, still rebuilding muscle, breathing well, and—aside from the occasional unexpected jolt when the ICD decides to remind me who’s boss—in pretty reasonable health. You don’t walk out of an ICU stay like that with the same patience for nonsense you had going in.</p>
+      <aside class="fq" data-q="1" aria-labelledby="fq1">
+        <div class="fq-head"><span id="fq1">Sela Field Question 1</span><span class="saved"></span></div>
+        <div class="fq-body">
+          <p class="fq-q">When the author lay in Waikato Hospital ICU without painkillers, what specific meal did his mum Gael smuggle in that helped get his heart going again?</p>
+          <textarea aria-label="Your answer to Sela Field Question 1" placeholder="Your answer"></textarea>
+        </div>
+      </aside>
+    </section>
+
+    <section id="chapter-2">
+      <p class="chap-no">Chapter 2</p>
+      <h2>The Meaning of Sela</h2>
+      <p>Names matter. If you pick a corporate name out of a hat or stitch together three meaningless syllables so it looks tidy on a LinkedIn banner, your business will have the backbone of wet cardboard the first time it takes a punch.</p>
+      <p>When I started sketching out what would become Sela Civil Advisory Limited, I didn’t want a flashy consulting name. I wanted a name that carried weight.</p>
+      <p>In ancient history and biblical texts, <strong>Sela means a rock, a cliff stronghold, a place of safety.</strong></p>
+      <p>When your heart has been misfiring in an intensive care ward, “a place of safety” stops being a poetic phrase and becomes the only metric that counts. My mum Gael was my Sela when I needed one most—steady, unapologetic, showing up when it mattered without fuss.</p>
+      <p>When my business partner Joseph Rosendaal and I looked at the civil construction and Temporary Traffic Management (TTM) industry in New Zealand, we saw an industry desperately in need of the exact same thing.</p>
+      <p>Every single day across this country, roading crews stand inches away from live traffic moving at 100 kilometres an hour. Between a human being in high-vis and two tonnes of steel travelling at highway speed sits a line of plastic cones, a truck-mounted attenuator, and a compliance system that too often treats safety as a box-ticking paperwork exercise rather than a life-or-death discipline.</p>
+      <p>Somewhere along the line, parts of the industry forgot what the cones were actually there for. Compliance became theatre. Audits became bureaucratic turf wars. Massive volumes of dense documents were produced to cover backsides in boardrooms while the people on the asphalt were left hoping the plan on paper matched the reality on the road.</p>
+      <p>Joseph and I share a simple, non-negotiable belief: <strong>we can help save lives in the civil industry.</strong></p>
+      <p>That is why the company is called Sela. Not because it sounds clever, and not because it looks good on a tender document, but because every system we design, every training platform we deploy, and every bit of advisory work we sign off on has to answer one question: <em>Does this create a genuine place of safety for the people on the ground?</em> If the answer is no, we don’t build it.</p>
+      <aside class="fq" data-q="2" aria-labelledby="fq2">
+        <div class="fq-head"><span id="fq2">Sela Field Question 2</span><span class="saved"></span></div>
+        <div class="fq-body">
+          <p class="fq-q">What does the word “Sela” mean in ancient history and biblical texts, and who was the author’s personal Sela during his stay in ICU?</p>
+          <textarea aria-label="Your answer to Sela Field Question 2" placeholder="Your answer"></textarea>
+        </div>
+      </aside>
+    </section>
+
+    <section id="chapter-3">
+      <p class="chap-no">Chapter 3</p>
+      <h2>No Painkillers, Pure Signal</h2>
+      <p>If you have never spent weeks flat on your back in a hospital ward with cirrhosis of the liver, here is something you learn fast: you cannot take paracetamol, you cannot take standard anti-inflammatories, and you don’t get to drift off into a chemical fog while your body sorts itself out. You are completely awake for the entire ride.</p>
+      <p>When you leave an active mind idle in a hospital ward with nothing to stare at except ceiling tiles and heart monitors, it will eat itself alive. I had spent decades in high-pressure environments—building high-speed US Treasury bond trading databases in London and New York, running accountancy practices, serving as a company chairman—and my brain wasn’t wired to sit quietly waiting for discharge papers. So I gave it a job to do.</p>
+      <p>Lying there in Waikato Hospital, I started mapping out how complex systems behave under stress. Why do small, seemingly harmless compromises at the start of a project snowball into catastrophic failures down the track? Why does poor structure always breed chaos, while clean, disciplined design creates compounding positive outcomes?</p>
+      <p>That mental survival exercise became a formal framework I originally called the <strong>Theorem of Karmic Propagation</strong>, and later adapted specifically for roads, corridors, and civil risk as <strong>The Sela Theorem</strong>.</p>
+      <p>Now, I am going to do you a massive favour right here: I am not going to bury you in mathematical equations. There is a separate technical book for the engineers, academics, and traffic planners who want to wrestle with the heavy calculus of how loads, human behaviour, and systemic risk propagate down a highway. For most human beings, that level of maths is enough to put you straight back into a coma.</p>
+      <p>What matters for business—and for life—is the core principle behind it: <strong>nothing happens in isolation. Every input you allow into your business propagates forward.</strong></p>
+      <p>If you build your business on messy documents, lazy habits, bad-faith partners, and bloated software, those flaws don’t stay small. They multiply at every step until the whole operation collapses under its own weight. Conversely, if you capture your core knowledge cleanly, strip out the noise, and build repeatable, honest systems from day one, every action compounds in your favour.</p>
+      <p>I wrote the foundations of that framework from a hospital bed with zero painkillers, purely to keep my head sharp. When I walked out of Waikato Hospital, I realised I hadn’t just survived—I had built the exact operating blueprint I needed to launch Sela Civil Advisory Limited.</p>
+      <aside class="fq" data-q="3" aria-labelledby="fq3">
+        <div class="fq-head"><span id="fq3">Sela Field Question 3</span><span class="saved"></span></div>
+        <div class="fq-body">
+          <p class="fq-q">What was the original name of the theorem the author created in the ICU before it was adapted into The Sela Theorem?</p>
+          <textarea aria-label="Your answer to Sela Field Question 3" placeholder="Your answer"></textarea>
+        </div>
+      </aside>
+    </section>
+
+    <section id="chapter-4">
+      <p class="chap-no">Chapter 4</p>
+      <h2>Taking Joseph’s IP &amp; The Handover Pact</h2>
+      <p>A lot of business books talk about “partnerships” like they are transactional speed-dating exercises. You swap business cards, sign a twenty-page NDA written by lawyers who have never poured concrete or managed a live lane closure, and spend the next two years watching your back. That is not how Sela Civil was built.</p>
+      <p>Before I ended up in Waikato Hospital, my mate Joseph Rosendaal and I were already in the trenches together, untangling commercial issues around his previous business, RISS. Joseph is one of the sharpest technical and operational minds in Temporary Traffic Management—a bloke who understands how a road corridor actually works in the real world, not just inside a regulatory manual.</p>
+      <p>During my weeks in ICU, Joseph was a regular visitor. And here is the measure of the man: he never once brought up business while I was wired to those monitors. Not once. He showed up as a mate, sat by the bed, and left the commercial headaches outside the door. Bringing up business was entirely my doing.</p>
+      <p>Between monitor alarms and contraband whitebait fritters, my brain kept coming back to Joseph’s intellectual property from RISS. He had years of deep, hard-won TTM operational knowledge, training frameworks, and technical insight sitting there, ready to be reshaped into something modern, scalable, and untouchable.</p>
+      <p>So I made him a proposition. I asked Joseph for permission to take his IP and use it as the foundation for a brand-new company: Sela Civil Advisory Limited. I would step in as the founding director, architect the systems, inject the AI execution engine, set up the commercial discipline, and build the operational footprint properly from day zero.</p>
+      <p>And here is the part that makes standard corporate types scratch their heads: <strong>I am setting this company up to hand it over to him one day.</strong></p>
+      <p>I don’t need another empire to hoard. I have already been down that road. My mission with Sela Civil is to build a rock-solid, self-sustaining vehicle—clean IP, zero bloated overheads, bulletproof compliance, and genuine commercial value—and put it squarely into the hands of the man whose foundational knowledge made it possible.</p>
+      <p>That kind of trust changes how you build. When you aren’t trying to squeeze short-term cash out of a venture before bailing out, you make completely different decisions. You build things to last. You document everything cleanly so another human being can pick up the keys and drive it without needing a decoder ring.</p>
+      <p>And just as importantly, you become ruthless about who you let through the front gate. In Sela, Joseph and I share an absolute rule: all relationships must be collaborative, transparent, and grounded in solid ethics. When we spot someone with crooked intentions or a time-wasting agenda, we don’t hold three committee meetings to discuss their feelings—we brush them aside quickly, politely, and permanently.</p>
+      <aside class="fq" data-q="4" aria-labelledby="fq4">
+        <div class="fq-head"><span id="fq4">Sela Field Question 4</span><span class="saved"></span></div>
+        <div class="fq-body">
+          <p class="fq-q">What was the name of Joseph Rosendaal’s previous business whose intellectual property formed the foundation for Sela Civil Advisory Limited?</p>
+          <textarea aria-label="Your answer to Sela Field Question 4" placeholder="Your answer"></textarea>
+        </div>
+      </aside>
+    </section>
+
+    <section id="chapter-5">
+      <p class="chap-no">Chapter 5</p>
+      <h2>The Glorified Search Engine Trap</h2>
+      <p>Let’s talk about artificial intelligence—and let’s strip away the bullshit while we’re at it.</p>
+      <p>I have been an early adopter of technology my entire working life. Back in the late nineties, I was building call-centre verification databases in England and engineering high-speed Oracle systems for US Treasury bond trading floors in London and New York. When generative AI arrived on the scene, I jumped straight in from day one.</p>
+      <p>And here is an honest admission you won’t hear from the LinkedIn “thought leaders”: for a long time, I struggled to actually implement AI in a way that made real money.</p>
+      <p>I had all the subscriptions. I tested all the tools. I watched endless webinars and read media commentary from people breathlessly announcing that AI was going to change the world. Yet when I looked closely at what 95% of those people were actually doing with it, I realised they were treating a nuclear reactor like a toaster. <strong>They were using AI as a glorified search engine.</strong></p>
+      <p>They would open a chat window, type in a polite question—“Write me a marketing email” or “Summarise this regulation”—copy and paste the generic, slightly robotic output, and congratulate themselves on being “AI-powered.” That isn’t implementation. That is typing with extra steps.</p>
+      <p>When you treat AI like a search bar, you get average answers dressed up in confident grammar. Worse still, you trap all your thinking inside disposable chat threads that you never look at again. Two weeks later, you have forgotten what you asked, your data is scattered across six browser tabs, and your business hasn’t moved an inch.</p>
+      <p>It wasn’t until I started building Sela Civil Advisory Limited from scratch—literally before day one of incorporation—that the penny finally dropped. I stopped asking AI to answer questions for me, and started using it as an engine for <strong>imagination, creation, and commercial execution.</strong></p>
+      <p>When we launched Sela, we didn’t hire an army of developers, buy expensive recurring software licences, or spend $50,000 on an external agency to build our digital presence and training portal. We took raw civil engineering knowledge, structured it cleanly, and used AI to turn those ideas directly into live commercial assets—training portals, compliance workflows, technical whitepapers, and interactive client tools—in days rather than months.</p>
+      <aside class="fq" data-q="5" aria-labelledby="fq5">
+        <div class="fq-head"><span id="fq5">Sela Field Question 5</span><span class="saved"></span></div>
+        <div class="fq-body">
+          <p class="fq-q">According to the author, what do 95% of commentators and course creators mistakenly treat AI as, instead of a tool for imagination, creation, and implementation?</p>
+          <textarea aria-label="Your answer to Sela Field Question 5" placeholder="Your answer"></textarea>
+        </div>
+      </aside>
+    </section>
+
+    <section id="chapter-6">
+      <p class="chap-no">Chapter 6</p>
+      <h2>The Evander Holyfield Method</h2>
+      <p>In the golden era of heavyweight boxing, Evander Holyfield wasn’t the tallest guy in the division, he didn’t have the longest reach, and he didn’t care much for pre-fight theatrics. He was a cruiserweight who stepped up to heavyweight, studied every opponent’s weaknesses, took the hardest punches in the sport, and out-worked and out-executed men thirty pounds heavier than him. He was the real deal. No gimmicks. Pure execution.</p>
+      <p>In our corner of the advisory and civil world, Joseph and I operate as the Evander Holyfield of AI implementation. We live it, we breathe it, and we don’t care about brand loyalty to any single tech giant.</p>
+      <p>At Sela Civil, we do not have a favourite AI. We run the business across the entire heavyweight roster: <strong>Microsoft Copilot, Claude, ChatGPT, Google Gemini, NotebookLM, Grok, and Chinese frontier models like DeepSeek.</strong></p>
+      <p>People always ask why we use all of them instead of picking one subscription and sticking with it. The answer comes down to a simple operational principle: <strong>never let one contractor mark their own homework.</strong></p>
+      <ul class="roster">
+        <li>One model is brilliant at rapid structural reasoning and code architecture.</li>
+        <li>Another excels at razor-sharp commercial tone and narrative flow.</li>
+        <li>Another acts as a ruthless auditor, tearing apart weak logic in a compliance document.</li>
+        <li>Another ingests massive volumes of dense regulatory PDFs and surfaces exact cross-references in seconds.</li>
+      </ul>
+      <p>When we develop a new system, commercial proposal, or technical framework at Sela, we pit them against each other using the simplest of concepts. We pass the exact same core blueprint across multiple models—forcing Claude to critique Gemini’s architecture, using DeepSeek or Grok to stress-test edge cases, and using Copilot and NotebookLM to cross-check operational documents.</p>
+      <p>How do you run a business across seven different AI platforms—and prepare for autonomous AI agents—without losing your mind copying, pasting, and re-explaining your entire company every single morning? Most businesses trap their knowledge inside heavy Word documents, locked PDFs, or proprietary software databases that choke AI models with formatting bloat. We don’t.</p>
+      <p>At Sela, our permanent operational DNA—our rules, our pricing logic, our safety theorems, our brand voice—lives in lightweight, plain-text files designed so that a file written two years ago remains 100% relevant and becomes <em>even more powerful</em> when dropped into an AI model that is two years more advanced. The models evolve every few months; our foundational files never go obsolete.</p>
+      <p>I am not going to hand you the exact architecture of those files right here on the page—remember the rule at the front of the book. If you want the actual recipe for that secret sauce, keep collecting your answers.</p>
+      <aside class="fq" data-q="6" aria-labelledby="fq6">
+        <div class="fq-head"><span id="fq6">Sela Field Question 6</span><span class="saved"></span></div>
+        <div class="fq-body">
+          <p class="fq-q">Which heavyweight boxing legend does the author compare Sela Civil’s real-deal AI implementation to?</p>
+          <textarea aria-label="Your answer to Sela Field Question 6" placeholder="Your answer"></textarea>
+        </div>
+      </aside>
+    </section>
+
+    <section id="chapter-7">
+      <p class="chap-no">Chapter 7</p>
+      <h2>Brushing Aside the Noise</h2>
+      <p>When you start moving at the speed AI enables—turning raw ideas into live software, compliance platforms, and commercial proposals in a fraction of the time traditional consultancies take—you quickly discover a new problem: you attract spectators, opportunists, and time-wasters.</p>
+      <p>In the civil construction and infrastructure sector, there is no shortage of people who love talking about innovation over a flat white, right up until the moment innovation threatens their comfortable billing model or exposes sloppy habits on site.</p>
+      <p>Early on, Joseph and I made a pact about how Sela Civil Advisory Limited would engage with the market. We decided we would apply the exact same filter to human relationships that we apply to our software stack: <strong>high signal, zero bloat.</strong></p>
+      <ol class="principles">
+        <li><strong>Collaboration Over Transactions:</strong> We don’t want clients who treat safety and advisory as a grudge purchase, and we don’t want partners looking to carve up territory behind closed doors. When we work with an organisation—whether it is a major civil contractor, a training provider, or a regional council—we put everything on the table and build together.</li>
+        <li><strong>Ethics Are Binary:</strong> You either do the right thing when nobody is watching on a wet Tuesday night road closure, or you don’t. There is no “90% ethical.” If someone cuts corners on safety or tries to game a compliance system at the expense of workers on the road, we walk away immediately.</li>
+        <li><strong>Speed of Removal:</strong> When we encounter individuals or organisations with hidden agendas, endless bureaucracy, or bad-faith intentions, we don’t wrestle with them in the mud. We brush them aside cleanly and move on to the people who actually want to build.</li>
+      </ol>
+      <p>That mindset is liberating. When you stop trying to please everyone in an industry, your energy goes 100% into delivering extraordinary results for the people who share your standards. Every hour of capacity you give to a bad-faith operator is an hour stolen from building systems that protect real people on real roads.</p>
+      <aside class="fq" data-q="7" aria-labelledby="fq7">
+        <div class="fq-head"><span id="fq7">Sela Field Question 7</span><span class="saved"></span></div>
+        <div class="fq-body">
+          <p class="fq-q">In Sela Civil’s engagement philosophy, what do Joseph and the author do when they encounter people with crooked intentions or time-wasting agendas?</p>
+          <textarea aria-label="Your answer to Sela Field Question 7" placeholder="Your answer"></textarea>
+        </div>
+      </aside>
+    </section>
+
+    <section id="chapter-8">
+      <p class="chap-no">Chapter 8</p>
+      <h2>The Footprint Ahead — And How to Claim the Secret Sauce</h2>
+      <p>Less than a year ago, I was lying in an intensive care bed in Hamilton, listening to heart monitors beep, eating contraband whitebait fritters, and deciding I wasn’t ready to be buried or cremated.</p>
+      <p>Today, Sela Civil Advisory Limited is alive, breathing, and building a commercial footprint that is already turning heads across the civil infrastructure and Temporary Traffic Management industry.</p>
+      <p>We took an idea forged without painkillers, married it to Joseph Rosendaal’s hard-won industry IP, powered it with an uncompromising multi-AI execution engine, and turned it into real-world platforms, training ecosystems, and safety frameworks designed to save lives.</p>
+      <p>You don’t need a massive venture capital cheque to build something formidable. You don’t need a twenty-person IT department. You need clarity of purpose, the guts to strip out the noise, ethical partners who have your back, and a system that turns plain-English thinking into permanent, portable digital assets.</p>
+
+      <div class="claim" id="claim">
+        <h3>Ready for the Secret Sauce?</h3>
+        <p>If you have read this far—and if you actually bothered to write down your answers to the seven Sela Field Questions along the way—then you are our kind of operator. You don’t just consume information; you act on it.</p>
+        <p>Throughout this book, I hinted at the exact plain-text file system we use at Sela Civil to store our permanent business DNA—the lightweight, timeless blueprints that allow us to drop our entire company brain into Gemini, Claude, ChatGPT, Copilot, Grok, DeepSeek, or any autonomous AI agent without losing a single drop of context, today or five years from now. We don’t hand that out in a free PDF download at the back of a book, because free handouts end up gathering digital dust on hard drives. You earn it.</p>
+        <ol>
+          <li>Head over to <a href="https://selaskills.com" rel="noopener">Sela Skills (selaskills.com)</a>.</li>
+          <li>Register your free account.</li>
+          <li>Enter your answers to the seven Sela Field Questions from this book and pass the short Sela Implementation Exam.</li>
+        </ol>
+        <p>Once you pass, the vault unlocks—giving you direct access to our downloadable <strong>Master Context Markdown Blueprints</strong>, <strong>multi-LLM cross-examination templates</strong>, and the exact structural guides we use to turn raw ideas into live commercial systems. (And remember our warning from page one: if you post the exam answers online to spoil it for everyone else, Sela will be hunting you down. Earn your stripes.)</p>
+
+        <div class="scroll">
+          <table class="answers" aria-label="Your seven Sela Field Question answers">
+            <tbody id="answer-rows"></tbody>
+          </table>
+        </div>
+        <p class="status" id="status" aria-live="polite"></p>
+        <div class="claim-actions">
+          <button class="btn" type="button" id="copy">Copy my answers</button>
+          <a class="btn line" href="https://selaskills.com" rel="noopener">Go to Sela Skills</a>
+          <button class="btn line" type="button" id="clear">Clear my answers</button>
+        </div>
+      </div>
+
+      <p class="dedication">To my daughter Caitlin, for asking the toughest question at the exact right moment. To my mum Gael, for being my rock and sneaking the whitebait past the nurses. To Joseph Rosendaal, for trusting me with your life’s work and standing shoulder to shoulder as we build something that matters.</p>
+      <p>Stay safe out there. Keep your head sharp. Build things that last.</p>
+      <p class="signoff">Craig (Sando) Sanders<span>Founding Director, Sela Civil Advisory Limited</span></p>
+    </section>
+  </article>
+</main>
+
+<p class="local-note">Your answers are saved only in this browser, on this device.</p>
+
+<footer class="site-footer" id="global-footer"></footer>
+<script type="module" src="/js/firebase-init.js"></script>
+<script type="module" src="/js/navigation.js"></script>
+
+<script>
+(function () {
+  var KEY = 'sela-field-answers-v1';
+  var QUESTIONS = {
+    1: 'What contraband meal did Gael smuggle into Waikato Hospital ICU?',
+    2: 'What does Sela mean in ancient history, and who was the author’s personal Sela?',
+    3: 'What was the original name of the theorem created in the ICU?',
+    4: 'What was the name of Joseph Rosendaal’s previous business?',
+    5: 'What do 95% of commentators mistakenly treat AI as?',
+    6: 'Which heavyweight boxer represents Sela’s AI implementation style?',
+    7: 'How do Joseph and the author handle bad-faith operators and time-wasters?'
+  };
+  var answers = {};
+  try { answers = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { answers = {}; }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(answers)); } catch (e) {} }
+  var boxes = document.querySelectorAll('.fq');
+  var rows = document.getElementById('answer-rows');
+  var progress = document.getElementById('progress');
+  var status = document.getElementById('status');
+
+  function count() { return Object.keys(QUESTIONS).filter(function (n) { return (answers[n] || '').trim(); }).length; }
+  function renderTable() {
+    rows.innerHTML = '';
+    Object.keys(QUESTIONS).forEach(function (n) {
+      var tr = document.createElement('tr');
+      var th = document.createElement('th'); th.scope = 'row'; th.textContent = 'Question ' + n;
+      var tq = document.createElement('td'); tq.textContent = QUESTIONS[n];
+      var ta = document.createElement('td');
+      var v = (answers[n] || '').trim();
+      ta.className = v ? 'ans' : 'empty'; ta.textContent = v || 'Not answered yet';
+      tr.append(th, tq, ta); rows.append(tr);
+    });
+    var c = count();
+    progress.textContent = c ? 'You’ve answered ' + c + ' of 7 Sela Field Questions.' : 'Seven Sela Field Questions wait along the way. Your answers are saved in this browser as you type.';
+  }
+  boxes.forEach(function (box) {
+    var n = box.getAttribute('data-q');
+    var ta = box.querySelector('textarea');
+    var badge = box.querySelector('.saved');
+    ta.value = answers[n] || '';
+    if (ta.value.trim()) badge.textContent = 'Saved';
+    var t;
+    ta.addEventListener('input', function () {
+      answers[n] = ta.value; save();
+      clearTimeout(t); badge.textContent = 'Saving…';
+      t = setTimeout(function () { badge.textContent = ta.value.trim() ? 'Saved' : ''; renderTable(); }, 400);
+    });
+  });
+  document.getElementById('copy').addEventListener('click', function () {
+    var text = Object.keys(QUESTIONS).map(function (n) { return 'Question ' + n + ': ' + ((answers[n] || '').trim() || '(not answered)'); }).join('\n');
+    var done = function () { status.textContent = count() === 7 ? 'Copied. Paste them into Sela Skills when you take the exam.' : 'Copied ' + count() + ' of 7 answers. Fill in the rest before the exam.'; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () { status.textContent = 'Couldn’t copy automatically. Select the answers in the table and copy them.'; });
+    else status.textContent = 'Couldn’t copy automatically. Select the answers in the table and copy them.';
+  });
+  document.getElementById('clear').addEventListener('click', function () {
+    if (!confirm('Clear all seven answers from this browser?')) return;
+    answers = {}; save();
+    boxes.forEach(function (b) { b.querySelector('textarea').value = ''; b.querySelector('.saved').textContent = ''; });
+    renderTable(); status.textContent = 'Answers cleared.';
+  });
+  renderTable();
+})();
+</script>
+</body>
+</html>

@@ -89,6 +89,17 @@
     "externalUrl": "/courses/subs/index.html"
   },
   {
+    "id": "book-02",
+    "code": "BOOK-02",
+    "title": "SELA: How an ICU Bed, Whitebait Fritters, and an Army of AIs Built a Civil Disruptor",
+    "description": "Craig (Sando) Sanders' founder's story of Sela Civil Advisory: from an ICU bed at Waikato Hospital to a multi-AI civil disruptor. Free to read online. Answer the seven Sela Field Questions as you go.",
+    "category": "Guides",
+    "price": 0,
+    "currency": "NZD",
+    "status": "active",
+    "externalUrl": "/books/sela/"
+  },
+  {
     "id": "basic-barrier-safety",
     "code": "TTM-BBS-01",
     "title": "Working Safely Near Barrier Systems",
@@ -210,5 +221,18 @@
     "status": "active",
     "stripePriceId": "price_1UgXRl0flJvw3UeNflDgUSIa",
     "launchPath": "/courses/ssh-risk-assessment/index.html"
+  },
+  {
+    "id": "ttm-tsl-01",
+    "code": "TTM-TSL-01",
+    "title": "Temporary Speed Limits in TTM",
+    "description": "Temporary speed limits under the Land Transport Rule: Setting of Speed Limits 2024: who sets them and when, choosing a lawful and suitable speed, signing, duration and removal, and installing, recording and monitoring a TSL on site.",
+    "category": "TTM Training",
+    "price": 55,
+    "currency": "NZD",
+    "status": "draft",
+    "stripePriceId": "",
+    "launchPath": "/courses/ttm-tsl-01/index.html",
+    "visibility": "private"
   }
 ]
