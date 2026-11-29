@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Risk Appetite and Residual Risk &mdash; Reviewing a Risk-Based TMP for RCAs</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-rca-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Risk appetite</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Risk Appetite and Residual Risk</h2>
+    <div class="read-time">~2 min &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide10.svg" alt="A gauge running from averse to receptive, with the needle in the averse zone for safety"></div>
+
+<p data-cue="0.02" data-cue-sec="0.0">Every TMP leaves some residual risk. Your RCA&rsquo;s risk appetite tells you how much is acceptable, and when to escalate. Here&rsquo;s an example, adapted from one RCA&rsquo;s draft TTM principles:</p>
+<div class="table-wrap" data-cue="0.14" data-cue-sec="10.5"><table class="simple-table"><thead><tr><th>Area</th><th>Appetite</th><th>What it means when you review</th></tr></thead><tbody><tr><td>Safety of road users and workers</td><td><span class="rm-pill rm-vhigh">Averse</span></td><td>Any residual risk of death or serious harm needs more consultation before you accept the TMP.</td></tr><tr><td>Regulatory compliance</td><td><span class="rm-pill rm-vhigh">Averse</span></td><td>No breaches. Temporary speed limits, devices and closures must be lawful.</td></tr><tr><td>Network operation</td><td><span class="rm-pill rm-med">Cautious</span></td><td>Some disruption is acceptable, but keep services running and emergency access open.</td></tr><tr><td>Customers and community</td><td><span class="rm-pill rm-med">Cautious</span></td><td>Impacts can fall on the public only where the benefits justify it, with notice and mitigations.</td></tr><tr><td>TTM cost</td><td><span class="rm-pill rm-med">Cautious</span></td><td>Safety comes before saving money, but unnecessary TTM is cost with no benefit.</td></tr></tbody></table></div>
+<div class="callout CAUTION" data-cue="0.70" data-cue-sec="40.2"><span class="callout-label">ESCALATE, DON&rsquo;T ABSORB</span><p>If residual risk sits outside your appetite, don&rsquo;t quietly accept it, and don&rsquo;t redesign the site yourself. Consult, ask for options, and escalate inside your RCA if you need to.</p></div>
+<div class="callout NOTE" data-cue="0.90" data-cue-sec="52.1"><span class="callout-label">NO PUBLISHED APPETITE YET?</span><p>Ask your manager what reference point to use. Reviewers can only be consistent with each other if they share one.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m2/10.mp3" preload="auto" data-est-dur="61"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">Every risk-based TMP leaves some residual risk. Nothing gets to zero. Your RCA&#x27;s risk appetite is what tells you how much is acceptable, and when to escalate. Here&#x27;s an example adapted from one RCA&#x27;s draft TTM principles. For the safety of road users and workers, the appetite is averse: any remaining risk of death or serious harm needs more conversation before you accept. Regulatory compliance is also averse: speed limits, devices and closures must be lawful. Network operation, customers and community, and cost are cautious: some disruption is acceptable if it&#x27;s justified, notified and mitigated. If the residual risk sits outside your appetite, don&#x27;t quietly accept it, and don&#x27;t redesign the site yourself. Consult, ask for options, and escalate inside your organisation if you need to. And if your RCA hasn&#x27;t published a risk appetite yet, ask your manager what to use, because reviewers can only be consistent if they share a reference point.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide9.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 10 of 19</span>
+    <a class="btn amber" href="quiz2.html">Module 2 Knowledge Check &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(10);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

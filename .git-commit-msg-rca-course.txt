@@ -1,0 +1,25 @@
+New course NZGTTM-RCA-01 Reviewing a Risk-Based TMP for RCAs ($85 + GST)
+
+- public/courses/nzgttm-rca-01/: 19 slides in 4 modules (the RCA's role
+  under the NZGTTM; the review; regulatory approval without approving the
+  design; red flags and feedback), 4 knowledge checks (4/5/4/5), final
+  draws 12 of 22 (min 3 per module), complete.html records to
+  submissions. Same live format as TTM-TSL-01 (gate, sequence lock,
+  narration sync). Based on NZGTTM Part 2 (pp.21-43), NZTA guidance and
+  published RCA CAR guidance (AT, ADC, QLDC).
+- Joseph's narration for all 19 slides (mp3, points cue-synced to the
+  audio).
+  Scripts and README in Claude outputs/NZGTTM-RCA-01/.
+- On sale: $85 + GST, Stripe price price_1UhHUy0flJvw3UeNeL17May1. Manifest,
+  courses-import.json, public/data/courses.json and Courses.txt updated;
+  course-map.js and course-summaries.js entries added.
+- store.html: course card added (after TTM-TSL-01); RCA / TAO tab step 5
+  "Reviewing TMPs", intro updated, its "coming soon" entry removed.
+- Tested at 390 px with Playwright: lock, gate (audio and reading timer),
+  every interactive, all quizzes and the final pass and record, no JS
+  errors.
+
+Deploy: push + firebase deploy --only hosting, then node scripts/sync-courses.js.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018nnUp1togo4CvW8QxtEMKm

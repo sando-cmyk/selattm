@@ -1,0 +1,117 @@
+NZGTTM-RCA-01 Reviewing a Risk-Based TMP for RCAs - narration scripts
+Record one file per slide. Save as audio/m{module}/{slide}.mp3 (mono MP3, 96 kbps, about -16 LUFS), e.g. audio/m1/1.mp3.
+Each script is already the slide's on-screen transcript. If you change the wording while recording, say so and the transcript will be updated to match.
+
+======================================================================
+SLIDE 1  (Module 1)  Welcome
+File: audio/m1/1.mp3   ~141 words, about 56 s
+----------------------------------------------------------------------
+Kia ora, and welcome to Reviewing a Risk-Based TMP for RCAs. If you process corridor access requests for a council or for NZTA, the NZGTTM has changed your job. Under the old code of practice, the road controlling authority approved the whole traffic management plan. Under the risk-based approach, the contractor owns the risk and approves its own plan. Your role is to peer review the risk thinking, coordinate access to the network, and give the regulatory approvals that only a road controlling authority can give. In this course we'll work through what each of those means, how to run a review from first look to acceptance, how to authorise signs, speed limits and closures without signing off the design, the red flags that keep coming up, and how to write feedback that makes the next plan better. Let's get started.
+
+======================================================================
+SLIDE 2  (Module 1)  What Changed for RCAs
+File: audio/m1/2.mp3   ~155 words, about 62 s
+----------------------------------------------------------------------
+So what actually changed? Under CoPTTM, a traffic management plan was checked against set layouts, tables and road levels, and the road controlling authority approved it. The NZGTTM works differently. The controls come from a site-specific risk assessment, and the contractor PCBU, the business doing the work, approves its own TMP. The RCA now does three things. It peer reviews the risk assessment and makes improvement recommendations. It coordinates access to the network. And it gives regulatory approval for the things only an RCA can authorise: traffic control devices, temporary speed limits and road closures. There's no blanket approval of the design any more. A simple test: if you catch yourself approving a taper length or cone spacing, you've slipped back into the old way. Ask instead whether the contractor has found the risks, and whether its controls manage them. Expect a real review to take a bit longer than ticking a layout. That's normal.
+
+======================================================================
+SLIDE 3  (Module 1)  Three Duties, Three Kinds of Decision
+File: audio/m1/3.mp3   ~153 words, about 61 s
+----------------------------------------------------------------------
+Under the NZGTTM, an RCA is a transport authority organisation, and it does three different things with the same TMP. First, peer review. You test the contractor's risk assessment for gaps and missed critical risks. The guide is clear that the reviewer doesn't approve the risk assessment. You make improvement recommendations, and the contractor records them, its response and its final decision in the risk register. Second, network access coordination. You make sure the work doesn't clash with other work or events, that detours don't run through someone else's closure, and you look at the combined impact on the network. Third, regulatory approval: the traffic control devices, temporary speed limits and road closures that only an RCA can authorise. These are three different kinds of decision. Regulatory items are directive, they must be fixed. Peer review is consultative. Click each tab to see the detail, and keep asking yourself which hat you're wearing.
+
+======================================================================
+SLIDE 4  (Module 1)  Who Owns the Risk?
+File: audio/m1/4.mp3   ~162 words, about 65 s
+----------------------------------------------------------------------
+Who owns the risk? Part 2 of the NZGTTM sets out the roles. The contracting PCBU, the client, is responsible for safety in design and for procurement that supports safe outcomes. The contractor PCBU, usually the lead contractor, prepares the site risk assessment and the TMP, and approves the TMP. Subcontractors, such as the TTM supplier, contribute to the plan and apply the controls. And the transport authority organisation, which includes the RCA, peer reviews the risk assessment, coordinates the network, does the regulatory duties, and has a veto. It can stop a TMP being implemented if it's too risky for road users. The guide sums it up as: if you create the risk, you manage the risk. You're a PCBU too, with overlapping duties, so you consult, cooperate and coordinate. But you can't tell another PCBU how to meet its own health and safety duties. And the veto is real, but it's rare. We'll come back to it in Module 3.
+
+======================================================================
+SLIDE 5  (Module 1)  Activity: Whose Call Is It?
+File: audio/m1/5.mp3   ~117 words, about 47 s
+----------------------------------------------------------------------
+Let's try a few. For each situation, decide whose call it is: the RCA's or the contractor's. First, the TMD shows a taper longer than you'd have drawn. Second, the plan proposes a thirty kilometre an hour temporary speed limit on a fifty kilometre an hour street. Third, two contractors have booked the same block on the same night. Fourth, the contractor wants to use stop go rather than portable signals. And fifth, the planner doesn't hold a qualification you'd expect. Pick an answer for each and read the feedback. The pattern to notice: design detail, methods and competence sit with the contractor, because the contractor owns the risk. Regulatory items and network clashes sit with you.
+
+======================================================================
+SLIDE 6  (Module 2)  How a Review Starts, and How Much Effort It Needs
+File: audio/m2/6.mp3   ~158 words, about 63 s
+----------------------------------------------------------------------
+A review usually starts in one of two ways. The first is a submitted corridor access request with a TMP attached. That starts your formal peer review, network access coordination and regulatory approvals. The second is an early conversation, where the contractor contacts you before they submit. That's common for complex or high impact work. Look at any draft risk assessment against your own view, keep good notes, and keep your opinions separate from formal decisions, because a good record makes the later review much faster. How much effort a review needs depends on the level of planning behind the TMP. The NZGTTM describes three. Common plans reuse pre-developed material, so your question is whether it really fits this site. In-between plans combine a site risk assessment with pre-approved schemes, so focus on what's different. Site-specific plans need a full review. Match your effort to the risk and the network impact, not to how many pages were submitted.
+
+======================================================================
+SLIDE 7  (Module 2)  Form Your Own View First
+File: audio/m2/7.mp3   ~141 words, about 56 s
+----------------------------------------------------------------------
+Here's a habit that makes reviews much better. Before you open the contractor's risk register, form your own view. Get clear on what the activity is, where it is, when it happens and for how long. Then jot down the risks you'd expect to see managed. It's a quick gap check, not a second risk assessment. Scan a few areas. Network operation: buses, cycle lanes, parking, intersections, rail crossings. Vulnerable road users: footpath closures, crossings, schools nearby. The community: property and business access, deliveries, rubbish trucks, noise at night. Other activity on the network: other works, events, school terms. The site itself: speed, volumes, sight lines and how plant moves in and out. And your RCA's risk appetite. Why do this first? Because once you've read their register, it frames your thinking, and you tend to miss exactly what they missed.
+
+======================================================================
+SLIDE 8  (Module 2)  Reading the Three TMP Forms Together
+File: audio/m2/8.mp3   ~163 words, about 65 s
+----------------------------------------------------------------------
+The NZGTTM library includes example forms that split a TMP across three documents, and you need to read them together. Start with the TMP planning form. It's written for peer reviewers, so it's really for you. It holds the risk register, with each risk, its controls and the residual risk, plus the consultation record and the list of authorisations the work needs, like closures, temporary speed limits, portable signals or barriers. Next is the TMP general form, which is what the site team uses. It has the programme, staging, proposed speed limits, devices, contingency plans and the list of diagrams. It also has two different sign-offs: the contractor's approval of its plan, and the RCA acceptance section for regulatory approval. Don't mix them up. Then there's a TMD form for each distinct layout. Applicants can use their own formats, but the same information has to be there. And read across the forms, not down them. Most problems hide in the gaps between them.
+
+======================================================================
+SLIDE 9  (Module 2)  The Eight Review Questions
+File: audio/m2/9.mp3   ~154 words, about 62 s
+----------------------------------------------------------------------
+Now the comprehensive review. Here are eight questions to work through. One, gaps: did they identify the risks in your independent view, and does each have a control? Two, better controls: is there a more effective control, higher up the hierarchy, that wasn't considered? Three, knock-on risks: have the controls created new risks, or pushed risk onto someone else? The NZGTTM calls this testing for lowest total risk. Four, residual risk: is what's left within your RCA's appetite, and explained? Five, failure: what happens if a control fails, and is there a real contingency plan? Six, unnecessary TTM: does every control actually reduce a risk? Seven, road users and the public: pedestrians, cyclists, buses, property access and emergency services, not just drivers. And eight, consistency: does the diagram show what the register relies on? Remember these are prompts for judgement. A no isn't automatically a decline. It's a question for the contractor to answer.
+
+======================================================================
+SLIDE 10  (Module 2)  Risk Appetite and Residual Risk
+File: audio/m2/10.mp3   ~154 words, about 62 s
+----------------------------------------------------------------------
+Every risk-based TMP leaves some residual risk. Nothing gets to zero. Your RCA's risk appetite is what tells you how much is acceptable, and when to escalate. Here's an example adapted from one RCA's draft TTM principles. For the safety of road users and workers, the appetite is averse: any remaining risk of death or serious harm needs more conversation before you accept. Regulatory compliance is also averse: speed limits, devices and closures must be lawful. Network operation, customers and community, and cost are cautious: some disruption is acceptable if it's justified, notified and mitigated. If the residual risk sits outside your appetite, don't quietly accept it, and don't redesign the site yourself. Consult, ask for options, and escalate inside your organisation if you need to. And if your RCA hasn't published a risk appetite yet, ask your manager what to use, because reviewers can only be consistent if they share a reference point.
+
+======================================================================
+SLIDE 11  (Module 3)  What You Are Actually Authorising
+File: audio/m3/11.mp3   ~154 words, about 62 s
+----------------------------------------------------------------------
+So what are you actually authorising? Regulatory approval covers specific items that the law says only an RCA can authorise. First, traffic control devices. Under the Traffic Control Devices Rule, the RCA authorises their installation, operation and removal. You authorise the devices, not the geometry of the layout. Second, temporary speed limits, which the RCA sets under section seven of the Setting of Speed Limits Rule 2024, in writing, and the TMP can be that approval. Check the value is permitted and at least ten below the normal limit, and that the reason, extent and duration are clear. Third, road closures, under the Local Government Act for councils, or NZTA's own powers on state highways. Portable signals and barriers need to be legal and accepted for use. And rail access isn't yours to grant at all. That's KiwiRail's permission. Your acceptance covers the use of those items. It doesn't extend to the contractor's methodology.
+
+======================================================================
+SLIDE 12  (Module 3)  Directive Feedback, Consultative Feedback and Conditions
+File: audio/m3/12.mp3   ~158 words, about 63 s
+----------------------------------------------------------------------
+Every piece of feedback you give falls into one of two kinds, and it helps everyone if you label it. Directive feedback must be fixed. It covers regulatory and network matters: an unlawful speed limit value, a closure without the right process, devices that aren't legal, or a clash with other work. Write it as required. Consultative feedback is about the risk thinking: a risk they missed, a better control, a knock-on risk, or residual risk you think is too high. The contractor decides how to respond, and records why. Write it as a question: explain how, or have you considered. Then there are conditions. You can attach reasonable conditions to access, like notice to residents, working hours, coordinating with buses, or site reviews. But a condition shouldn't tell the contractor how to manage a specific risk, like install a barrier, or use four traffic controllers. That belongs in your peer review feedback. Try the two quick examples.
+
+======================================================================
+SLIDE 13  (Module 3)  Network Access Coordination
+File: audio/m3/13.mp3   ~147 words, about 59 s
+----------------------------------------------------------------------
+Network access coordination is about the network as a whole, which no single contractor can see. The NZGTTM splits it into two parts. Space and time: make sure the work doesn't clash with another activity on the same stretch of road, unless both can safely run at once, and check that a detour doesn't send traffic through someone else's closure. Allow for events, long-term works and school terms. Then transport impacts: queues and delay from this site and nearby sites combined, effects on buses, freight and over-dimension routes, and access for emergency services. The guide is clear that safety comes first and delay is secondary. But long delays lead to poor driver decisions, like risky U-turns, so delay is a safety issue too. Just never trade worker safety for traffic flow. And remember to coordinate inside your own organisation: public transport, parking, network operations and events teams.
+
+======================================================================
+SLIDE 14  (Module 3)  When It's Not Ready: RFI, Declining and the Veto
+File: audio/m3/14.mp3   ~160 words, about 64 s
+----------------------------------------------------------------------
+What happens when a TMP isn't ready? Most of the time it just needs a conversation, so work up the ladder only as far as you need to. Step one, ask. If key information is missing, send a specific request for information. Step two, give your feedback in full, in one round. Piecemeal comments create extra rounds and frustration. Step three, talk. A phone call often fixes more than another round of comments. Step four, the contractor decides, and records your feedback, its response and its final decision in the risk register. Step five, if consultation really stalls, involve the client, the contracting PCBU, to mediate. And step six, the veto. If the risk assessment isn't fit for purpose and road users would be at unacceptable risk, the RCA can refuse or withdraw approval and stop the plan going ahead. It's a last resort, not leverage to get the design you'd prefer. If you use it, write down exactly why.
+
+======================================================================
+SLIDE 15  (Module 4)  Ten Common Red Flags
+File: audio/m4/15.mp3   ~140 words, about 56 s
+----------------------------------------------------------------------
+Here are ten red flags that come up again and again. A copy and paste register, with generic risks or even the wrong road name. Controls that aren't linked to any risk. A diagram that doesn't match the register, like a crossing point the register relies on that isn't drawn. Knock-on risks that are ignored, like a lane closure that pushes cyclists into traffic. No real plan for failure, where the whole contingency plan is the STMS will manage. An incomplete footprint that leaves out trucks reversing and deliveries. An unlawful or unexplained temporary speed limit. More TTM, but not less risk, with cones everywhere that manage nothing. Vulnerable road users missing altogether. And lowest total risk not tested, like night works chosen to cut delay without thinking about fatigue or residents. Tap each one to see what to ask.
+
+======================================================================
+SLIDE 16  (Module 4)  Activity: Review This TMP
+File: audio/m4/16.mp3   ~154 words, about 62 s
+----------------------------------------------------------------------
+Let's review a real-world style application. A contractor wants to replace forty metres of kerb and channel on a two-lane fifty kilometre an hour arterial outside a primary school, from quarter past nine to quarter to three, for four days during term. The kerbside lane and the footpath are closed. Here are seven extracts from the TMP. Tap each one. You'll find a pedestrian risk rated low with signs only, beside a school. A reversing truck with a spotter, but no truck area on the diagram. A thirty kilometre an hour limit left up overnight when the site's reinstated. A bus stop inside the closure that isn't mentioned. A contingency plan that just says STMS to manage. Cones along the far kerb that don't seem to manage anything. And one thing they've done well: hours that avoid school drop-off and pick-up. Sort your findings into directive and consultative, and send them in one round.
+
+======================================================================
+SLIDE 17  (Module 4)  Writing Feedback That Improves the Next TMP
+File: audio/m4/17.mp3   ~134 words, about 54 s
+----------------------------------------------------------------------
+The whole point of feedback is a better TMP, this time and next time. So make it complete: everything in one round. Make it specific: name the form, the section, the risk number and the location. Link it to risk: say what could go wrong and to whom. Ask rather than prescribe. Explain how is better than install this. You can offer options, but the contractor owns the solution. Label each item as required, for regulatory matters, or as a recommendation, for peer review. And be fair. Recognise what's good, and write to the planner as a professional peer. Try the three pairs on screen and pick the better wording each time. Notice how the better versions name the risk, ask a clear question, and leave the design with the people who own it.
+
+======================================================================
+SLIDE 18  (Module 4)  Re-review, Acceptance and Records
+File: audio/m4/18.mp3   ~154 words, about 62 s
+----------------------------------------------------------------------
+When the TMP comes back, finish the job properly. First, re-review the change. Check that each piece of feedback has been addressed, and look for new risks the changes created. A new detour or a moved crossing point is a new risk. Second, accept and complete the regulatory approvals, with any reasonable conditions, in your RCA's system. Third, keep a good record: decisions, reasons and conversations, written up promptly, with opinions kept separate from formal decisions, so a colleague could pick it up tomorrow. Fourth, variations. Changes on site to speed limits, devices or closures need your approval. Changes to the contractor's own controls are its call, recorded in its register. And fifth, check on site. Site reviews tell you whether the plan is being followed and actually working. Remember, the NZGTTM expects your feedback and the contractor's response to sit in its risk register. If you can't see that trail, ask for it.
+
+======================================================================
+SLIDE 19  (Module 4)  Closing the Loop
+File: audio/m4/19.mp3   ~124 words, about 50 s
+----------------------------------------------------------------------
+Every review is a chance to make the next TMP better. With applicants, give consistent feedback so planners learn what good looks like, publish your guidance and risk appetite, offer early conversations for complex work, and recognise good plans as well as poor ones. Inside your RCA, track the issues that keep coming up, raise competence concerns with the contractor at a system level and with evidence, feed what you find on site back into your reviews, and keep your risk appetite current. To sum up the course in one line: test the thinking, coordinate the network, authorise what's yours, and leave the design with the people who own the risk. Next is the module four knowledge check, then the final assessment. Good luck.

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Eight Review Questions &mdash; Reviewing a Risk-Based TMP for RCAs</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-rca-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Eight review questions</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>The Eight Review Questions</h2>
+    <div class="read-time">~2 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide9.svg" alt="A checklist of eight questions beside a TMP with a magnifying glass"></div>
+
+<p data-cue="0.02" data-cue-sec="0.0">Work through the TMP with these questions. They come from the NZGTTM&rsquo;s risk process and from RCA review guidance in use around the country.</p>
+<div class="step-card-row" data-cue="0.12" data-cue-sec="4.5">
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">1</span>Gaps</h4><div class="step-detail">Were the risks in your independent view identified, and does each one have a control?</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">2</span>Better controls</h4><div class="step-detail">Are there more effective controls, higher up the hierarchy (eliminate, isolate, engineer before administrative controls and PPE), that weren&rsquo;t considered?</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">3</span>Knock-on risks</h4><div class="step-detail">Have the controls created new risks, or moved risk onto someone else? The NZGTTM calls this testing for <strong>lowest total risk</strong>.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">4</span>Residual risk</h4><div class="step-detail">Is what&rsquo;s left within your RCA&rsquo;s risk appetite, and has the contractor explained why it is as low as reasonably practicable?</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">5</span>Failure</h4><div class="step-detail">Could a control fail (queue past the warning signs, signal fault, crash, weather)? Is there a contingency plan with triggers and actions?</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">6</span>Unnecessary TTM</h4><div class="step-detail">Does every control clearly reduce a risk? Signs and cones that manage nothing add cost and clutter, and erode credibility.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">7</span>Road users and the public</h4><div class="step-detail">Are pedestrians, cyclists, public transport, property access and emergency services managed, not just drivers?</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">8</span>Consistency</h4><div class="step-detail">Do the TMDs show the controls the risk register relies on? Do the times, speeds and staging match across the forms?</div></div>
+</div>
+<p class="activity-instructions" data-cue="0.12" data-cue-sec="4.5">Tap each card to open it.</p>
+<div class="callout KEYIDEA" data-cue="0.88" data-cue-sec="58.9"><span class="callout-label">QUESTIONS, NOT A TICK-BOX</span><p>These are prompts for professional judgement. A &ldquo;no&rdquo; isn&rsquo;t automatically a decline: it&rsquo;s a question for the contractor to answer.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m2/9.mp3" preload="auto" data-est-dur="67"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">Now the comprehensive review. Here are eight questions to work through. One, gaps: did they identify the risks in your independent view, and does each have a control? Two, better controls: is there a more effective control, higher up the hierarchy, that wasn&#x27;t considered? Three, knock-on risks: have the controls created new risks, or pushed risk onto someone else? The NZGTTM calls this testing for lowest total risk. Four, residual risk: is what&#x27;s left within your RCA&#x27;s appetite, and explained? Five, failure: what happens if a control fails, and is there a real contingency plan? Six, unnecessary TTM: does every control actually reduce a risk? Seven, road users and the public: pedestrians, cyclists, buses, property access and emergency services, not just drivers. And eight, consistency: does the diagram show what the register relies on? Remember these are prompts for judgement. A no isn&#x27;t automatically a decline. It&#x27;s a question for the contractor to answer.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide8.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 9 of 19</span>
+    <a class="btn amber" href="slide10.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(9);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>
