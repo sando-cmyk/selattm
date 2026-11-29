@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome &mdash; Temporary Speed Limits in TTM</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="ttm-tsl-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Welcome</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <div class="hero">
+      <span class="badge-large">A Sela Civil course</span>
+      <h2>Temporary Speed Limits in TTM</h2>
+      <div class="read-time">~1 min &middot; narrated</div>
+      <div class="scene-banner"><img src="img/scenes/slide1.svg" alt="A temporary 30 km/h sign beside a road work site"></div>
+    </div>
+
+<div class="objectives-box" data-cue="0.30" data-cue-sec="17.9"><p>In about 30 minutes you will be able to:</p>
+<ul>
+<li>Explain where a temporary speed limit (TSL) gets its legal force, and who sets it.</li>
+<li>Name the four situations in which a road controlling authority must consider a TSL.</li>
+<li>Choose a TSL value that is lawful <em>and</em> suitable for the site.</li>
+<li>Install, sign, record, monitor and remove a TSL correctly.</li>
+</ul>
+</div>
+<div class="callout KEYIDEA" data-cue="0.62" data-cue-sec="25.2"><span class="callout-label">THE BIG IDEA</span><p>A temporary speed limit is a legal speed limit, not a suggestion. It only works if it is lawful, credible and properly recorded. Get any of those wrong and drivers ignore it, or Police can’t enforce it.</p></div>
+<div class="callout NOTE" data-cue="0.85" data-cue-sec="32.3"><span class="callout-label">HOW TO USE THIS COURSE</span><p>Use the <strong>Next</strong> and <strong>Back</strong> buttons to move through. Next unlocks once the narration on each slide has finished. Each module ends with a short knowledge check, and there’s a final assessment. You need 80% or higher to pass.</p></div>
+<p class="fine-print">© 2026 Sela Civil Advisory Limited. All rights reserved. This course summarises the <em>Land Transport Rule: Setting of Speed Limits 2024</em> for training purposes. It is not legal advice and does not replace the Rule, your road controlling authority’s requirements or the approved TMP. Guidance drawn from the <em>New Zealand guide to temporary traffic management</em> (NZGTTM) © Waka Kotahi NZ Transport Agency, CC BY 4.0.</p>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m1/1.mp3" preload="auto" data-est-dur="37"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">Kia ora, and welcome to Temporary Speed Limits in T T M. Temporary speed limits are one of the most common controls on New Zealand work sites, and one of the most commonly misused. In this course we&#x27;ll work through the Land Transport Rule, Setting of Speed Limits 2024, which is the law that gives a temporary speed limit its force. You&#x27;ll learn who sets it, when it must be considered, what speed you can lawfully choose, how it has to be signed, and when it has to come down. We&#x27;ll finish with what you do on site: installing it, recording it, and checking that drivers are actually slowing down. Each module ends with a quick knowledge check. Let&#x27;s get started.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="index.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 1 of 18</span>
+    <a class="btn amber" href="slide2.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(1);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

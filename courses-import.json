@@ -230,9 +230,8 @@
     "category": "TTM Training",
     "price": 55,
     "currency": "NZD",
-    "status": "draft",
-    "stripePriceId": "",
-    "launchPath": "/courses/ttm-tsl-01/index.html",
-    "visibility": "private"
+    "status": "active",
+    "stripePriceId": "price_1UhFx60flJvw3UeNVhNpbVNX",
+    "launchPath": "/courses/ttm-tsl-01/index.html"
   }
 ]

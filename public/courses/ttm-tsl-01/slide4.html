@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Four triggers &mdash; Temporary Speed Limits in TTM</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="ttm-tsl-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Four triggers</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>When a TSL Must Be Considered</h2>
+    <div class="read-time">~1 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide4.svg" alt="Four icons: road works, damaged road, event crowd, emergency"></div>
+
+<p data-cue="0.02" data-cue-sec="0.0">Under clause 7.1, an RCA <strong>must consider</strong> setting a TSL, and <strong>may</strong> set one, if there is a risk of danger to a worker or the public, or a risk of damage to a road, because of one of four things. Tap each one.</p>
+<div data-cue="0.20" data-cue-sec="14.5" data-total="4" id="hz4">
+<div class="hotspot-grid">
+<button class="hotspot-btn" onclick="Interactive.hotspot(this, 'hz4', 0)" type="button"><span class="hb-icon">🚧</span>Work</button>
+<button class="hotspot-btn" onclick="Interactive.hotspot(this, 'hz4', 1)" type="button"><span class="hb-icon">⚠️</span>Unsafe road surface or structure</button>
+<button class="hotspot-btn" onclick="Interactive.hotspot(this, 'hz4', 2)" type="button"><span class="hb-icon">🏁</span>Special event</button>
+<button class="hotspot-btn" onclick="Interactive.hotspot(this, 'hz4', 3)" type="button"><span class="hb-icon">🚨</span>Emergency</button>
+</div>
+<div class="hotspot-progress">0 of 4 explored</div>
+<div class="hotspot-card" id="hz4-card0"><h4>Work</h4><p>Work on or next to the road that impacts how the road functions. It includes work actively done on the road surface, and construction or landscape maintenance actively done on or next to the road. It also covers an <strong>ongoing work site outside working hours</strong>, for example an unattended site overnight.</p></div>
+<div class="hotspot-card" id="hz4-card1"><h4>Unsafe road surface or structure</h4><p>For example fresh chip seal, a slip, a damaged bridge or a failed pavement. There may be no work going on at all, but the road itself is the hazard.</p></div>
+<div class="hotspot-card" id="hz4-card2"><h4>Special event</h4><p>An event over a short, defined period that uses or affects the road so differently that the normal limit may not be safe. Think fun runs, parades, rallies and festivals.</p></div>
+<div class="hotspot-card" id="hz4-card3"><h4>Emergency</h4><p>A natural or other happening (flood, earthquake, slip, serious fire, chemical spill and so on) that causes or may cause loss of life, injury, illness or distress, or endangers public safety. An emergency TSL has extra steps, covered in Module 3.</p></div>
+</div>
+<div class="callout KEYIDEA" data-cue="0.86" data-cue-sec="41.8"><span class="callout-label">NO RISK, NO TSL</span><p>The trigger is a real risk. A TSL is not a tool for convenience, for slowing traffic past a yard, or for a site where nothing is happening and nothing is hazardous.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m1/4.mp3" preload="auto" data-est-dur="48"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">When does a temporary speed limit come into play? Clause 7.1 says a road controlling authority must consider setting one, and may set one, if there&#x27;s a risk of danger to a worker or the public, or a risk of damage to the road, because of one of four things. The first is work on or next to the road that affects how the road functions. That includes an ongoing work site outside working hours, like an unattended site overnight. The second is an unsafe road surface or structure, such as fresh chip seal or a slip. The third is a special event, such as a fun run or a parade. The fourth is an emergency, such as a flood, an earthquake or a chemical spill. Tap each card to see the detail. The key point is that the trigger is a real risk. A temporary speed limit is not a convenience tool.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide3.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 4 of 18</span>
+    <a class="btn amber" href="slide5.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(4);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

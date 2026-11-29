@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Environment &mdash; Temporary Speed Limits in TTM</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="ttm-tsl-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Environment</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Then the Road Environment</h2>
+    <div class="read-time">~1 min &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide9.svg" alt="Loose chip, a milled edge and a tight curve"></div>
+
+<p data-cue="0.02" data-cue-sec="0.0">The second method checks that the speed suits the <strong>road itself</strong>: surface, geometry, roadside and weather. Use whichever method gives the <em>lower</em> speed.</p>
+<table class="simple-table">
+<tr data-cue="0.18" data-cue-sec="9.9"><th>Road environment at the site</th><th>Target speed</th></tr>
+<tr data-cue="0.26" data-cue-sec="11.5"><td>Significant loose material (fresh chip seal, unsecured steel plates) · a step in the surface (milled pavement) · tight curves with no or adverse superelevation</td><td><strong>30 km/h</strong></td></tr>
+<tr data-cue="0.46" data-cue-sec="21.7"><td>Limited loose material (rebuilt but unsurfaced, swept chip seal, secured plates) · moderate curves with no or adverse superelevation</td><td><strong>50 km/h</strong></td></tr>
+<tr data-cue="0.62" data-cue-sec="29.4"><td>Small potholes (tyres don’t drop in), cracking or deformation · moderate curves with superelevation</td><td><strong>70 km/h</strong></td></tr>
+</table>
+<div class="callout NOTE" data-cue="0.80" data-cue-sec="33.4"><span class="callout-label">TEMPORARY LAYOUTS CHANGE THE GEOMETRY</span><p>Tapers, lane shifts and contraflows move traffic onto parts of the road it wasn’t designed for. Apply a speed that makes the existing curves and crests safe to drive, and get engineering advice if you’re unsure.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m2/9.mp3" preload="auto" data-est-dur="45"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">The second method is based on the road environment: the surface, the curves and crests, the roadside and the weather. Use whichever method gives you the lower speed. The N Z G T T M suggests thirty where there&#x27;s significant loose material like fresh chip seal or unsecured steel plates, a step in the surface such as milled pavement, or tight curves with no superelevation. It suggests fifty where there&#x27;s limited loose material, like swept chip or secured plates, or moderate curves without superelevation. And seventy for small potholes, cracking or deformation. Also remember that tapers, lane shifts and contraflows put traffic onto parts of the road it wasn&#x27;t designed for, so pick a speed that makes that geometry safe, and get engineering advice if you&#x27;re unsure.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide8.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 9 of 18</span>
+    <a class="btn amber" href="slide10.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(9);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

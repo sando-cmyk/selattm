@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Install checks &mdash; Temporary Speed Limits in TTM</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="ttm-tsl-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Install checks</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Installing a TSL: Pre-Start Checks</h2>
+    <div class="read-time">~1 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide15.svg" alt="An STMS with a clipboard checking a TSL sign at the start of a site"></div>
+
+<p data-cue="0.02" data-cue-sec="0.0">Before the first TSL sign goes up, the STMS or person in charge should be able to tick every one of these:</p>
+<div data-cue="0.12" data-cue-sec="8.5" data-total="6" id="hz15">
+<div class="hotspot-grid">
+<button class="hotspot-btn" onclick="Interactive.hotspot(this, 'hz15', 0)" type="button"><span class="hb-icon">📄</span>Approval</button>
+<button class="hotspot-btn" onclick="Interactive.hotspot(this, 'hz15', 1)" type="button"><span class="hb-icon">🔢</span>Value</button>
+<button class="hotspot-btn" onclick="Interactive.hotspot(this, 'hz15', 2)" type="button"><span class="hb-icon">📍</span>Locations</button>
+<button class="hotspot-btn" onclick="Interactive.hotspot(this, 'hz15', 3)" type="button"><span class="hb-icon">👀</span>Visibility</button>
+<button class="hotspot-btn" onclick="Interactive.hotspot(this, 'hz15', 4)" type="button"><span class="hb-icon">💬</span>Reason shown</button>
+<button class="hotspot-btn" onclick="Interactive.hotspot(this, 'hz15', 5)" type="button"><span class="hb-icon">🕒</span>Record ready</button>
+</div>
+<div class="hotspot-progress">0 of 6 explored</div>
+<div class="hotspot-card" id="hz15-card0"><h4>Approval</h4><p>The TMP on site is the current, RCA-approved version, and the TSL is in it. Any variation has been approved in writing.</p></div>
+<div class="hotspot-card" id="hz15-card1"><h4>Value</h4><p>The sign shows the exact value in the TMP. It is a permitted value (10–80) and at least 10 km/h below the normal limit.</p></div>
+<div class="hotspot-card" id="hz15-card2"><h4>Locations</h4><p>Start and end signs are where the TMD shows them: left side within 20 m of the change point, and the right side or median too where AADT is over 500. Repeaters are in place on long sites.</p></div>
+<div class="hotspot-card" id="hz15-card3"><h4>Visibility</h4><p>Drivers can see each sign in time to react. Check on approach at the operating speed: the NZGTTM uses about 3 seconds’ sign visibility at 60–80 km/h and 4 seconds at 90 km/h and above. Watch for bends, crests, parked vehicles and vegetation.</p></div>
+<div class="hotspot-card" id="hz15-card4"><h4>Reason shown</h4><p>The supplementary plates or messages in the TMP are up, and the TSL is kept tight to the hazard.</p></div>
+<div class="hotspot-card" id="hz15-card5"><h4>Record ready</h4><p>The TSL record of implementation is started before installation, so the install time is logged as the first sign goes up.</p></div>
+</div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m4/15.mp3" preload="auto" data-est-dur="44"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">Let&#x27;s move to the site. Before the first temporary speed sign goes up, the S T M S or person in charge should be able to tick off six things. Approval: the T M P on site is the current approved version, and the speed limit is in it. Value: the sign shows exactly what the T M P says. Locations: the start and end signs are where the diagram shows them, on both sides where traffic volume requires it, with repeaters on long sites. Visibility: drivers can see each sign in time to react. Reason shown: the supplementary plates are up. And record ready: the record of implementation is started, so the install time is captured as the first sign goes up. Tap each card for the detail.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="quiz3.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 15 of 18</span>
+    <a class="btn amber" href="slide16.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(15);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

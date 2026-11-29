@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lawful values &mdash; Temporary Speed Limits in TTM</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="ttm-tsl-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Lawful values</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>The Numbers You Can Use</h2>
+    <div class="read-time">~1 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide6.svg" alt="A row of round speed signs from 10 to 80, with 90 and 100 crossed out"></div>
+
+<p data-cue="0.02" data-cue-sec="0.0">Clause 7.2(2) sets two hard rules for the value of any TSL, including an emergency speed limit:</p>
+<div class="two-col">
+<div class="col-card" data-cue="0.15" data-cue-sec="5.7"><h4>Rule 1: a permitted value</h4><ul>
+<li>It must be one of <strong>10, 20, 30, 40, 50, 60, 70 or 80 km/h</strong> (clause 4.3(1)(a)–(h)).</li>
+<li>So a TSL can never be 90, 100 or higher, or an odd number like 45.</li></ul></div>
+<div class="col-card" data-cue="0.40" data-cue-sec="21.8"><h4>Rule 2: at least 10 km/h lower</h4><ul>
+<li>It must be at least 10 km/h less than the permanent, seasonal or variable limit that would otherwise apply.</li>
+<li>A “50 TSL” on a 50 km/h road isn’t a TSL. It changes nothing.</li></ul></div>
+</div>
+<div class="fb-calc" data-cue="0.62" data-cue-sec="33.2">
+<h4>Try it: is this TSL lawful?</h4>
+<div class="fb-ctrls">
+<label>Limit that would otherwise apply
+<select id="tslBase"><option>30</option><option>40</option><option selected>50</option><option>60</option><option>70</option><option>80</option><option>90</option><option>100</option><option>110</option></select></label>
+<label>Proposed TSL (km/h)
+<select id="tslProp"><option>10</option><option>20</option><option selected>30</option><option>40</option><option>45</option><option>50</option><option>60</option><option>70</option><option>80</option><option>90</option><option>100</option></select></label>
+</div>
+<div class="fb-out" id="tslOut" aria-live="polite"></div>
+</div>
+<div class="callout NOTE" data-cue="0.88" data-cue-sec="36.8"><span class="callout-label">LAWFUL ISN’T THE SAME AS RIGHT</span><p>These rules tell you what you <em>can</em> use. The next slides cover how to choose the speed the site actually <em>needs</em>.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m2/6.mp3" preload="auto" data-est-dur="44"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">There are two hard rules about the number on a temporary speed sign, in clause 7.2. First, it has to be one of the permitted values: ten, twenty, thirty, forty, fifty, sixty, seventy or eighty kilometres an hour. That means a temporary speed limit can never be ninety or a hundred, and it can&#x27;t be an odd number like forty-five. Second, it has to be at least ten kilometres an hour lower than the limit that would otherwise apply. So on a fifty road, a temporary limit of fifty does nothing; you&#x27;d need forty or less. Use the checker on this slide to try a few combinations. Remember though, lawful isn&#x27;t the same as right. Next, we&#x27;ll look at how to choose the speed the site actually needs.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="quiz1.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 6 of 18</span>
+    <a class="btn amber" href="slide7.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script>
+(function () {
+  var base = document.getElementById('tslBase'), prop = document.getElementById('tslProp'), out = document.getElementById('tslOut');
+  if (!base || !prop || !out) return;
+  var ALLOWED = [10, 20, 30, 40, 50, 60, 70, 80];
+  function check() {
+    var b = Number(base.value), p = Number(prop.value), why = [];
+    if (ALLOWED.indexOf(p) === -1) why.push(p + ' km/h is not a permitted TSL value (only 10, 20, 30, 40, 50, 60, 70 or 80).');
+    if (p > b - 10) why.push('It must be at least 10 km/h below ' + b + ' km/h, so ' + (b - 10 >= 10 ? (Math.min(80, b - 10)) + ' km/h or lower.' : 'no TSL is possible here.'));
+    if (why.length) { out.className = 'fb-out bad'; out.textContent = '✖ Not lawful. ' + why.join(' '); }
+    else { out.className = 'fb-out ok'; out.textContent = '✔ Lawful value. Now check it is suitable for the site.'; }
+  }
+  base.addEventListener('change', check); prop.addEventListener('change', check); check();
+})();
+</script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(6);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

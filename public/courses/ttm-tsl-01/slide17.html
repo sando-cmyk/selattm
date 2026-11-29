@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monitor &mdash; Temporary Speed Limits in TTM</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="ttm-tsl-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Monitor</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Is It Working? Monitoring Compliance</h2>
+    <div class="read-time">~1 min &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide17.svg" alt="Cars slowing past a TSL sign, with a speed reading of 38"></div>
+
+<p data-cue="0.02" data-cue-sec="0.0">The NZGTTM expects every site to <strong>monitor that drivers comply with the speed limit</strong>. This is the Check and Act part of Plan–Do–Check–Act.</p>
+<div class="two-col">
+<div class="col-card" data-cue="0.18" data-cue-sec="10.2"><h4>Why operating speed matters</h4><ul>
+<li>Risk depends on how fast traffic <em>actually</em> travels, not the number on the sign.</li>
+<li>If the TMP’s layout was designed for a lower operating speed, the site must <strong>achieve</strong> that speed for the design to be safe.</li></ul></div>
+<div class="col-card" data-cue="0.46" data-cue-sec="21.9"><h4>If drivers aren’t slowing</h4><ul>
+<li>Check signs are visible, both sides, with repeaters and reasons shown.</li>
+<li>Consider extra measures in the TMP: lane narrowing, thresholds, more frequent TSL signs, manual traffic control.</li>
+<li>Report it, and seek a TMP variation if the layout doesn’t work.</li></ul></div>
+</div>
+<div class="callout NOTE" data-cue="0.78" data-cue-sec="41.4"><span class="callout-label">CAPACITY</span><p>Lower speeds change queues. The NZGTTM notes a lane under a 30 km/h TSL carries about <strong>1,500 vehicles an hour</strong>, against about 1,800 normally. Longer queues need longer advance warning.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m4/17.mp3" preload="auto" data-est-dur="46"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">Once the temporary speed limit is up, your job isn&#x27;t finished. The N Z G T T M expects every site to monitor whether drivers are complying with the speed limit. Risk depends on how fast traffic actually travels, not on the number on the sign. And if the layout was designed for a lower operating speed, the site has to actually achieve that speed for the design to be safe. If drivers aren&#x27;t slowing down, first check the basics: are the signs visible, on both sides, with repeaters and the reason shown? Then look at the extra measures in the T M P, like lane narrowing, thresholds, more frequent signs or manual control. Report it, and ask for a variation if the layout isn&#x27;t working. Also remember lower speeds cut lane capacity, so queues can grow.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide16.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 17 of 18</span>
+    <a class="btn amber" href="slide18.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(17);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

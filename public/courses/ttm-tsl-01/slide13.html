@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Duration &mdash; Temporary Speed Limits in TTM</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="ttm-tsl-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Duration</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>How Long Can a TSL Stay?</h2>
+    <div class="read-time">~1 min &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide13.svg" alt="A calendar with a 12-month marker and a clock showing work hours"></div>
+
+<p data-cue="0.02" data-cue-sec="0.0">A TSL for work, an unsafe road or an event may apply for <strong>the whole period</strong> the reason exists, or only <strong>specified times</strong> within that period (clauses 7.4(2), 7.5(2), 7.6(2)).</p>
+<table class="simple-table">
+<tr data-cue="0.16" data-cue-sec="11.1"><th>Situation</th><th>Typical TSL period</th></tr>
+<tr data-cue="0.24" data-cue-sec="11.1"><td>Crew working days only, road back to normal at night</td><td>Working hours only. Signs covered or removed after hours.</td></tr>
+<tr data-cue="0.34" data-cue-sec="20.2"><td>Excavation, plates or loose chip left overnight</td><td>24/7 while the hazard remains (ongoing work site outside hours).</td></tr>
+<tr data-cue="0.44" data-cue-sec="24.2"><td>Special event</td><td>The event, plus any time before and after linked to it.</td></tr>
+</table>
+<div class="two-col">
+<div class="col-card" data-cue="0.58" data-cue-sec="26.7"><h4>The 12-month limit (7.2(4)–(5))</h4><ul>
+<li>A TSL can only apply for <strong>longer than 12 months</strong> with the <strong>Director of Land Transport’s</strong> approval.</li>
+<li>The Director must approve if a qualifying risk reasonably still remains.</li></ul></div>
+<div class="col-card" data-cue="0.76" data-cue-sec="32.7"><h4>Emergency speed limits (7.7–7.9)</h4><ul>
+<li>The RCA must record in writing why it was necessary.</li>
+<li>It takes effect once entered in the <strong>National Speed Limit Register</strong>, and must be removed from it when no longer needed.</li></ul></div>
+</div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m3/13.mp3" preload="auto" data-est-dur="42"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">How long can a temporary speed limit stay up? For work, an unsafe road, or an event, it can apply for the whole time the reason exists, or only for specified times within it. So if the crew only works days and the road is back to normal at night, the limit should apply during working hours only, with the signs covered or removed after hours. But if there&#x27;s an open trench, steel plates, or loose chip overnight, the risk is still there, so the limit stays. A temporary limit can&#x27;t run for more than twelve months without approval from the Director of Land Transport. Emergency speed limits work a bit differently: the authority records its reasons in writing, and the limit takes effect once it&#x27;s entered in the National Speed Limit Register.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide12.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 13 of 18</span>
+    <a class="btn amber" href="slide14.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(13);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

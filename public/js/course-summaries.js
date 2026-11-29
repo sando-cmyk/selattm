@@ -179,6 +179,26 @@ export const COURSE_SUMMARIES = {
       "Produces a TMD an STMS can set out and check on site",
     ],
   },
+  "ttm-tsl-01": {
+    format: "Online, self-paced · 4 modules, 18 narrated slides · approx. 30 minutes",
+    audience: "STMS, TMP designers, TTM supervisors and crew who install, approve or check temporary speed limits on New Zealand roads.",
+    overview: "What the Land Transport Rule: Setting of Speed Limits 2024 requires of a temporary speed limit, and how to choose, sign, record, monitor and remove one so it is lawful, credible and enforceable.",
+    covers: [
+      "Where a TSL gets its legal force, and who sets it (RCA approval in writing plus signs installed)",
+      "The four situations in which an RCA must consider a TSL: work, an unsafe road, a special event, an emergency",
+      "Permitted TSL values (10–80 km/h, at least 10 km/h below the normal limit) and the suitability test",
+      "Choosing the speed: NZGTTM human-activity (30/50/70) and road-environment targets",
+      "Signing the start and end, signs on both sides, making the reason clear, duration and the 12-month limit",
+      "Removal duties, the TSL record of implementation, and monitoring compliance on site",
+    ],
+    demonstrates: [
+      "Explains when and how a TSL is lawfully set and removed",
+      "Selects a TSL value that is both lawful and suitable for a site",
+      "Checks TSL signing against Section 8 of the Rule",
+      "Keeps a record of implementation that supports enforcement",
+    ],
+    assessment: "A knowledge check at the end of each of the 4 modules, then a 12-question final assessment drawn from a bank of 20. 80% required to pass each.",
+  },
   "ttm-fb-01": {
     format: "Online, self-paced · 3 modules, 11 narrated slides · approx. 15 minutes",
     audience: "Anyone who works on or near live traffic, including TCs, STMS, crew and supervisors, who wants to understand why speed and separation decide whether a crash is survivable.",

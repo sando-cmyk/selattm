@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Rule &mdash; Temporary Speed Limits in TTM</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="ttm-tsl-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">The Rule</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Where Temporary Speed Limits Come From</h2>
+    <div class="read-time">~1 min &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide2.svg" alt="The Rule document beside a temporary speed sign"></div>
+
+<p data-cue="0.02" data-cue-sec="0.0">Every speed limit in New Zealand is set under the <strong>Land Transport Rule: Setting of Speed Limits 2024</strong>. It came into force on <strong>30 October 2024</strong> and replaced the 2022 Rule. Section 7 of the Rule covers temporary speed limits.</p>
+<table class="simple-table">
+<tr data-cue="0.30" data-cue-sec="14.5"><th>Type of speed limit (clause 4.2)</th><th>What it means</th></tr>
+<tr data-cue="0.36" data-cue-sec="17.4"><td><strong>Permanent</strong></td><td>The normal limit for the road, held in the National Speed Limit Register.</td></tr>
+<tr data-cue="0.42" data-cue-sec="18.1"><td><strong>Seasonal</strong></td><td>Different limits for set periods of the year, the same all day.</td></tr>
+<tr data-cue="0.48" data-cue-sec="19.0"><td><strong>Variable</strong></td><td>Changes under certain conditions, e.g. school travel periods.</td></tr>
+<tr data-cue="0.54" data-cue-sec="19.9"><td><strong>Temporary (TSL)</strong></td><td>Set under Section 7 for work, an unsafe road, a special event or an emergency. An <em>emergency speed limit</em> is a type of TSL.</td></tr>
+</table>
+<div class="callout KEYIDEA" data-cue="0.74" data-cue-sec="29.5"><span class="callout-label">TSL BEATS THE REGISTER</span><p>While a TSL is set and in force, it is <em>the</em> applicable speed limit for that road, even though the register says something else (clause 2.1(5)).</p></div>
+<div class="callout NOTE" data-cue="0.90" data-cue-sec="39.0"><span class="callout-label">WATCH THE REFERENCES</span><p>Older TMPs and the 2023 NZGTTM still refer to the 2022 Rule. The 2022 Rule has been revoked. Quote the 2024 Rule in new paperwork.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m1/2.mp3" preload="auto" data-est-dur="52"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">Every speed limit in New Zealand, including the ones you put up on a work site, is set under the Land Transport Rule, Setting of Speed Limits 2024. It came into force on the thirtieth of October 2024 and replaced the 2022 Rule. The Rule recognises four types of speed limit: permanent, seasonal, variable, and temporary. An emergency speed limit is a special type of temporary speed limit. Section 7 of the Rule is the part that deals with temporary speed limits. One important point: while a temporary speed limit is set and in force, it is the legal speed limit for that road, even though the national register still shows the permanent limit. And a quick heads-up: a lot of older paperwork, and the current N Z G T T M, still refer to the 2022 Rule. That Rule has been revoked, so quote the 2024 Rule in anything new.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide1.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 2 of 18</span>
+    <a class="btn amber" href="slide3.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(2);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

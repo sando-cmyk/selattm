@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spot the problems &mdash; Temporary Speed Limits in TTM</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="ttm-tsl-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Spot the problems</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Activity: Spot the Problems</h2>
+    <div class="read-time">~1 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide18.svg" alt="A work site with five warning markers on signs and paperwork"></div>
+
+<p data-cue="0.02" data-cue-sec="0.0">An auditor visits a resurfacing site on a 100 km/h rural road on a Sunday. No work is happening and the new seal was swept on Friday. Tap each finding to see what’s wrong.</p>
+<div data-cue="0.14" data-cue-sec="13.0" data-total="5" id="hz18">
+<div class="hotspot-grid">
+<button class="hotspot-btn" onclick="Interactive.hotspot(this, 'hz18', 0)" type="button"><span class="hb-icon">📅</span>TSL signs still up, 24/7</button>
+<button class="hotspot-btn" onclick="Interactive.hotspot(this, 'hz18', 1)" type="button"><span class="hb-icon">9️⃣</span>A 90 km/h sign at the approach</button>
+<button class="hotspot-btn" onclick="Interactive.hotspot(this, 'hz18', 2)" type="button"><span class="hb-icon">↔️</span>Signs on the left only, AADT 4,000</button>
+<button class="hotspot-btn" onclick="Interactive.hotspot(this, 'hz18', 3)" type="button"><span class="hb-icon">🏁</span>No end sign leaving the site</button>
+<button class="hotspot-btn" onclick="Interactive.hotspot(this, 'hz18', 4)" type="button"><span class="hb-icon">📝</span>Record shows install date, no times</button>
+</div>
+<div class="hotspot-progress">0 of 5 explored</div>
+<div class="hotspot-card" id="hz18-card0"><h4>No reason left</h4><p>The seal was swept and nobody is working, so the reason has gone. The signs and equipment should have been removed (7.2(7)), or the TSL limited to working times. Leaving it up damages credibility.</p></div>
+<div class="hotspot-card" id="hz18-card1"><h4>Not a permitted TSL value</h4><p>90 km/h isn’t one of the values allowed for a TSL (10–80 km/h). If a step-down is wanted on approach, it must be 80 or lower and shown in the approved TMP.</p></div>
+<div class="hotspot-card" id="hz18-card2"><h4>Both sides required</h4><p>With two-way AADT over 500, a sign is also needed on the right-hand side or median at each change point (8.1(2)).</p></div>
+<div class="hotspot-card" id="hz18-card3"><h4>The TSL never ends</h4><p>A TSL applies until a sign shows a different limit. Without an end sign, drivers can’t tell where the normal limit resumes, and the extent of the TSL is unclear.</p></div>
+<div class="hotspot-card" id="hz18-card4"><h4>Not enforceable</h4><p>Without times for installation, changes and removal, nobody can prove what limit applied when. The record must show date <em>and</em> time for every change.</p></div>
+</div>
+<div class="callout KEYIDEA" data-cue="0.90" data-cue-sec="17.1"><span class="callout-label">YOU’RE NEARLY DONE</span><p>Next: the Module 4 knowledge check, then the final assessment.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m4/18.mp3" preload="auto" data-est-dur="25"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">Last activity. An auditor visits a resurfacing site on a hundred kilometre an hour rural road on a Sunday. Nobody is working, and the new seal was swept on Friday. They make five findings. Tap each one to see what&#x27;s wrong and which part of the Rule it relates to. Once you&#x27;ve explored all five, carry on to the Module 4 knowledge check, and then the final assessment. Well done for getting this far.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide17.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 18 of 18</span>
+    <a class="btn amber" href="quiz4.html">Module 4 Knowledge Check &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(18);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

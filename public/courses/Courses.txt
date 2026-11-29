@@ -7,3 +7,4 @@ nzgttm-sa-01	295	TTM Site Assurance Assessor	price_1Ub7E50flJvw3UeNZZuNJb3O
 sela-sat-01	150	Using the Sela Site Assurance Tool	price_1UbAu10flJvw3UeNqTJzHU4B
 nzgttm-tld-01	175	TMP Layouts and Dimensions	price_1Ud1kN0flJvw3UeN0CAq7DXR
 nzgttm-tmp-ps	200	TMP Design Practical Sign-off	price_1Ud1mr0flJvw3UeNbNiThS5S
+ttm-tsl-01	55	Temporary Speed Limits in TTM	price_1UhFx60flJvw3UeNVhNpbVNX
