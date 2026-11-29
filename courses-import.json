@@ -233,5 +233,17 @@
     "status": "active",
     "stripePriceId": "price_1UhFx60flJvw3UeNVhNpbVNX",
     "launchPath": "/courses/ttm-tsl-01/index.html"
+  },
+  {
+    "id": "nzgttm-rca-01",
+    "code": "NZGTTM-RCA-01",
+    "title": "Reviewing a Risk-Based TMP for RCAs",
+    "description": "For RCA and TAO staff processing corridor access requests under the NZGTTM: peer-reviewing the contractor's risk assessment, giving regulatory approval for devices, temporary speed limits and closures without approving the design, coordinating network access, spotting the common red flags, and writing feedback that improves the next TMP.",
+    "category": "TTM Training",
+    "price": 85,
+    "currency": "NZD",
+    "status": "active",
+    "stripePriceId": "price_1UhHUy0flJvw3UeNeL17May1",
+    "launchPath": "/courses/nzgttm-rca-01/index.html"
   }
 ]

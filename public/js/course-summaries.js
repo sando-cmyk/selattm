@@ -199,6 +199,26 @@ export const COURSE_SUMMARIES = {
     ],
     assessment: "A knowledge check at the end of each of the 4 modules, then a 12-question final assessment drawn from a bank of 20. 80% required to pass each.",
   },
+  "nzgttm-rca-01": {
+    format: "Online, self-paced · 4 modules, 19 narrated slides · approx. 50 minutes",
+    audience: "Road Controlling Authority and TAO staff who process corridor access requests and review risk-based TMPs under the NZGTTM, and the managers who supervise them.",
+    overview: "How an RCA reviews a risk-based TMP under the NZGTTM: peer-reviewing the contractor's risk assessment, coordinating network access and giving regulatory approval for devices, temporary speed limits and closures, without approving the design, then giving feedback that improves the next TMP.",
+    covers: [
+      "What changed for RCAs from CoPTTM: the contractor PCBU approves its TMP; no blanket RCA approval",
+      "The RCA's three duties as a TAO: peer review (consultative), network access coordination and regulatory approval (directive)",
+      "Who owns the risk under the NZGTTM, overlapping duties, and the TAO's veto",
+      "A proportionate review: forming an independent view, reading the TMP Planning, General and TMD forms together, and eight review questions",
+      "Risk appetite and residual risk, RFIs, reasonable conditions, disputes and escalation",
+      "Ten common red flags, a worked TMP review, writing feedback, re-review, acceptance and records",
+    ],
+    demonstrates: [
+      "Distinguishes peer-review, network access and regulatory decisions on a TMP",
+      "Reviews a risk-based TMP for gaps, knock-on risks, residual risk and consistency between the forms",
+      "Authorises devices, temporary speed limits and closures without approving the design",
+      "Writes complete, specific, risk-linked feedback labelled as required or recommended",
+    ],
+    assessment: "A knowledge check at the end of each of the 4 modules, then a 12-question final assessment drawn from a bank of 22. 80% required to pass each.",
+  },
   "ttm-fb-01": {
     format: "Online, self-paced · 3 modules, 11 narrated slides · approx. 15 minutes",
     audience: "Anyone who works on or near live traffic, including TCs, STMS, crew and supervisors, who wants to understand why speed and separation decide whether a crash is survivable.",
