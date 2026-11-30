@@ -1,0 +1,11 @@
+Record of Learning: remove Assessment history section
+
+- js/record-of-learning.js: the downloadable Record of Learning PDF no
+  longer includes the Assessment history table (every quiz/test attempt).
+  Course summary and Learning completed sections are unchanged; the
+  attempts data is still read to show In progress status.
+
+Deploy: hosting only.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018nnUp1togo4CvW8QxtEMKm

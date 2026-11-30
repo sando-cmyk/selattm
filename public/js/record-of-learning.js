@@ -7,7 +7,7 @@
 //   2. summary table of every course (status, completed, score, certificate)
 //   3. for each completed course: what was covered / demonstrated / assessed
 //      (from js/course-summaries.js)
-//   4. full assessment attempt history (pass and fail)
+// (The assessment history table was removed 30 Nov 2026 at Joseph's request.)
 // Used by learner.html (Your Courses). Needs jsPDF on the page (window.jspdf).
 // ============================================================================
 
@@ -207,21 +207,6 @@ export async function downloadRecordOfLearning({ user, courses = [] }) {
       y += 4;
       pdf.setDrawColor(225, 229, 235); pdf.setLineWidth(0.5); pdf.line(M, y, W - M, y); y += 12;
     });
-  }
-
-  // ---- Attempt history
-  sectionTitle("Assessment history");
-  const hist = [...attempts].sort((a, b) => String(b.attemptedAt).localeCompare(String(a.attemptedAt)));
-  if (hist.length) {
-    table([
-      { h: "Date", w: 78, get: a => fmt(a.attemptedAt) },
-      { h: "Course", w: 230, get: a => a.courseTitle || titleFor(catalogIdFor(a)) },
-      { h: "Assessment", w: 90, get: a => /final/i.test(a.quizId || "") ? "Final test" : String(a.quizId || "Quiz").replace(/^quiz/i, "Quiz ") },
-      { h: "Score", w: 60, get: a => typeof a.scorePercent === "number" ? `${a.scorePercent}%` : "--" },
-      { h: "Result", w: maxW - 458, get: a => a.passed ? "Pass" : "Not yet", color: a => a.passed ? GREEN : RED, bold: () => true },
-    ], hist);
-  } else {
-    para("Individual quiz and test attempts are recorded from October 2026 onwards. Completed courses are listed above.", 9, GREY, "italic");
   }
 
   ensure(50); y += 10;
