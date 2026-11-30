@@ -90,6 +90,13 @@ ul.roster li{margin:0 0 .5rem}
 .claim-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1rem}
 .status{min-height:1.5em;font-size:.95rem;color:#C9D4DD;margin:.6rem 0 0}
 .dedication{margin-top:3rem;font-style:italic}
+.gate{margin:3rem 0 1rem}
+.gate h2{margin-top:0}
+.gate-checking{color:var(--muted)}
+#gate-signin{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:1.6rem 1.4rem}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.download{margin-top:1.6rem;padding:1.3rem 1.2rem;border:2px solid var(--cone);border-radius:10px;background:rgba(242,169,0,.08)}
+.download h3{margin:0 0 .5rem}
 .signoff{font-family:var(--sign);font-weight:600;font-size:1.25rem;line-height:1.3;margin-top:1.5rem}
 .signoff span{display:block;font-weight:500;font-size:1.05rem;color:var(--muted)}
 .local-note{text-align:center;font-size:.92rem;color:var(--muted);margin:0 0 2rem;padding:0 1.25rem}
@@ -115,13 +122,24 @@ ul.roster li{margin:0 0 .5rem}
     <p class="subtitle">How an ICU Bed, Whitebait Fritters, and an Army of AIs Built a Civil Disruptor</p>
     <p class="byline"><strong>Craig (Sando) Sanders</strong>, Founding Director, Sela Civil Advisory Limited</p>
     <div class="actions">
-      <a class="btn" href="#preface">Start reading</a>
-      <a class="btn line" href="sela-founders-edition.pdf" download>Download the PDF</a>
+      <a class="btn" id="hero-cta" href="#gate">Sign in to read</a>
     </div>
   </div>
 </header>
 
 <main>
+  <section class="gate" id="gate" aria-live="polite">
+    <p class="gate-checking" id="gate-checking">Checking whether you’re signed in…</p>
+    <div id="gate-signin" hidden>
+      <h2>Sign in to read the book</h2>
+      <p>The Founder’s Edition is free. Sign in, or create a free selattm.com account, to read it online. Answer the seven Sela Field Questions as you go, submit them at the end, and you can download your own copy.</p>
+      <div class="actions">
+        <a class="btn" href="/login.html?next=books/sela/">Sign in or create a free account</a>
+      </div>
+    </div>
+  </section>
+
+  <div id="book-body" hidden>
   <nav aria-label="Contents">
     <ol class="contents">
       <li><a href="#preface"><span class="n">Preface</span><span class="t">Author’s Note &amp; A Fair Warning</span></a></li>
@@ -329,9 +347,14 @@ ul.roster li{margin:0 0 .5rem}
         </div>
         <p class="status" id="status" aria-live="polite"></p>
         <div class="claim-actions">
-          <button class="btn" type="button" id="copy">Copy my answers</button>
-          <a class="btn line" href="https://selaskills.com" rel="noopener">Go to Sela Skills</a>
+          <button class="btn" type="button" id="submit" disabled>Submit my answers</button>
+          <button class="btn line" type="button" id="copy">Copy my answers</button>
           <button class="btn line" type="button" id="clear">Clear my answers</button>
+        </div>
+        <div class="download" id="download" hidden>
+          <h3>Your copy is ready</h3>
+          <p>Thanks for doing the work. Download your own copy of the Founder’s Edition below. Keep your answers too: you’ll need them for the Sela Implementation Exam.</p>
+          <a class="btn" href="sela-founders-edition.pdf" download="SELA-Founders-Edition.pdf">Download your copy (PDF)</a>
         </div>
       </div>
 
@@ -340,17 +363,19 @@ ul.roster li{margin:0 0 .5rem}
       <p class="signoff">Craig (Sando) Sanders<span>Founding Director, Sela Civil Advisory Limited</span></p>
     </section>
   </article>
+  </div>
 </main>
 
-<p class="local-note">Your answers are saved only in this browser, on this device.</p>
+<p class="local-note">Your answers save in this browser as you type. When you submit, they’re saved to your selattm.com learner record.</p>
 
 <footer class="site-footer" id="global-footer"></footer>
 <script type="module" src="/js/firebase-init.js"></script>
 <script type="module" src="/js/navigation.js"></script>
 
 <script>
-(function () {
-  var KEY = 'sela-field-answers-v1';
+window.selaBookInit = function (uid, store) {
+  var KEY = 'sela-field-answers-v1::' + uid;
+  var DONE_KEY = 'sela-book-submitted-v1::' + uid;
   var QUESTIONS = {
     1: 'What contraband meal did Gael smuggle into Waikato Hospital ICU?',
     2: 'What does Sela mean in ancient history, and who was the author’s personal Sela?',
@@ -398,7 +423,7 @@ ul.roster li{margin:0 0 .5rem}
   });
   document.getElementById('copy').addEventListener('click', function () {
     var text = Object.keys(QUESTIONS).map(function (n) { return 'Question ' + n + ': ' + ((answers[n] || '').trim() || '(not answered)'); }).join('\n');
-    var done = function () { status.textContent = count() === 7 ? 'Copied. Paste them into Sela Skills when you take the exam.' : 'Copied ' + count() + ' of 7 answers. Fill in the rest before the exam.'; };
+    var done = function () { status.textContent = count() === 7 ? 'Copied.' : 'Copied ' + count() + ' of 7 answers. Fill in the rest before the exam.'; };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () { status.textContent = 'Couldn’t copy automatically. Select the answers in the table and copy them.'; });
     else status.textContent = 'Couldn’t copy automatically. Select the answers in the table and copy them.';
   });
@@ -408,8 +433,111 @@ ul.roster li{margin:0 0 .5rem}
     boxes.forEach(function (b) { b.querySelector('textarea').value = ''; b.querySelector('.saved').textContent = ''; });
     renderTable(); status.textContent = 'Answers cleared.';
   });
+  var submitBtn = document.getElementById('submit');
+  var download = document.getElementById('download');
+  function submitted() { try { return !!localStorage.getItem(DONE_KEY); } catch (e) { return false; } }
+  function refreshSubmit() {
+    var all = count() === 7;
+    submitBtn.disabled = !all || submitted();
+    if (submitted()) { submitBtn.textContent = 'Answers submitted'; download.hidden = false; }
+    else if (!all) { submitBtn.title = 'Answer all seven Field Questions to submit'; }
+    else { submitBtn.title = ''; }
+  }
+  submitBtn.addEventListener('click', function () {
+    if (count() !== 7) { status.textContent = 'Answer all seven Field Questions first.'; return; }
+    submitBtn.disabled = true; status.textContent = 'Saving your answers…';
+    var clean = {};
+    Object.keys(QUESTIONS).forEach(function (n) { clean['q' + n] = String(answers[n] || '').trim().slice(0, 2000); });
+    store.save(clean).then(function () {
+      try { localStorage.setItem(DONE_KEY, new Date().toISOString()); } catch (e) {}
+      status.textContent = 'Saved to your learner record. Your download is below.';
+      refreshSubmit();
+      download.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }).catch(function (err) {
+      console.error('Saving answers failed:', err);
+      status.textContent = 'We couldn’t save your answers just now. Check your connection and try Submit again.';
+      submitBtn.disabled = false;
+    });
+  });
+  // Resubmitting after a change is allowed: editing an answer re-enables Submit.
+  boxes.forEach(function (box) {
+    box.querySelector('textarea').addEventListener('input', function () {
+      try { localStorage.removeItem(DONE_KEY); } catch (e) {}
+      submitBtn.textContent = 'Submit my answers';
+    });
+  });
+  var _render = renderTable;
+  renderTable = function () { _render(); refreshSubmit(); };
   renderTable();
-})();
+  store.load().then(function (rec) {
+    if (!rec || !rec.answers) return;
+    var changed = false;
+    Object.keys(QUESTIONS).forEach(function (n) {
+      var v = rec.answers['q' + n];
+      if (v && !(answers[n] || '').trim()) { answers[n] = v; changed = true; }
+    });
+    if (changed) {
+      save();
+      boxes.forEach(function (b) { var n = b.getAttribute('data-q'); b.querySelector('textarea').value = answers[n] || ''; if ((answers[n] || '').trim()) b.querySelector('.saved').textContent = 'Saved'; });
+    }
+    var same = Object.keys(QUESTIONS).every(function (n) { return String(answers[n] || '').trim() === String(rec.answers['q' + n] || '').trim(); });
+    if (same) { try { localStorage.setItem(DONE_KEY, '1'); } catch (e) {} }
+    renderTable();
+  }).catch(function (err) { console.warn('Could not load saved answers:', err.message); });
+};
+</script>
+<script type="module">
+  import { auth, onAuthStateChanged } from '/js/firebase-init.js';
+  import { getFirestore, doc, getDoc, setDoc, addDoc, collection, serverTimestamp } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js';
+  var BOOK = { id: 'book-02', code: 'BOOK-02', title: 'SELA: How an ICU Bed, Whitebait Fritters, and an Army of AIs Built a Civil Disruptor' };
+  function storeFor(user) {
+    var db = getFirestore();
+    var ref = doc(db, 'book_answers', user.uid);
+    return {
+      load: function () { return getDoc(ref).then(function (s) { return s.exists() ? s.data() : null; }); },
+      save: function (answers) {
+        return getDoc(ref).then(function (prev) {
+          var first = !prev.exists();
+          var n = first ? 1 : ((prev.data().submitCount || 0) + 1);
+          return setDoc(ref, {
+            userId: user.uid,
+            email: (user.email || '').toLowerCase(),
+            name: user.displayName || '',
+            bookId: BOOK.id,
+            answers: answers,
+            submitCount: n,
+            submittedAt: serverTimestamp(),
+            firstSubmittedAt: first ? serverTimestamp() : prev.data().firstSubmittedAt
+          }).then(function () {
+            if (!first) return;
+            // First submission also goes on the learner's record, like a course completion.
+            return addDoc(collection(db, 'submissions'), {
+              userId: user.uid,
+              email: (user.email || '').toLowerCase(),
+              courseId: BOOK.id,
+              courseCode: BOOK.code,
+              courseTitle: BOOK.title,
+              scorePercent: 100,
+              passed: true,
+              completedAt: new Date().toISOString(),
+              certificateIssued: false
+            }).catch(function (e) { console.warn('Book completion not added to submissions:', e.message); });
+          });
+        });
+      }
+    };
+  }
+  var started = false;
+  onAuthStateChanged(auth, function (user) {
+    document.getElementById('gate-checking').hidden = true;
+    var signedIn = !!(user && !user.isAnonymous);
+    document.getElementById('gate-signin').hidden = signedIn;
+    document.getElementById('book-body').hidden = !signedIn;
+    var cta = document.getElementById('hero-cta');
+    cta.textContent = signedIn ? 'Start reading' : 'Sign in to read';
+    cta.href = signedIn ? '#preface' : '#gate';
+    if (signedIn && !started) { started = true; window.selaBookInit(user.uid, storeFor(user)); }
+  });
 </script>
 </body>
 </html>

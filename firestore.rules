@@ -147,6 +147,19 @@ service cloud.firestore {
       allow update, delete: if isAdmin();
     }
 
+    // -- SELA book: Field Question answers (books/sela/) --------------
+    // One doc per learner. A learner can create and update only their own;
+    // admins can read everyone's (admin.html > Book Answers).
+    match /book_answers/{uid} {
+      allow read: if isSignedIn() && (request.auth.uid == uid || isAdmin());
+      allow create, update: if isSignedIn() && request.auth.uid == uid &&
+        request.resource.data.userId == uid &&
+        request.resource.data.keys().hasOnly(['userId', 'email', 'name', 'bookId',
+          'answers', 'submitCount', 'submittedAt', 'firstSubmittedAt']) &&
+        request.resource.data.answers.keys().hasOnly(['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7']);
+      allow delete: if isAdmin();
+    }
+
     // -- TMP Design Practical Sign-off (courses/nzgttm-tmp-ps) ---------
     // A learner submits their own TMP (status "submitted", attempt 1-3, no
     // marks) and reads their own results. Only admins mark, void or delete.

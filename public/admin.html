@@ -347,6 +347,7 @@
       <button class="admin-tab" role="tab" data-tab="inquiries">Inquiries <span class="tab-count" id="tab-count-inquiries"></span></button>
       <button class="admin-tab" role="tab" data-tab="tmpps">TMP Sign-off <span class="tab-count" id="tab-count-tmpps"></span></button>
       <button class="admin-tab" role="tab" data-tab="wpa">Workplace Assessments <span class="tab-count" id="tab-count-wpa"></span></button>
+      <button class="admin-tab" role="tab" data-tab="book">Book Answers <span class="tab-count" id="tab-count-book"></span></button>
       <button class="admin-tab" role="tab" data-tab="courses">Courses</button>
     </nav>
     <div class="tab-panel" id="tab-learners" data-tab="learners" hidden>
@@ -611,6 +612,27 @@
         </div>
       </section>
     </div>
+    <div class="tab-panel" id="tab-book" data-tab="book" hidden>
+      <!-- SELA book Field Question answers (js/admin-book-answers.js) -->
+      <section class="panel-card">
+        <h2>Book Answers</h2>
+        <p class="subtitle">Answers to the seven Sela Field Questions from the SELA Founder's Edition (selattm.com/books/sela/), saved when a learner presses Submit. Select <strong>View</strong> to read a learner's answers.</p>
+        <div style="display:flex;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
+          <input id="book-answers-search" type="search" placeholder="Search name, email or learner ID..." style="flex:1 1 260px;padding:10px;border-radius:6px;" />
+          <button id="btn-refresh-book-answers" class="btn-action">Refresh</button>
+          <button id="btn-csv-book-answers" class="btn-action">Download CSV</button>
+        </div>
+        <div class="table-container">
+          <table>
+            <thead><tr><th>Learner</th><th>Last submitted</th><th>Times</th><th>First submitted</th><th></th></tr></thead>
+            <tbody id="book-answers-tbody">
+              <tr><td colspan="5" style="text-align:center;color:var(--text-muted);">Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
     <div class="tab-panel" id="tab-courses" data-tab="courses" hidden>
     <!-- Active Course Catalog -->
     <section class="panel-card">
@@ -678,6 +700,7 @@
   <script type="module" src="./js/admin-rca.js"></script>
   <script type="module" src="./js/admin-tmp-signoff.js"></script>
   <script type="module" src="./js/admin-workplace.js"></script>
+  <script type="module" src="./js/admin-book-answers.js"></script>
 
   <!-- Ingestion Script Wiring -->
   <script type="module">
