@@ -1,0 +1,32 @@
+SSH-RA-01: new voice-over, animation, logo header; Course Library tabs restructured
+
+- Risk Assessment course (public/courses/ssh-risk-assessment):
+  - New voice-over by Joseph on all 68 slides. Trimmed, loudness-normalised
+    to -16 LUFS, mono mp3. Transcripts updated to the new scripts.
+  - Slides now animate with the narration: each part of a slide carries
+    data-cue (seconds, worked out from the recording) and js/ssh-anim.js
+    fades it in when the narrator reaches it, with a narration progress
+    bar and a slow drift on photos. Everything shows at once if the audio
+    can't autoplay, fails, or the learner prefers reduced motion. The
+    Next-button gate and progress tracking are unchanged.
+  - Header shows the Sela Skills Hub logo (img/ssh-logo-header.png).
+  - Positioned for all staff levels: description (manifest, catalog,
+    store card), course outline audience, welcome slide and menu now say
+    it lets staff at every level demonstrate their understanding of risk
+    assessment.
+- js/course-header.js: optional data-brand-logo attribute (logo on a small
+  white badge instead of the dots + wordmark); default unchanged.
+- store.html: Course Library tabs restructured to Frontline TTM Workers,
+  TMP Planners & Designers, TTM Assurance, RCA / TAO, Barrier Training,
+  Other Training (plus All courses). Every tab is now a pathway of card
+  copies; the TTM Training and Risk Assessment tabs are gone (old #ttm and
+  #risk links open Frontline). SSH-RA-01 sits in every tab. TTM-ENG-01 added
+  to TMP Planners as an option. Barrier: TTM-BBS, ASHTAS-01. Other picks up
+  any live course in no other tab (e.g. BOOK-01). All courses lists each
+  course once, and each coming-soon course once. GROUP_BY_ID removed.
+- navigation.js: library sub-menu matches the new tabs.
+- navigation.js: sub-menu links for both new tabs.
+- MANUAL-CHANGES-LOG.md: SSH-RA-01 Stripe price and Storage set-up.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018nnUp4xVXHtp4EURDJFrsG

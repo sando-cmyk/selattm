@@ -219,6 +219,26 @@ export const COURSE_SUMMARIES = {
     ],
     assessment: "A knowledge check at the end of each of the 4 modules, then a 12-question final assessment drawn from a bank of 22. 80% required to pass each.",
   },
+  "nzgttm-sc-01": {
+    format: "Online, self-paced · 4 modules, 16 narrated slides · approx. 40 minutes",
+    audience: "STMSs and the TTM workers who support them on short-term sites, and anyone delegated responsibility for a site.",
+    overview: "How an STMS checks their own short-term site under the NZGTTM: where the STMS review and G checks sit in quality, assurance and control, checking the site before it goes live, watching it through the shift, deciding whether to fix, change or stop, and keeping records through handover and pack-down.",
+    covers: [
+      "The NZGTTM quality, assurance and control system and the STMS's place in it",
+      "The STMS's primary duty and the establish, monitor and uplift functions",
+      "Pre-start checks: handover, risk register review, method and crew briefing",
+      "The drive-through before going live and the eight G checks, including the four stop checks",
+      "Check frequency, what drifts during a shift, and fix, change or stop",
+      "On-site records, TSL record, video, handover, inactive hours, pack-down and incidents",
+    ],
+    demonstrates: [
+      "Checks a short-term site against its TMP before activating the work space",
+      "Applies the G1-G8 checks and stops work when a stop check fails",
+      "Chooses the right response to a problem found mid-shift and records it",
+      "Keeps an on-site record that is a fair reflection of the site",
+    ],
+    assessment: "A knowledge check at the end of each of the 4 modules, then a 12-question final assessment drawn from a bank of 20. 80% required to pass each.",
+  },
   "ttm-fb-01": {
     format: "Online, self-paced · 3 modules, 11 narrated slides · approx. 15 minutes",
     audience: "Anyone who works on or near live traffic, including TCs, STMS, crew and supervisors, who wants to understand why speed and separation decide whether a crash is survivable.",

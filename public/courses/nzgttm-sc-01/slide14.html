@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Handover and Inactive Hours &mdash; STMS Site Self-Checks</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sc-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Handover</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Handover and Inactive Hours</h2>
+    <div class="read-time">~3 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide14.svg" alt="Two STMSs shaking hands beside a site at dusk"></div>
+
+<p data-cue="0.02" data-cue-sec="0.0">The NZGTTM says handover procedures are needed at a <strong>shift change</strong>, or when a site moves from <strong>active to inactive</strong>. Click each tab.</p>
+<div class="tab-widget" data-cue="0.10" data-cue-sec="7.5" data-total="3" id="tw14">
+<div class="tab-row">
+<button class="tab-btn active" type="button" onclick="Interactive.tab(this, 'tw14', 0)">Shift handover</button>
+<button class="tab-btn" type="button" onclick="Interactive.tab(this, 'tw14', 1)">Delegating</button>
+<button class="tab-btn" type="button" onclick="Interactive.tab(this, 'tw14', 2)">Going inactive</button>
+</div>
+<div class="tab-panel active" id="tw14-panel0"><h4>Shift handover</h4><ul><li>Walk or drive the site together, not just a chat at the ute.</li><li>Hand over the TMP, any changes marked on it, and the on-site record.</li><li>Explain open issues, incidents, complaints and what&rsquo;s due to change.</li><li>Record the time and both names. The incoming STMS does their own check straight away.</li></ul></div>
+<div class="tab-panel" id="tw14-panel1"><h4>Delegating</h4><ul><li>Only delegate to someone qualified for the site (that&rsquo;s G1).</li><li>The person taking over must be satisfied with the site before they accept it.</li><li>Record who is in charge, from when, and how to contact them.</li></ul></div>
+<div class="tab-panel" id="tw14-panel2"><h4>Going inactive</h4><ul><li>Controls for inactive hours should be in the TMP, and devices must keep working as designed while no one is there.</li><li>Set up the inactive layout as planned, then check it as a road user will see it, especially in the dark.</li><li>Use the check process the STMS and planner agreed during planning (who checks overnight, how often, who to call).</li><li>The last on-site record entry is what a reviewer will use for an unattended site, so make it complete.</li></ul></div>
+<div class="hotspot-progress">1 of 3 viewed &mdash; click each tab</div>
+<div class="activity-complete-badge" id="tw14-complete">&#10004; All three covered</div>
+</div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m4/14.mp3" preload="auto" data-est-dur="61"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">The NZGTTM says you need handover procedures at a shift change, and when a site goes from active to inactive. For a shift handover, walk or drive the site together rather than chatting at the ute. Hand over the TMP with any changes marked on it, and the on-site record. Talk through open issues, incidents, complaints and what&#x27;s due to change. Record the time and both names, and the incoming STMS does their own check straight away. If you delegate, only delegate to someone qualified for the site, which is the G1 check, and they need to be satisfied with the site before they take it on. When the site goes inactive, the inactive controls should already be in the TMP, and devices must keep working as designed when no one&#x27;s there. Set it up as planned, check it as a driver will see it, especially at night, and follow the overnight check process agreed in planning. Your last entry on the record is what a reviewer will rely on, so make it complete.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide13.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 14 of 16</span>
+    <a class="btn amber" href="slide15.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(14);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

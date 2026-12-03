@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pack-Down &mdash; STMS Site Self-Checks</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sc-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Pack-down</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Pack-Down</h2>
+    <div class="read-time">~3 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide15.svg" alt="A crew lifting cones onto a truck with an arrow board behind them"></div>
+
+<p data-cue="0.02" data-cue-sec="0.0">Removal is one of the riskiest parts of the shift. The NZGTTM warns that crews are tired and focused on getting home. Self-checks don&rsquo;t stop at knock-off.</p>
+<div class="step-card-row" data-cue="0.12" data-cue-sec="11.1">
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">1</span>Plan it</h4><div class="step-detail">Pre-plan the removal. On long or late jobs, think about a fresh crew or a shift change. Do a risk assessment before you start: duration, length, complexity, speeds, time of day and conditions.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">2</span>Check the work is done</h4><div class="step-detail">Confirm the road is safe to reopen: surface, plates, debris, markings, and anything the work left behind. Keep any aftercare signs (loose chip, uneven surface) up until all work is complete.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">3</span>Remove in order</h4><div class="step-detail">Follow your TMP and PCBU procedure, usually the reverse of installation: work area first, then delineation, then advance signs, with protection in place while people are in the road.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">4</span>Final drive-through</h4><div class="step-detail">Drive it once more. Nothing left behind, no TSL signs still up, no stray cones. Record the time the TSL ended and the site was clear.</div></div>
+</div>
+<div class="callout CAUTION" data-cue="0.70" data-cue-sec="52.6"><span class="callout-label">DON&rsquo;T LEAVE IT UP</span><p>Signs and devices go in just before a site becomes active and come out as soon as they&rsquo;re not needed. The NZGTTM notes that leaving TTM in place when the job is finished undermines the public&rsquo;s trust, and drivers learn to ignore it.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m4/15.mp3" preload="auto" data-est-dur="61"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">Pack-down is one of the riskiest parts of the shift. The NZGTTM warns that crews are tired and focused on getting home. So your checks don&#x27;t stop at knock-off. Step one, plan it. Pre-plan the removal, think about a fresh crew on long or late jobs, and do a quick risk assessment first: how long, how complex, the speeds, the time of day and the conditions. Step two, check the work is done and the road is safe to reopen, and keep any aftercare signs up until all the work is complete. Step three, remove in the order your TMP and company procedure set out, usually the reverse of installation, with protection in place while people are on the road. Step four, a final drive-through: nothing left behind, no speed signs still up, and record the time the TSL ended and the site was clear. The guide also points out that TTM left up after the job undermines public trust, and drivers learn to ignore it.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide14.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 15 of 16</span>
+    <a class="btn amber" href="slide16.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(15);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

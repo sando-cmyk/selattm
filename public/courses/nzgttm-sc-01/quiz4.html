@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 4 Knowledge Check &mdash; STMS Site Self-Checks</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sc-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Module 4 Knowledge Check</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <h2 style="color:var(--navy);">Module 4 Knowledge Check</h2>
+  <p style="color:#666;">Answer all questions, then select <strong>Submit</strong>. You need 80% or higher to pass. You can retry if needed.</p>
+  <div style="margin-bottom:10px;"><a class="btn" href="slide16.html">&larr; Back</a></div>
+  <form id="quizForm">
+    <div class="quiz-question" data-qindex="0" data-answer="0">
+      <p class="qtext">1. Why does a good on-site record matter?</p>
+      <label><input type="radio" name="q0" value="0"> It lets someone recreate the site later and may be used in legal proceedings</label>
+      <label><input type="radio" name="q0" value="1"> It replaces the TMP</label>
+      <label><input type="radio" name="q0" value="2"> It&rsquo;s only needed for long-term sites</label>
+      <label><input type="radio" name="q0" value="3"> It shows how many hours the crew worked</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+    <div class="quiz-question" data-qindex="1" data-answer="1">
+      <p class="qtext">2. According to the NZGTTM, what&rsquo;s the best way to show how a site was set up?</p>
+      <label><input type="radio" name="q1" value="0"> A sketch on the back of the TMP</label>
+      <label><input type="radio" name="q1" value="1"> A video</label>
+      <label><input type="radio" name="q1" value="2"> A phone call to the depot</label>
+      <label><input type="radio" name="q1" value="3"> A text to the client</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+    <div class="quiz-question" data-qindex="2" data-answer="1">
+      <p class="qtext">3. When does the NZGTTM say handover procedures are needed?</p>
+      <label><input type="radio" name="q2" value="0"> Only when the STMS goes home sick</label>
+      <label><input type="radio" name="q2" value="1"> At a shift change, or when the site moves from active to inactive</label>
+      <label><input type="radio" name="q2" value="2"> Only at the end of the job</label>
+      <label><input type="radio" name="q2" value="3"> Only on state highways</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+    <div class="quiz-question" data-qindex="3" data-answer="1">
+      <p class="qtext">4. After a serious incident at your site, which is right?</p>
+      <label><input type="radio" name="q3" value="0"> Clear the devices quickly to get traffic moving</label>
+      <label><input type="radio" name="q3" value="1"> Preserve the scene except to help the injured or make it safe; record and photograph the TTM as it was</label>
+      <label><input type="radio" name="q3" value="2"> Wait until the next day to take photos</label>
+      <label><input type="radio" name="q3" value="3"> Reset the layout to match the TMD before anyone arrives</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+  </form>
+  <div id="quizResult"></div>
+  <div class="nav-row">
+    <button class="btn" id="submitBtn" type="button">Submit Answers</button>
+    <a class="btn amber" id="continueBtn" href="final.html" style="display:none;">Continue to the Final Assessment &rarr;</a>
+  </div>
+</div>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script>
+  var QUIZ_ID = "quiz4";
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    var questions = document.querySelectorAll('.quiz-question');
+    var score = 0;
+    var allAnswered = true;
+    questions.forEach(function(qEl){
+      var qi = qEl.getAttribute('data-qindex');
+      var correct = Number(qEl.getAttribute('data-answer'));
+      var selected = qEl.querySelector('input[name="q'+qi+'"]:checked');
+      var fb = qEl.querySelector('.qfeedback');
+      if (!selected) { allAnswered = false; return; }
+      var chosen = Number(selected.value);
+      fb.style.display = 'block';
+      if (chosen === correct) {
+        score++;
+        fb.innerHTML = '<span class="correct-answer">Correct.</span>';
+      } else {
+        var correctText = qEl.querySelectorAll('label')[correct].textContent.trim();
+        fb.innerHTML = '<span class="incorrect-answer">Not quite &mdash; correct answer: ' + correctText + '</span>';
+      }
+    });
+    if (!allAnswered) {
+      alert('Please answer every question before submitting.');
+      return;
+    }
+    var total = questions.length;
+    var pct = Math.round((score / total) * 100);
+    var passed = (score / total) >= 0.8;
+    Course.recordQuiz(QUIZ_ID, score, total);
+    var resultEl = document.getElementById('quizResult');
+    resultEl.innerHTML = '<div class="quiz-result ' + (passed ? 'pass' : 'fail') + '">' +
+      'You scored ' + score + ' / ' + total + ' (' + pct + '%) &mdash; ' + (passed ? 'Passed!' : 'Not yet a pass &mdash; review the module and try again.') +
+      '</div>';
+    if (passed) {
+      document.getElementById('continueBtn').style.display = 'inline-block';
+      document.getElementById('submitBtn').style.display = 'none';
+    }
+  });
+</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

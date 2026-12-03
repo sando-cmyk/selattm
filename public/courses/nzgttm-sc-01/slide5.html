@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Before You Install &mdash; STMS Site Self-Checks</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sc-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Before you install</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Before You Install</h2>
+    <div class="read-time">~3 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide5.svg" alt="An STMS and a planner looking at a TMP on the bonnet of a ute"></div>
+
+<p data-cue="0.02" data-cue-sec="0.0">The STMS review starts before a single cone goes out. Tap each step to open it.</p>
+<div class="step-card-row" data-cue="0.10" data-cue-sec="4.8">
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">1</span>Handover</h4><div class="step-detail">Get the approved TMP and TMDs from the planner or TTM manager. Ask what the key risks are and why the controls were chosen. Check any authorisations the job needs (for example parking or bus stop approvals, a TSL).</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">2</span>Confirm the risks</h4><div class="step-detail">The NZGTTM says the STMS needs to peer review the site&rsquo;s risk register before work starts: traffic volume (a 5-minute count), observed speeds, duration, location, weather, and nearby businesses and properties.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">3</span>Check the method</h4><div class="step-detail">Do you have the right plant, signs, devices and people for this TMP? Does the timing still work (school run, peak, events)? Does the layout physically fit the site?</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">4</span>Brief the crew</h4><div class="step-detail">Induct everyone, visitors included, and keep the log. Explain the layout, the risks, the escape routes and who does what. Toolbox talks at least daily and at each change of TMD.</div></div>
+</div>
+<div class="callout CAUTION" data-cue="0.62" data-cue-sec="51.1"><span class="callout-label">IF IT DOESN&rsquo;T FIT</span><p>If the TMP doesn&rsquo;t match the site (the road is narrower, there&rsquo;s a driveway not shown, the traffic is far heavier), push pause and contact the TTM planner to update it. Don&rsquo;t quietly redesign it at the roadside.</p></div>
+<div class="callout NOTE" data-cue="0.84" data-cue-sec="58.6"><span class="callout-label">SMALL CHANGES</span><p>Where a change is made on site, it must be marked on the TMP so the TMP stays an accurate record, and it should be reviewed by a qualified person, preferably the TTM planner.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m2/5.mp3" preload="auto" data-est-dur="65"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">Your review starts before a single cone goes out, and there are four steps. One, handover. Get the approved TMP and diagrams from the planner or TTM manager, and ask what the key risks are and why the controls were chosen. Check the authorisations are in place, like parking or bus stop approvals, or a temporary speed limit. Two, confirm the risks. The NZGTTM says the STMS needs to peer review the risk register before starting: do a five-minute traffic count, look at the speeds, the weather, the duration and what&#x27;s nearby. Three, check the method. Have you got the right plant, gear and people, does the timing still work, and does the layout actually fit? Four, brief the crew and induct everyone on site, visitors too. If the plan doesn&#x27;t fit the site, push pause and call the planner. Don&#x27;t quietly redesign it at the roadside. And any change you do make gets marked on the TMP and reviewed, preferably by the planner.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="quiz1.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 5 of 16</span>
+    <a class="btn amber" href="slide6.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(5);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

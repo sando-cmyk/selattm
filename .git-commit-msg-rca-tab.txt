@@ -1,0 +1,15 @@
+Course Library: RCAs & TAOs pathway tab
+
+- store.html: new "RCAs & TAOs" tab for Road Controlling Authority staff
+  (the TAO under NZGTTM). Steps: TTM-ROLES-01, NZGTTM-01, NZGTTM-RA-01,
+  NZGTTM-TLD-01, then NZGTTM-VRU-01 (recommended) and NZGTTM-SA-01 (if
+  you audit sites); a free "RCA Certificate Check" card linking to
+  rca.html; and four coming-soon courses: Reviewing a Risk-Based TMP for
+  RCAs (NZGTTM-RCA-01), Network Access Coordination (NZGTTM-NAC-01), The
+  Legal Framework for RCAs (NZGTTM-LEG-01) and Running a TTM Assurance
+  Programme (NZGTTM-APM-01, shared with Site Assurance).
+- "All courses" total counts a coming-soon course shared by two tabs once.
+- navigation.js: "RCAs & TAOs" in the Course Library sub-menu.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018nnUp4YvwNXyx1SNKXHuE1

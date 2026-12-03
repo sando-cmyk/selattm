@@ -1,0 +1,22 @@
+New course TTM-TSL-01 Temporary Speed Limits in TTM ($55 + GST)
+
+- public/courses/ttm-tsl-01/: 18 slides in 4 modules (legal framework,
+  choosing the speed, signs/timing/removal, on site), 4 knowledge checks,
+  final draws 12 of 20 (min 3 per module), complete.html records to
+  submissions. Same live format as TTM-FB-01 (gate, sequence lock,
+  narration sync). Based on Land Transport Rule: Setting of Speed Limits
+  2024 Section 7-8 and the NZGTTM. Joseph's narration for all 18
+  slides (mp3, cue-synced to the audio).
+- On sale: $55 + GST, Stripe price_1UhFx60flJvw3UeNVhNpbVNX. Manifest,
+  courses-import.json, public/data/courses.json and Courses.txt updated.
+- store.html: course card added; in the TMP Planners and RCA / TAO tabs
+  (Recommended) and Frontline (option); the "coming soon" TSL entry in
+  TMP Planners is removed.
+- Slide 11: NZTA maximum sign intervals (Road to Zero speed management
+  guide, Table 1) taught as a maximum, with repeaters to keep the safe
+  site speed clear; matching questions in quiz3 and the final bank.
+- course-map.js line and course-summaries.js outline added.
+- README and narration scripts in Claude outputs/TTM-TSL-01/.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018nnUp4aq3BXUgv3jZY5rTs

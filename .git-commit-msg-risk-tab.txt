@@ -1,0 +1,17 @@
+Course Library: Risk Assessment tab; SSH-RA-01 logo in course header
+
+- store.html: new "Risk Assessment" tab (PATHWAYS.risk): SSH-RA-01 Risk
+  Assessment (start here), NZGTTM-01 Essentials, NZGTTM-RA-01 Risk
+  Assessment & TMP Fundamentals, then options TTM-FB-01 Force & the Body,
+  NZGTTM-VRU-01 Vulnerable Road Users and NZGTTM-SA-01 Site Assurance
+  Assessor. Courses keep their own category tab too.
+- navigation.js: Risk Assessment link in the library sub-menu.
+- js/course-header.js: optional data-brand-logo attribute shows a logo on
+  a small white badge instead of the coloured dots + wordmark (default
+  unchanged for every other course).
+- SSH-RA-01: every page now uses the Sela Skills Hub logo in the header
+  (img/ssh-logo-header.png).
+- MANUAL-CHANGES-LOG.md: SSH-RA-01 Stripe price and Storage set-up.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018nnUp4xVXHtp4EURDJFrsG

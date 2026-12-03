@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Drifts During a Shift &mdash; STMS Site Self-Checks</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sc-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">What drifts</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>What Drifts During a Shift</h2>
+    <div class="read-time">~3 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide10.svg" alt="Cones knocked out of line and a queue of cars growing behind a sign"></div>
+
+<p data-cue="0.02" data-cue-sec="0.0">A site that was right at 7 am is rarely still right at 2 pm. Click each tab to see what tends to drift.</p>
+<div class="tab-widget" data-cue="0.10" data-cue-sec="7.1" data-total="4" id="tw10">
+<div class="tab-row">
+<button class="tab-btn active" type="button" onclick="Interactive.tab(this, 'tw10', 0)">Devices</button>
+<button class="tab-btn" type="button" onclick="Interactive.tab(this, 'tw10', 1)">Traffic</button>
+<button class="tab-btn" type="button" onclick="Interactive.tab(this, 'tw10', 2)">People</button>
+<button class="tab-btn" type="button" onclick="Interactive.tab(this, 'tw10', 3)">The work</button>
+</div>
+<div class="tab-panel active" id="tw10-panel0"><h4>Devices</h4><ul><li>Cones clipped and knocked out of line, or into the live lane.</li><li>Signs blown over, turned, or hidden by parked vehicles or plant.</li><li>Arrow board or signal batteries running down; a VMS showing an old message.</li><li>Ballast moved, so signs start to lean.</li></ul></div>
+<div class="tab-panel" id="tw10-panel1"><h4>Traffic</h4><ul><li>Queues growing back past the advance warning.</li><li>Speeds through the site higher than the TMP assumed.</li><li>Drivers cutting through gaps or using a closed lane.</li><li>Heavy vehicles struggling with the turn or the lane width.</li></ul></div>
+<div class="tab-panel" id="tw10-panel2"><h4>People</h4><ul><li>Pedestrians taking a shortcut through the work area.</li><li>A wheelchair, pram or mobility scooter user who can&rsquo;t use the diversion.</li><li>Crew working outside the work area, or backs to traffic.</li><li>Fatigue and heat late in the shift.</li></ul></div>
+<div class="tab-panel" id="tw10-panel3"><h4>The work</h4><ul><li>The work creeping out of the work space into the safety zone.</li><li>Trucks reversing or delivering in a way the TMP didn&rsquo;t plan for.</li><li>Spoil, materials or plant parked where they block sight lines.</li><li>A new activity starting that the risk assessment didn&rsquo;t cover.</li></ul></div>
+<div class="hotspot-progress">1 of 4 viewed &mdash; click each tab</div>
+<div class="activity-complete-badge" id="tw10-complete">&#10004; All four areas covered</div>
+</div>
+<div class="callout NOTE" data-cue="0.80" data-cue-sec="48.4"><span class="callout-label">LOOK FROM THE OUTSIDE</span><p>Many of these are invisible from the work area. That&rsquo;s why the check has to be a drive and a walk through the whole site, from each approach.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m3/10.mp3" preload="auto" data-est-dur="55"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">A site that was right at seven in the morning is rarely still right at two in the afternoon. Here are four things that drift. Devices: cones get clipped into the live lane, signs blow over or get hidden behind a parked truck, batteries run down, and message signs get left on an old message. Traffic: queues grow back past your warning, speeds are higher than the plan assumed, drivers cut through gaps, and heavy vehicles struggle with the turn. People: pedestrians take a shortcut through the work, someone with a pram or wheelchair can&#x27;t use your diversion, the crew drifts out of the work area, and fatigue builds late in the shift. And the work itself: it creeps out into the safety zone, trucks reverse in ways nobody planned, spoil blocks sight lines, and a new activity starts that the risk assessment didn&#x27;t cover. Most of these you can&#x27;t see from the work area. That&#x27;s why you drive and walk the whole site.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide9.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 10 of 16</span>
+    <a class="btn amber" href="slide11.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(10);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

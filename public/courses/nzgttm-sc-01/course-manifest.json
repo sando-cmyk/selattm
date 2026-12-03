@@ -1,0 +1,12 @@
+{
+  "id": "nzgttm-sc-01",
+  "code": "NZGTTM-SC-01",
+  "title": "STMS Site Self-Checks",
+  "description": "For STMSs and TTM workers checking their own short-term sites under the NZGTTM: where the STMS review and G checks sit in quality, assurance and control, checking a site before it goes live, what to watch during the shift and when to fix, change or stop, keeping an on-site record that reflects the site, handover, inactive hours, pack-down and incidents.",
+  "category": "TTM Training",
+  "price": 55,
+  "currency": "NZD",
+  "status": "active",
+  "stripePriceId": "price_1UiQ4k0flJvw3UeNxVKqT32j",
+  "launchPath": "/courses/nzgttm-sc-01/index.html"
+}

@@ -1,0 +1,26 @@
+Add Sela Skills Hub Risk Assessment course (SSH-RA-01), $75
+
+- public/courses/ssh-risk-assessment/: 68 narrated slides in 4 modules
+  (Intro to Risk Assessment, Evaluating Risk, Hierarchy of Controls,
+  Workplace Assessment), 4 module quizzes (80% pass), built on the shared
+  course kit. Rebuilt from the RISS "5 2 16" Risk Assessment decks, keeping
+  the original per-slide voice-over.
+- Workplace assessment step: submit.html lets learners submit three
+  workplace risk assessments (typed form, file upload to Storage, or share
+  link) to workplace_assessments. New admin tab "Workplace Assessments"
+  (js/admin-workplace.js) to review, give feedback and sign off; learner is
+  emailed. complete.html records the result only after sign-off.
+- firestore.rules / storage.rules: workplace_assessments and
+  workplace-assessments/{uid}/ (owner create + read, admin review).
+- functions: notifyOnWorkplaceAssessment emails the assessor.
+- Catalog: active, $75, price_1UgXRl0flJvw3UeNflDgUSIa
+  (courses-import.json, data/courses.json, store.html fallback card,
+  "Other Training" tab); course-map.js and course-summaries.js entries.
+- js/course-header.js: optional data-brand attribute (default unchanged;
+  this course shows SELA SKILLS HUB).
+
+Deploy: firebase deploy --only hosting,firestore:rules,storage,functions:notifyOnWorkplaceAssessment
+then node scripts/sync-courses.js
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018nnUp4xVXHtp4EURDJFrsG

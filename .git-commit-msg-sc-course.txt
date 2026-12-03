@@ -1,0 +1,31 @@
+NZGTTM-SC-01 STMS Site Self-Checks: new course, on sale at $55
+
+Builds the "coming soon" STMS Site Self-Checks course from the TTM Assurance
+tab, in the NZGTTM-RCA-01 / TTM-TSL-01 live format: Next gate, sequence
+lock, narration sync, rotating final, complete.html -> submissions.
+
+- public/courses/nzgttm-sc-01/: 16 slides / 4 modules (why self-checks
+  matter; set-up checks and the G1-G8 checks; during the shift: fix,
+  change or stop; records, handover and pack-down), knowledge checks
+  4/5/4/4, final draws 12 of 20 (min 3 per module). About 40 minutes.
+  Slide 1 is a presenter video (720p, captions); slides 2-16 have
+  Joseph's narration (-16 LUFS mono MP3) with each point timed to the
+  phrase where it's spoken.
+- Catalog: course-manifest.json, courses-import.json and
+  public/data/courses.json active at $55 with Stripe price
+  price_1UiQ4k0flJvw3UeNxVKqT32j; line added to Courses.txt.
+- js/course-map.js and js/course-summaries.js entries added.
+- store.html: static card after NZGTTM-RCA-01; TTM Assurance tab step
+  ("For STMSs") with an intro sentence, coming-soon entry removed;
+  Frontline tab option for STMSs.
+
+Tested at 390 px with Playwright: lock redirects forward jumps, gates lock
+and unlock, every interactive works, quiz fail/retry, all quizzes and the
+final pass, completion writes the submissions record (Firebase stubbed),
+no JS errors, no horizontal overflow.
+
+Deploy: push + firebase deploy --only hosting, then
+node scripts/sync-courses.js (also pushes other pending catalog changes).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018nnUp4phE3BGGaZukatU42

@@ -23,6 +23,7 @@ export const COURSES = {
   "ssh-risk-assessment": { courseId: "ssh-ra-01", courseCode: "SSH-RA-01", courseTitle: "Risk Assessment" },
   "ttm-tsl-01": { courseId: "ttm-tsl-01", courseCode: "TTM-TSL-01", courseTitle: "Temporary Speed Limits in TTM" },
   "nzgttm-rca-01": { courseId: "nzgttm-rca-01", courseCode: "NZGTTM-RCA-01", courseTitle: "Reviewing a Risk-Based TMP for RCAs" },
+  "nzgttm-sc-01": { courseId: "nzgttm-sc-01", courseCode: "NZGTTM-SC-01", courseTitle: "STMS Site Self-Checks" },
 };
 
 // Catalog ids that were wrong in the past, mapped to the real id. PTS-01's

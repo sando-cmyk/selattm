@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 2 Knowledge Check &mdash; STMS Site Self-Checks</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sc-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Module 2 Knowledge Check</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <h2 style="color:var(--navy);">Module 2 Knowledge Check</h2>
+  <p style="color:#666;">Answer all questions, then select <strong>Submit</strong>. You need 80% or higher to pass. You can retry if needed.</p>
+  <div style="margin-bottom:10px;"><a class="btn" href="slide8.html">&larr; Back</a></div>
+  <form id="quizForm">
+    <div class="quiz-question" data-qindex="0" data-answer="1">
+      <p class="qtext">1. Before work starts, the NZGTTM says the STMS should peer review the site&rsquo;s risk register, including:</p>
+      <label><input type="radio" name="q0" value="0"> Only the TMD dimensions</label>
+      <label><input type="radio" name="q0" value="1"> A short traffic count, observed speeds, weather and what&rsquo;s nearby</label>
+      <label><input type="radio" name="q0" value="2"> The planner&rsquo;s qualifications</label>
+      <label><input type="radio" name="q0" value="3"> The client&rsquo;s budget</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+    <div class="quiz-question" data-qindex="1" data-answer="0">
+      <p class="qtext">2. When should the STMS confirm the installed site is fit for purpose?</p>
+      <label><input type="radio" name="q1" value="0"> Immediately after installation, before the working space is activated</label>
+      <label><input type="radio" name="q1" value="1"> Only after the first two hours of work</label>
+      <label><input type="radio" name="q1" value="2"> At the end of the shift</label>
+      <label><input type="radio" name="q1" value="3"> Only when an auditor arrives</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+    <div class="quiz-question" data-qindex="2" data-answer="2">
+      <p class="qtext">3. The TMP doesn&rsquo;t fit the site: there&rsquo;s a driveway the TMD doesn&rsquo;t show. What should you do?</p>
+      <label><input type="radio" name="q2" value="0"> Redesign the layout yourself and carry on</label>
+      <label><input type="radio" name="q2" value="1"> Ignore it if the driveway looks quiet</label>
+      <label><input type="radio" name="q2" value="2"> Push pause and contact the TTM planner to update the TMP</label>
+      <label><input type="radio" name="q2" value="3"> Close the driveway without telling anyone</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+    <div class="quiz-question" data-qindex="3" data-answer="0">
+      <p class="qtext">4. Which four G checks, if failing on an active site, call for work to stop until fixed?</p>
+      <label><input type="radio" name="q3" value="0"> G1, G2, G3 and G5</label>
+      <label><input type="radio" name="q3" value="1"> G4, G6, G7 and G8</label>
+      <label><input type="radio" name="q3" value="2"> G1, G4, G6 and G8</label>
+      <label><input type="radio" name="q3" value="3"> G2, G3, G7 and G8</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+    <div class="quiz-question" data-qindex="4" data-answer="2">
+      <p class="qtext">5. G4 asks whether the on-site record is:</p>
+      <label><input type="radio" name="q4" value="0"> Typed rather than handwritten</label>
+      <label><input type="radio" name="q4" value="1"> Signed by the client</label>
+      <label><input type="radio" name="q4" value="2"> Completed and a fair reflection of the actual site</label>
+      <label><input type="radio" name="q4" value="3"> Kept at the depot</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+  </form>
+  <div id="quizResult"></div>
+  <div class="nav-row">
+    <button class="btn" id="submitBtn" type="button">Submit Answers</button>
+    <a class="btn amber" id="continueBtn" href="slide9.html" style="display:none;">Continue to Module 3 &rarr;</a>
+  </div>
+</div>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script>
+  var QUIZ_ID = "quiz2";
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    var questions = document.querySelectorAll('.quiz-question');
+    var score = 0;
+    var allAnswered = true;
+    questions.forEach(function(qEl){
+      var qi = qEl.getAttribute('data-qindex');
+      var correct = Number(qEl.getAttribute('data-answer'));
+      var selected = qEl.querySelector('input[name="q'+qi+'"]:checked');
+      var fb = qEl.querySelector('.qfeedback');
+      if (!selected) { allAnswered = false; return; }
+      var chosen = Number(selected.value);
+      fb.style.display = 'block';
+      if (chosen === correct) {
+        score++;
+        fb.innerHTML = '<span class="correct-answer">Correct.</span>';
+      } else {
+        var correctText = qEl.querySelectorAll('label')[correct].textContent.trim();
+        fb.innerHTML = '<span class="incorrect-answer">Not quite &mdash; correct answer: ' + correctText + '</span>';
+      }
+    });
+    if (!allAnswered) {
+      alert('Please answer every question before submitting.');
+      return;
+    }
+    var total = questions.length;
+    var pct = Math.round((score / total) * 100);
+    var passed = (score / total) >= 0.8;
+    Course.recordQuiz(QUIZ_ID, score, total);
+    var resultEl = document.getElementById('quizResult');
+    resultEl.innerHTML = '<div class="quiz-result ' + (passed ? 'pass' : 'fail') + '">' +
+      'You scored ' + score + ' / ' + total + ' (' + pct + '%) &mdash; ' + (passed ? 'Passed!' : 'Not yet a pass &mdash; review the module and try again.') +
+      '</div>';
+    if (passed) {
+      document.getElementById('continueBtn').style.display = 'inline-block';
+      document.getElementById('submitBtn').style.display = 'none';
+    }
+  });
+</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

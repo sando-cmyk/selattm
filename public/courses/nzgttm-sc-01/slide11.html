@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fix It, Change It, or Stop It &mdash; STMS Site Self-Checks</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sc-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Fix, change or stop</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Fix It, Change It, or Stop It</h2>
+    <div class="read-time">~4 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide11.svg" alt="Three road signs labelled fix, change and stop"></div>
+
+<p data-cue="0.02" data-cue-sec="0.0">When a check finds something, your response depends on what&rsquo;s gone wrong. Tap each level.</p>
+<div class="step-card-row" data-cue="0.10" data-cue-sec="4.0">
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">1</span>Fix it on the spot</h4><div class="step-detail">The plan is fine but the site has drifted from it: a knocked cone, a fallen sign, a dirty sign, a flat battery. Put it back to the TMP straight away, safely, and note what you fixed and when.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">2</span>Change the site</h4><div class="step-detail">A new risk has turned up that the plan didn&rsquo;t cover. The NZGTTM says change the site as necessary, mark the change on the TMP, record who made it and who authorised it, and have it reviewed by a qualified person, preferably the TTM planner. If the activity itself changes, talk to the planner about updating the risk assessment and TMP.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">3</span>Stop the work</h4><div class="step-detail">A stop check fails (G1, G2, G3 or G5), a control has failed and can&rsquo;t be restored quickly, or people are being put at serious risk. Stop the activity, make the site safe, and get help. Your primary duty comes first.</div></div>
+</div>
+<div class="callout NOTE" data-cue="0.62" data-cue-sec="55.2"><span class="callout-label">INSTRUCTIONS FROM OTHERS</span><p>If Police, WorkSafe or another qualified person asks for a change, the NZGTTM says to make it safely and quickly, record it, and have the person who asked for it sign the record.</p></div>
+<div class="callout CAUTION" data-cue="0.82" data-cue-sec="63.0"><span class="callout-label">DON&rsquo;T SIT ON IT</span><p>A problem you&rsquo;ve seen and not acted on is worse than one you missed: you knew. If you can&rsquo;t fix it now, make it safe now and escalate.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m3/11.mp3" preload="auto" data-est-dur="70"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">When a check finds something, there are three levels of response. Level one: fix it on the spot. The plan is fine, the site has just drifted: a knocked cone, a fallen sign, a dirty sign, a flat battery. Put it back to the TMP straight away, safely, and note it. Level two: change the site. A new risk has turned up that the plan didn&#x27;t cover. The guide says change the site as necessary, mark the change on the TMP, record who made it and who authorised it, and get it reviewed by a qualified person, ideally the planner. If the activity itself changes, talk to the planner about updating the risk assessment. Level three: stop. A stop check has failed, a control has failed and you can&#x27;t restore it quickly, or people are at serious risk. Stop the activity, make it safe and get help. If Police, WorkSafe or another qualified person asks you for a change, make it safely, record it and get them to sign. And never sit on a problem: if you can&#x27;t fix it, make it safe and escalate.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide10.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 11 of 16</span>
+    <a class="btn amber" href="slide12.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(11);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>
