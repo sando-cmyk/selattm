@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What an Investigation Is For &mdash; TTM Incident and Near-Miss Investigation</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-inv-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">What it's for</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>What an Investigation Is For</h2>
+    <div class="read-time">~3 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide3.svg" alt="Five numbered stepping stones leading from a coned site to a revised TMP"></div>
+
+<p data-cue="0.02">An investigation answers three questions: <strong>what happened, why did it happen, and what will stop it happening again?</strong> Tap each stage of the process.</p>
+<div class="step-card-row" data-cue="0.12">
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">1</span>Secure</h4><div class="step-detail">Make the site safe, help anyone injured, and preserve the scene. Module 2.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">2</span>Notify</h4><div class="step-detail">Tell the people who must know, in the time they need it: emergency services, your PCBU, WorkSafe if it&rsquo;s notifiable, and the client. Module 2.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">3</span>Gather</h4><div class="step-detail">Collect the evidence before it disappears: photos, the TMP and on-site record, physical evidence, footage and witness accounts. Module 3.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">4</span>Analyse</h4><div class="step-detail">Build the timeline, then ask why at each layer: the controls, people&rsquo;s actions, the conditions on the day, and the organisation behind them. Module 4.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">5</span>Fix and share</h4><div class="step-detail">Write corrective actions with an owner and a date, feed them back to the TMP planner, check they worked, and share the lesson. Module 4.</div></div>
+</div>
+<div class="two-col" data-cue="0.58">
+<div class="col-card"><h4>It is</h4><ul><li>About the system: the plan, the set-up, the gear, the roster.</li><li>Scaled to what <em>could</em> have happened, not just what did.</li><li>Honest about what people did and why it made sense at the time.</li></ul></div>
+<div class="col-card col-new"><h4>It isn&rsquo;t</h4><ul><li>A hunt for someone to blame.</li><li>The Police crash investigation or a WorkSafe inquiry. Those run separately.</li><li>Finished when the form is filed. It&rsquo;s finished when the fix is working.</li></ul></div>
+</div>
+<div class="callout NOTE" data-cue="0.84"><span class="callout-label">HOW DEEP?</span><p>NZTA&rsquo;s contractor expectations (Z/05) ask for events to be investigated to a level that matches their <em>potential</em> consequence. A clipped cone may need a short record and a fix; a high-potential event needs a formal investigation led by someone trained in it. Your PCBU sets who does which.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m1/3.mp3" preload="auto" data-est-dur="72"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">An investigation answers three questions: what happened, why did it happen, and what will stop it happening again? Here&#x27;s the process we&#x27;ll follow through the course, in five stages. Secure: make it safe, help the injured, preserve the scene. Notify: tell the people who must know, in the time they need it. Gather: collect the evidence before it disappears. Analyse: build the timeline and ask why at each layer, from the controls, to what people did, to the conditions on the day, to the organisation behind it. And fix and share: actions with an owner and a date, fed back to the planner, checked, and shared. An investigation is about the system. It&#x27;s scaled to what could have happened, not just what did. And it&#x27;s honest about what people did, and why it made sense to them at the time. It isn&#x27;t a hunt for someone to blame, and it isn&#x27;t the Police crash investigation or a WorkSafe inquiry. Those run separately. On NZTA work, the contractor expectations ask for events to be investigated to a level that matches their potential consequence. Your company decides who leads which.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide2.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 3 of 17</span>
+    <a class="btn amber" href="slide4.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(3);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

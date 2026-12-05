@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recording the Scene &mdash; TTM Incident and Near-Miss Investigation</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-inv-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Recording the scene</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Recording the Scene</h2>
+    <div class="read-time">~3 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide10.svg" alt="A phone photographing a taper, with a tape measure and a sketch on a clipboard"></div>
+
+<p data-cue="0.02">The NZGTTM asks you to <strong>record and photograph the actual TTM arrangements in use at the time of the incident</strong>, along with the weather, surface, activity, traffic conditions and type of crash. Tap each step.</p>
+<div class="step-card-row" data-cue="0.12">
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">1</span>Wide, then close</h4><div class="step-detail">Start with wide shots that show the whole site and where everything sits, then mid shots, then close-ups of damage, marks and debris. Include something for scale.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">2</span>See it as the driver did</h4><div class="step-detail">Photograph or video each approach from driver eye height, starting well back before the first advance sign, so the investigation can see what a driver could see and when. Only do this when it&rsquo;s safe and Police have no objection.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">3</span>Measure and sketch</h4><div class="step-detail">Sketch the layout and measure device positions from a fixed point (a kerb outlet, a power pole, a route position marker). Compare with the TMD. Note where the vehicle ended up and where people were.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">4</span>Secure the records</h4><div class="step-detail">Copy or photograph the on-site record, TMP and TMD as they were, with any marked changes. Don&rsquo;t fill gaps in the record afterwards. Add a dated note instead.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">5</span>Time-stamp everything</h4><div class="step-detail">Check your phone&rsquo;s date and time are right. Keep the original files, unedited. Write down who took which photos.</div></div>
+</div>
+<div class="callout NOTE" data-cue="0.74"><span class="callout-label">WHY IT MATTERS</span><p>The NZGTTM points out that this information may be important if legal proceedings follow. Your records and photos may be read by Police, WorkSafe, a coroner or a court long after the site is gone.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m3/10.mp3" preload="auto" data-est-dur="75"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">The NZGTTM asks you to record and photograph the actual TTM arrangements in use at the time of the incident, along with the weather, the road surface, the activity, the traffic conditions and the type of crash. Here&#x27;s how to do it well. Wide, then close: start with shots that show the whole site, then move in to damage, marks and debris, with something in shot for scale. See it as the driver did: photograph or video each approach from driver eye height, starting well back before the first sign, but only when it&#x27;s safe and Police are happy. Measure and sketch: draw the layout and measure device positions from a fixed point like a pole or a kerb outlet, and compare it with the diagram. Secure the records: copy or photograph the on-site record and TMP as they were, and never fill in gaps afterwards. Add a dated note instead. And time-stamp everything: check your phone&#x27;s date and time, and keep the original files. The guide points out that this information may matter if legal proceedings follow, and it may be read by Police, WorkSafe, a coroner or a court long after the site is gone.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide9.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 10 of 17</span>
+    <a class="btn amber" href="slide11.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(10);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

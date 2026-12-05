@@ -239,6 +239,26 @@ export const COURSE_SUMMARIES = {
     ],
     assessment: "A knowledge check at the end of each of the 4 modules, then a 12-question final assessment drawn from a bank of 20. 80% required to pass each.",
   },
+  "nzgttm-inv-01": {
+    format: "Online, self-paced · 4 modules, 17 narrated slides · approx. 45 minutes",
+    audience: "STMSs, supervisors and anyone who leads or helps with an investigation after a crash, strike or near miss at a TTM site.",
+    overview: "How to respond to and investigate an incident or near miss at a TTM site: telling the kinds of event apart, taking charge of the first hour, notifying the right people, preserving the scene, gathering evidence and witness accounts, finding contributing factors in the plan, the set-up, the people and the organisation, and writing corrective actions that stick.",
+    covers: [
+      "Incidents, near misses, high-potential events and HSWA notifiable events",
+      "The first minutes: protecting the crew, 111, first aid and stopping a second crash",
+      "Who to notify and when: Police, the PCBU, WorkSafe, the client (NZTA Z/05 timeframes) and the TTM planner",
+      "Preserving the scene under the NZGTTM and HSWA, and the allowed exceptions",
+      "Evidence under People, Environment, Equipment, Procedures and Organisation; photos, measurements, records and witness interviews",
+      "Contributing factors beyond driver error, asking why, the hierarchy of controls, report writing and closing the loop",
+    ],
+    demonstrates: [
+      "Classifies an event and notifies the right people in the right timeframe",
+      "Makes a scene safe while preserving evidence and recording any changes",
+      "Gathers evidence and takes witness accounts without leading questions",
+      "Identifies contributing factors and writes specific corrective actions with an owner and a date",
+    ],
+    assessment: "A knowledge check at the end of each of the 4 modules, then a 12-question final assessment drawn from a bank of 22. 80% required to pass each.",
+  },
   "ttm-fb-01": {
     format: "Online, self-paced · 3 modules, 11 narrated slides · approx. 15 minutes",
     audience: "Anyone who works on or near live traffic, including TCs, STMS, crew and supervisors, who wants to understand why speed and separation decide whether a crash is survivable.",

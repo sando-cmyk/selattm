@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Looking Past &ldquo;Driver Error&rdquo; &mdash; TTM Incident and Near-Miss Investigation</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-inv-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Past driver error</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Looking Past &ldquo;Driver Error&rdquo;</h2>
+    <div class="read-time">~4 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide13.svg" alt="Four layered slices with holes lining up, and a car arrow passing through"></div>
+
+<p data-cue="0.02">&ldquo;The driver wasn&rsquo;t paying attention&rdquo; may be true, and it&rsquo;s a matter for Police. But it&rsquo;s not where your investigation stops. Drivers will always make mistakes. The TTM is there so a mistake doesn&rsquo;t kill someone. So ask why the controls didn&rsquo;t catch it, layer by layer. Click each tab.</p>
+<div class="tab-widget" data-cue="0.14" data-total="4" id="tw13">
+<div class="tab-row">
+<button class="tab-btn active" type="button" onclick="Interactive.tab(this, 'tw13', 0)">The controls</button>
+<button class="tab-btn" type="button" onclick="Interactive.tab(this, 'tw13', 1)">People&rsquo;s actions</button>
+<button class="tab-btn" type="button" onclick="Interactive.tab(this, 'tw13', 2)">The conditions</button>
+<button class="tab-btn" type="button" onclick="Interactive.tab(this, 'tw13', 3)">The organisation</button>
+</div>
+<div class="tab-panel active" id="tw13-panel0"><h4>The controls: what was missing or failed?</h4><ul><li>Was the right control chosen in the TMP? (Lane closure or shoulder, TSL, TMA, positive protection.)</li><li>Was it set up as planned? (Sign positions, taper length, safety zone.)</li><li>Was it working? (Arrow board battery, VMS message, signals.)</li></ul></div>
+<div class="tab-panel" id="tw13-panel1"><h4>People&rsquo;s actions: what did people do, and why did it make sense to them?</h4><ul><li>The road user: speed, distraction, a wrong turn into the site.</li><li>The crew: where they stood, which way they faced, a step outside the work area.</li><li>The STMS: checks done or missed, changes made on site.</li></ul><p>Ask <em>why</em> it made sense at the time. People rarely set out to take a risk.</p></div>
+<div class="tab-panel" id="tw13-panel2"><h4>The conditions: what made the mistake more likely?</h4><ul><li>Darkness, glare, rain, a crest or curve hiding the taper.</li><li>Heavy traffic, long queues, frustrated drivers.</li><li>Fatigue, heat, time pressure, a short-handed crew.</li></ul></div>
+<div class="tab-panel" id="tw13-panel3"><h4>The organisation: what set the conditions up?</h4><ul><li>How the TMP was planned and reviewed, and whether the planner saw the site.</li><li>Rosters, resourcing, equipment maintenance.</li><li>Training and competency, supervision, and whether earlier near misses were acted on.</li></ul></div>
+<div class="hotspot-progress">1 of 4 viewed &mdash; click each tab</div>
+<div class="activity-complete-badge" id="tw13-complete">&#10004; All four layers covered</div>
+</div>
+<div class="callout KEYIDEA" data-cue="0.80"><span class="callout-label">THE PLAN, THE SET-UP, THE PEOPLE</span><p>Most TTM incidents have contributing factors in more than one layer. If your findings only name the person nearest the crash, you haven&rsquo;t finished.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m4/13.mp3" preload="auto" data-est-dur="70"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">The driver wasn&#x27;t paying attention. That might be true, and it&#x27;s a matter for Police. But it&#x27;s not where your investigation stops. Drivers will always make mistakes. The TTM is there so that a mistake doesn&#x27;t kill someone. So ask why the controls didn&#x27;t catch it, layer by layer. First, the controls. Was the right control chosen in the TMP, was it set up as planned, and was it working? Second, people&#x27;s actions. What did the road user, the crew and the STMS actually do, and why did it make sense to them at the time? People rarely set out to take a risk. Third, the conditions. What made the mistake more likely: darkness or glare, a crest hiding the taper, heavy traffic, fatigue or time pressure? And fourth, the organisation. How was the TMP planned and reviewed, how was the job resourced and rostered, and were earlier near misses acted on? Most TTM incidents have contributing factors in more than one layer: the plan, the set-up and the people. If your findings only name the person nearest the crash, you haven&#x27;t finished.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="quiz3.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 13 of 17</span>
+    <a class="btn amber" href="slide14.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(13);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

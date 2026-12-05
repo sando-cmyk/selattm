@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The First Minutes &mdash; TTM Incident and Near-Miss Investigation</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-inv-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">The first minutes</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>The First Minutes</h2>
+    <div class="read-time">~3 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide5.svg" alt="A crashed car beside a coned site, with a worker on a radio and a second cone line being placed"></div>
+
+<p data-cue="0.02">When something goes wrong on site, the NZGTTM expects the STMS to <strong>provide leadership for TTM matters during the incident</strong>. Tap each step, in order.</p>
+<div class="step-card-row" data-cue="0.10">
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">1</span>Protect yourself and the crew</h4><div class="step-detail">Don&rsquo;t become the second casualty. Stop the work, get the crew behind protection or off the road, and look for the next vehicle before you move.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">2</span>Call 111 if anyone is hurt</h4><div class="step-detail">Ambulance, Police, and Fire if there&rsquo;s fuel, fire or entrapment. Give the road name, direction, nearest landmark or route position, and what TTM is in place.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">3</span>Help the injured</h4><div class="step-detail">First aid within your training. Don&rsquo;t move an injured person unless they&rsquo;re in danger where they are.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">4</span>Stop a second crash</h4><div class="step-detail">The crash scene is now a new hazard in a live road. Use the TMP&rsquo;s contingency plan to close a lane or the road, slow traffic, or hold it with stop/go until emergency services take over.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">5</span>Hand over and keep notes</h4><div class="step-detail">When Police or Fire arrive, they take charge of the scene. Tell them what TTM is in place and what you&rsquo;ve changed. Start a written timeline now: times, who called whom, what was moved and why.</div></div>
+</div>
+<div class="callout CAUTION" data-cue="0.70"><span class="callout-label">THE RISKIEST PART</span><p>The NZGTTM notes that the short-term response to an unplanned event is often the highest-risk phase. Slow down your own decisions, even when everything around you is fast.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m2/5.mp3" preload="auto" data-est-dur="71"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">When something goes wrong, the NZGTTM expects the STMS to provide leadership for TTM matters during the incident. Here&#x27;s the order. One, protect yourself and the crew. Don&#x27;t become the second casualty. Stop the work, get people behind protection or off the road, and look for the next vehicle before you move. Two, if anyone is hurt, call one-one-one. Give the road, the direction, the nearest landmark, and what TTM is in place. Three, help the injured, within your training, and don&#x27;t move them unless they&#x27;re in danger where they are. Four, stop a second crash. The crash scene is now a new hazard in a live road, so use the TMP&#x27;s contingency plan to close a lane or the road, slow traffic, or hold it with stop-go until emergency services take over. And five, when Police or Fire arrive, they take charge. Tell them what&#x27;s in place and what you&#x27;ve changed, and start a written timeline straight away. The guide notes that this short-term response is often the highest-risk phase, so slow your own decisions down, even when everything around you is moving fast.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="quiz1.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 5 of 17</span>
+    <a class="btn amber" href="slide6.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(5);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

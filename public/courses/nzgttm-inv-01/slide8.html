@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Activity: Can You Touch It? &mdash; TTM Incident and Near-Miss Investigation</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-inv-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Activity: touch it?</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Activity: Can You Touch It?</h2>
+    <div class="read-time">~3 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide8.svg" alt="A hand hovering over a fallen sign at a crash scene"></div>
+
+<p data-cue="0.02">A car has run through your lane closure and seriously injured a worker. Police are on their way. For each situation, decide what you do.</p>
+<div class="choice-widget" data-cue="0.10" id="ch8">
+<div class="scenario-card"><p class="scenario-q"><strong>1.</strong> The car knocked a sign into the open lane. Traffic is still passing it, and a second crash looks likely.</p><div class="choice-row">
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch8', 0, 0, true)">Photograph, move it, record it</button>
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch8', 0, 1, false)">Leave it for Police</button>
+</div>
+<div class="choice-fb ok" id="ch8-fb-0-0">&#10004; Right. Making the site safe is an allowed reason to change the scene. Photograph it in place first if you safely can, then note where it was, when you moved it and why, and tell Police.</div>
+<div class="choice-fb no" id="ch8-fb-0-1">&#10006; Preserving evidence matters, but not more than stopping another crash. Making the site safe is one of the allowed exceptions.</div>
+</div>
+<div class="scenario-card"><p class="scenario-q"><strong>2.</strong> A crew member starts straightening the cones in the taper &ldquo;so it looks right when the cops get here&rdquo;.</p><div class="choice-row">
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch8', 1, 0, false)">Fine, it&rsquo;s tidier</button>
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch8', 1, 1, true)">Stop them</button>
+</div>
+<div class="choice-fb no" id="ch8-fb-1-0">&#10006; That&rsquo;s tampering with evidence. The NZGTTM calls it a criminal activity. The taper as it was is exactly what Police need to see.</div>
+<div class="choice-fb ok" id="ch8-fb-1-1">&#10004; Right. Stop them, and note what (if anything) was moved. The layout as it was at the time of the crash is key evidence, whether it was right or wrong.</div>
+</div>
+<div class="scenario-card"><p class="scenario-q"><strong>3.</strong> The driver&rsquo;s phone is on the road beside the car. A bystander picks it up to hand back.</p><div class="choice-row">
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch8', 2, 0, false)">Let them give it back</button>
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch8', 2, 1, true)">Ask them to leave it for Police</button>
+</div>
+<div class="choice-fb no" id="ch8-fb-2-0">&#10006; The phone may be evidence (was it in use?). Ask for it to be left where it is, or if it&rsquo;s already been picked up, note who has it and tell Police.</div>
+<div class="choice-fb ok" id="ch8-fb-2-1">&#10004; Right. Anything at the scene may be evidence. Ask politely, don&rsquo;t argue, and tell Police what you saw.</div>
+</div>
+<div class="scenario-card"><p class="scenario-q"><strong>4.</strong> A Police officer tells you to open one lane past the scene and set up stop/go.</p><div class="choice-row">
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch8', 3, 0, true)">Do it safely and record it</button>
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch8', 3, 1, false)">Refuse until the planner approves</button>
+</div>
+<div class="choice-fb ok" id="ch8-fb-3-0">&#10004; Right. Changes by or under the direction of Police are allowed. Make it safely, have the officer record and sign it on the TMP or TMD, and tell the TTM planner as soon as possible.</div>
+<div class="choice-fb no" id="ch8-fb-3-1">&#10006; The NZGTTM asks you to put in place TTM changes instructed by an authorised person safely and quickly. Record it and tell the planner afterwards.</div>
+</div>
+</div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m2/8.mp3" preload="auto" data-est-dur="50"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">A car has run through your lane closure and seriously injured a worker, and Police are on their way. Four situations. First, the car knocked a sign into the open lane, traffic&#x27;s still passing it, and a second crash looks likely. Second, a crew member starts straightening the cones in the taper so it looks right when Police arrive. Third, the driver&#x27;s phone is lying on the road and a bystander picks it up to hand it back. And fourth, a Police officer tells you to open one lane and set up stop-go. Choose what you&#x27;d do and read the feedback. The rule running through all four: only change the scene to help someone, to make it safe, or because Police or WorkSafe direct it, and record every change you make.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide7.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 8 of 17</span>
+    <a class="btn amber" href="quiz2.html">Module 2 Knowledge Check &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(8);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

@@ -257,5 +257,18 @@
     "status": "active",
     "stripePriceId": "price_1UiQ4k0flJvw3UeNxVKqT32j",
     "launchPath": "/courses/nzgttm-sc-01/index.html"
+  },
+  {
+    "id": "nzgttm-inv-01",
+    "code": "NZGTTM-INV-01",
+    "title": "TTM Incident and Near-Miss Investigation",
+    "description": "For STMSs and anyone who leads or helps with an investigation after a crash, strike or near miss at a TTM site: telling incidents, near misses, high-potential and notifiable events apart, the first hour (make safe, notify, preserve the scene), gathering photos, records, physical evidence and witness accounts, finding contributing factors in the plan, the set-up, the people and the organisation, and writing corrective actions that stick.",
+    "category": "TTM Training",
+    "price": 85,
+    "currency": "NZD",
+    "status": "draft",
+    "visibility": "private",
+    "launchPath": "/courses/nzgttm-inv-01/index.html"
   }
+
 ]

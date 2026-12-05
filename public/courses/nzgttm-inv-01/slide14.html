@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asking Why &mdash; TTM Incident and Near-Miss Investigation</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-inv-01">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Asking why</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Asking Why</h2>
+    <div class="read-time">~3 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide14.svg" alt="A ladder of five question marks climbing from a crash to a planning desk"></div>
+
+<p data-cue="0.02">Start with a timeline: what happened, minute by minute, using only facts you can back up. Then take each key event and keep asking <strong>why</strong> until you reach something an organisation can fix. Tap each step of this example.</p>
+<div class="callout NOTE" data-cue="0.12"><span class="callout-label">THE EVENT</span><p>At 2:10 am a car drives into a night-time lane closure on a 100 km/h road and stops 15 m short of a worker. Nobody is hurt.</p></div>
+<div class="step-card-row" data-cue="0.22">
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">1</span>Why did the car enter the closed lane?</h4><div class="step-detail">The driver says they didn&rsquo;t see the lane was closed until they were in the taper.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">2</span>Why didn&rsquo;t they see it?</h4><div class="step-detail">The arrow board had gone dark, and the taper sat just over a crest.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">3</span>Why was the arrow board dark?</h4><div class="step-detail">Its battery ran flat. There was no battery check in the pre-start and no spare on site.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">4</span>Why was the taper over a crest?</h4><div class="step-detail">The TMD used standard distances from the last works, and the drive-through was done in daylight, before the crest was a problem in the dark.</div></div>
+<div class="step-card" onclick="Interactive.step(this)"><h4><span class="step-letter">5</span>Why wasn&rsquo;t that picked up?</h4><div class="step-detail">The TMP had been reused without a site visit, and there was no requirement to drive night sites after dark before activating.</div></div>
+</div>
+<div class="callout KEYIDEA" data-cue="0.80"><span class="callout-label">MORE THAN ONE BRANCH</span><p>&ldquo;Five whys&rdquo; is a guide, not a rule. Real events branch: here, one branch leads to equipment checks and another to how the TMP was planned. Follow every branch until you reach something you can fix.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m4/14.mp3" preload="auto" data-est-dur="75"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">Start with a timeline: what happened, minute by minute, using only facts you can back up. Then take each key event and keep asking why, until you reach something an organisation can fix. Here&#x27;s an example. At ten past two in the morning, a car drives into a night-time lane closure on a hundred kilometre an hour road and stops fifteen metres short of a worker. Why did the car enter the closed lane? The driver says they didn&#x27;t see it was closed until they were in the taper. Why not? The arrow board had gone dark, and the taper sat just over a crest. Why was the arrow board dark? Its battery went flat, there was no battery check in the pre-start, and no spare. Why was the taper over a crest? The diagram used standard distances from the last job, and the drive-through was done in daylight. And why wasn&#x27;t that picked up? The TMP was reused without a site visit, and nobody had to drive night sites after dark before going live. Notice that it branches. Five whys is a guide, not a rule. Follow every branch until you reach something you can fix.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide13.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 14 of 17</span>
+    <a class="btn amber" href="slide15.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(14);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>
