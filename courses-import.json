@@ -266,8 +266,8 @@
     "category": "TTM Training",
     "price": 85,
     "currency": "NZD",
-    "status": "draft",
-    "visibility": "private",
+    "status": "active",
+    "stripePriceId": "price_1Uj7Q60flJvw3UeNZHCgTtWg",
     "launchPath": "/courses/nzgttm-inv-01/index.html"
   }
 

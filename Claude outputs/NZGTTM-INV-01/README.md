@@ -13,10 +13,7 @@ Built 5 Dec 2026 at `public/courses/nzgttm-inv-01/` in the same live format as N
   HSWA 2015 ss.23-25, 55-57 via WorkSafe's *What events need to be notified* (March 2024), NZTA Z/05:2025 (high-potential definition,
   immediate / end-of-day / monthly reporting, investigation scaled to potential consequence), WorkSafe OIA reply on Police primary responsibility
   for road crashes, TTM Industry Steering Group 2025 survey.
-- Narration not recorded yet. Scripts: `NZGTTM-INV-01-narration-scripts.md` in this folder. Until each mp3 is added the slide shows
-  "Narration coming soon", opens the transcript and the Next gate uses a reading timer. Slide 1 has narration too (no presenter video yet);
-  if Joseph records a welcome video, swap it in the way SC-01 did.
-- Once audio is in, add `data-cue-sec` timings to each slide's points (as done for SC-01 and RCA-01).
+- Narration recorded 5 Dec 2026 (slides 2-17, Joseph) with a presenter video on slide 1; points are cue-synced to the audio.
 
 Things for Joseph to check:
 - Slide 2 quotes the 2025 TTMISG survey (667 respondents; about 5% struck in the past year, almost half had near misses). News reports
@@ -25,5 +22,4 @@ Things for Joseph to check:
 - Slide 9's People / Environment / Equipment / Procedures / Organisation headings are the common ICAM evidence categories, not NZGTTM wording.
   Slide 13's four layers are the ICAM / Reason layers in plain terms.
 - The worked example (slides 14 and 16) is invented for teaching, not a real incident.
-- Placeholder price $85 (draft, private, no Stripe price). The store keeps showing the existing "Coming soon" card on the TTM Assurance tab
-  until it's priced. An admin can grant it to Joseph for a run-through.
+- On sale at $85, Stripe price price_1Uj7Q60flJvw3UeNZHCgTtWg.

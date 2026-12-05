@@ -1,4 +1,3 @@
-Narration: audio/m{module}/{slide}.mp3 for slides 1-17, mono MP3 96 kbps, -16 LUFS, silence trimmed.
-Not recorded yet: until each file is added the slide shows "Narration coming soon", opens the transcript and the
-Next gate uses a reading timer. Scripts: Claude outputs/NZGTTM-INV-01/NZGTTM-INV-01-narration-scripts.md.
-Once audio is in, add data-cue-sec timings to each slide's points so they sync to the recording.
+Narration: audio/m{module}/{slide}.mp3 for slides 2-17 (Joseph, 5 Dec 2026), mono MP3 96 kbps, -16 LUFS,
+silence trimmed. Each point's data-cue-sec is pinned to the phrase where the narrator reaches it.
+Slide 1 has a presenter video instead: video/slide1.mp4 (720p), poster and corrected captions (slide1.vtt).

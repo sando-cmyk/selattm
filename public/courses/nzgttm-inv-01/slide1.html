@@ -24,30 +24,24 @@
     <div class="hero">
       <span class="badge-large">A Sela Civil course</span>
       <h2>TTM Incident and Near-Miss Investigation</h2>
-      <div class="read-time">~1 min &middot; narrated</div>
+      <div class="read-time">~1 min &middot; video</div>
+      <div class="hero-video-wrap"><video id="welcomeVideo" src="video/slide1.mp4" poster="video/slide1-poster.jpg" controls playsinline preload="metadata"><track kind="captions" src="video/slide1.vtt" srclang="en" label="English" default></video></div>
     </div>
-    <div class="scene-banner"><img src="img/scenes/slide1.svg" alt="A coned work site with a clipboard and magnifying glass over it"></div>
 
-<div class="objectives-box" data-cue="0.10"><p>In about 45 minutes you will be able to:</p>
+<div class="objectives-box"><p>In about 45 minutes you will be able to:</p>
 <ul>
 <li>Tell an incident, a near miss, a high-potential event and a notifiable event apart, and know who has to hear about each.</li>
 <li>Take charge of the first hour after a crash or strike: make it safe, notify, and preserve the scene.</li>
 <li>Gather the evidence an investigation needs: photos, records, physical evidence and witness accounts.</li>
 <li>Find the contributing factors in the plan, the set-up, the people and the organisation, and write corrective actions that stick.</li>
 </ul></div>
-<div class="callout KEYIDEA" data-cue="0.55"><span class="callout-label">THE BIG IDEA</span><p>An investigation isn&rsquo;t about finding someone to blame. It&rsquo;s about finding out why the controls didn&rsquo;t work, and fixing that before the next crew is on the same stretch of road.</p></div>
-<div class="callout NOTE" data-cue="0.78"><span class="callout-label">HOW TO USE THIS COURSE</span><p>Use the <strong>Next</strong> and <strong>Back</strong> buttons to move through. Next unlocks once you&rsquo;ve listened to or read each slide. Each module ends with a short knowledge check, and there&rsquo;s a final assessment. You need 80% or higher to pass.</p></div>
+<div class="callout KEYIDEA"><span class="callout-label">THE BIG IDEA</span><p>An investigation isn&rsquo;t about finding someone to blame. It&rsquo;s about finding out why the controls didn&rsquo;t work, and fixing that before the next crew is on the same stretch of road.</p></div>
+<div class="callout NOTE"><span class="callout-label">HOW TO USE THIS COURSE</span><p>Use the <strong>Next</strong> and <strong>Back</strong> buttons to move through. Next unlocks once you&rsquo;ve listened to or read each slide. Each module ends with a short knowledge check, and there&rsquo;s a final assessment. You need 80% or higher to pass.</p></div>
 <p class="fine-print">&copy; 2026 Sela Civil Advisory Limited. All rights reserved. This course draws on the <em>New Zealand guide to temporary traffic management</em> (NZGTTM) &copy; NZ Transport Agency Waka Kotahi, CC BY 4.0, the Health and Safety at Work Act 2015 and WorkSafe guidance, for training purposes. It does not replace legal advice, your TMP, your contract, or your own PCBU&rsquo;s incident procedures.</p>
   </div>
   <div class="narration-panel">
-    <audio id="narrationAudio" src="audio/m1/1.mp3" preload="auto" data-est-dur="59"></audio>
-    <div class="narration-controls">
-      <button id="playBtn">&#9654; Play narration</button>
-      <button id="pauseBtn">&#9208; Pause/Resume</button>
-      <button id="restartBtn">&#8630; Restart</button>
-    </div>
     <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
-    <div class="transcript" id="transcriptBox">Kia ora, and welcome to TTM Incident and Near-Miss Investigation. This course is for STMSs, and for anyone who leads or helps with an investigation after something goes wrong, or nearly goes wrong, at a TTM site. When a car comes through the taper, or a truck passes far too close to a traffic controller, what happens in the next hour matters, and so does what happens in the weeks after. In this course we&#x27;ll cover how to tell the different kinds of event apart and who needs to know, how to take charge of the first hour, how to gather the evidence an investigation needs, and how to find the real causes and fix them so they stay fixed. The big idea is simple: an investigation isn&#x27;t about finding someone to blame. It&#x27;s about finding out why the controls didn&#x27;t work, and fixing that before the next crew is out on the same road.</div>
+    <div class="transcript" id="transcriptBox">Kia ora, and welcome to TTM Incident and Near-Miss Investigation. Today, we will explore key steps to improve safety on site. When a car comes through the taper, or a truck passes far too close to a traffic controller, what happens in the next hour matters, and so does what happens in the weeks after. In this course, we&#x27;ll cover how to tell the different kinds of event apart and who needs to know, how to take charge of the first hour, how to gather the evidence an investigation needs, and how to find the real causes and fix them so they stay fixed. The big idea is simple: an investigation isn&#x27;t about finding someone to blame. It&#x27;s about finding out why the controls didn&#x27;t work, and fixing that before the next crew is out on the same road.</div>
   </div>
   <div class="nav-row">
     <a class="btn" href="index.html">&larr; Back</a>
@@ -55,22 +49,11 @@
     <a class="btn amber" href="slide2.html">Next &rarr;</a>
   </div>
 </div>
-<script src="js/audio_narration.js"></script>
 <script>
-  var narrationAudioEl = document.getElementById('narrationAudio');
-  if (narrationAudioEl) {
-    Narration.init({
-      audio: narrationAudioEl,
-      playBtn: document.getElementById('playBtn'),
-      pauseBtn: document.getElementById('pauseBtn'),
-      restartBtn: document.getElementById('restartBtn'),
-      transcriptToggle: document.getElementById('transcriptToggle'),
-      transcriptBox: document.getElementById('transcriptBox'),
-      autoplay: true
-    });
-  }
+  document.getElementById('transcriptToggle').addEventListener('click', function () {
+    document.getElementById('transcriptBox').classList.toggle('open');
+  });
 </script>
-<script src="js/narration-sync.js"></script>
 <script src="js/scorm_api.js"></script>
 <script src="js/course.js"></script>
 <script src="js/course-lock.js"></script>

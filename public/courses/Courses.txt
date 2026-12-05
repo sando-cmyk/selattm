@@ -10,3 +10,4 @@ nzgttm-tmp-ps	200	TMP Design Practical Sign-off	price_1Ud1mr0flJvw3UeNbNiThS5S
 ttm-tsl-01	55	Temporary Speed Limits in TTM	price_1UhFx60flJvw3UeNVhNpbVNX
 nzgttm-rca-01	85	Reviewing a Risk-Based TMP for RCAs	price_1UhHUy0flJvw3UeNeL17May1
 nzgttm-sc-01	55	STMS Site Self-Checks	price_1UiQ4k0flJvw3UeNxVKqT32j
+nzgttm-inv-01	85	TTM Incident and Near-Miss Investigation	price_1Uj7Q60flJvw3UeNZHCgTtWg
