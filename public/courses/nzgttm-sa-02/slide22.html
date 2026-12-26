@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Activity: Make the Call &mdash; Long-Term and Unattended Site Assurance</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sa-02">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Activity: the call</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Activity: Make the Call</h2>
+    <div class="read-time">~4 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide22.svg" alt="A phone conversation at night with a clock running"></div>
+
+<p data-cue="0.05" data-cue-sec="1.8">It&rsquo;s 21:02. On State Highway 99 (fictional), the northbound TSL 50 sign is face down and traffic is entering a lane closure at 100 km/h. You&rsquo;re parked safely with a view of the site. The on-call contact has just picked up. <strong>Choose what to say.</strong> Vague answers cost time.</p>
+<div class="call-widget" data-cue="0.40" data-cue-sec="15.1" id="callWidget"></div>
+<div class="callout KEYIDEA" data-cue="0.60" data-cue-sec="23.0"><span class="callout-label">FOUR THINGS IN 20 SECONDS</span><p><strong>Where</strong> (road, direction, landmark), <strong>what</strong> (the fault), <strong>who could be hurt</strong>, and <strong>what you need</strong> (a person here, and a time).</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m5/22.mp3" preload="auto" data-est-dur="38"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">Time to make the call. It&#x27;s two minutes past nine at night. The fifty sign is face down, and cars are going into a lane closure at a hundred. You&#x27;re parked somewhere safe, and the on-call contact has just picked up, half asleep. Choose what you&#x27;d say at each step, and watch the clock. Vague answers cost time, and traffic keeps coming while you talk. A good call has four things in the first twenty seconds: where you are, what&#x27;s wrong, who could be hurt, and what you need. And don&#x27;t hang up until you&#x27;ve got a name and a time. When you&#x27;ve finished, try it again and see if you can do it faster.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide21.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 22 of 25</span>
+    <a class="btn amber" href="quiz5.html">Module 5 Knowledge Check &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/sa02.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(22);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

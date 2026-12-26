@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Activity: Work the Dates &mdash; Long-Term and Unattended Site Assurance</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sa-02">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Activity: dates</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Activity: Work the Dates</h2>
+    <div class="read-time">~3 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide9.svg" alt="A calendar with twelve months marked and a deadline circled"></div>
+
+<p data-cue="0.00" data-cue-sec="0.0">Enter the date the TSL signs were installed. It works for any site, so try one of yours.</p>
+<div class="fb-calc" data-cue="0.08" data-cue-sec="2.9" id="dateCalc">
+<h4>When does this TSL reach 12 months?</h4>
+<div class="fb-ctrls"><label for="tslDate">TSL signs installed on<input type="date" id="tslDate" value="2026-04-20" style="font-size:15px;padding:6px 8px;border:1px solid #c9c4b8;border-radius:4px;max-width:220px;"></label></div>
+<div class="fb-out warn" id="tslOut" aria-live="polite"></div>
+</div>
+<div class="callout NOTE" data-cue="0.28" data-cue-sec="10.1"><span class="callout-label">MONTH 9 IS A SELA PROMPT</span><p>It isn&rsquo;t a legal date. It leaves three months to finish the work, remove the TSL or get the Director&rsquo;s approval.</p></div>
+<div class="choice-widget" data-cue="0.68" data-cue-sec="24.4" id="ch9">
+<div class="scenario-card"><p class="scenario-q">A TSL 30 went in on 20 April 2026. Work is due to finish on 30 May 2027. You visit on 26 January 2027. What do you report?</p><div class="choice-row">
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch9', 0, 0, false)">Nothing. The TMP is still current</button>
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch9', 0, 1, true)">The TSL reaches 12 months on 20 April 2027, before the work ends. The RCA needs to seek the Director&rsquo;s approval now</button>
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch9', 0, 2, false)">The STMS should shift the signs so the 12 months starts again</button>
+</div>
+<div class="choice-fb no" id="ch9-fb-0-0">&#10006; The TMP dates don&rsquo;t extend the 12 months.</div>
+<div class="choice-fb ok" id="ch9-fb-0-1">&#10004; Right. Work runs almost six weeks past the 12-month point. January still leaves time to get a decision or plan the TSL&rsquo;s removal.</div>
+<div class="choice-fb no" id="ch9-fb-0-2">&#10006; That doesn&rsquo;t remove the need for approval, and it hides the problem.</div>
+</div>
+</div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m2/9.mp3" preload="auto" data-est-dur="36"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">This one&#x27;s a tool as well as an activity. Put in the date the speed limit signs were installed, and it shows you two dates: month nine, and twelve months. Month nine is a Sela prompt, not a legal deadline. It gives you three months to finish the work, take the speed limit out, or get approval for it to stay. Try it with one of your own sites. Then have a go at the question. A thirty went in on the twentieth of April 2026, the work&#x27;s due to finish at the end of May 2027, and you&#x27;re visiting in late January. What do you put in your report?</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide8.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 9 of 25</span>
+    <a class="btn amber" href="quiz2.html">Module 2 Knowledge Check &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/sa02.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(9);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

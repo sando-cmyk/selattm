@@ -1,0 +1,29 @@
+NZGTTM-SA-02 Long-Term and Unattended Site Assurance: new course, on sale at $145 + GST
+
+Builds the "coming soon" SA-02 course from the TTM Assurance tab, in the
+NZGTTM-INV-01 / NZGTTM-SC-01 live format: Next gate, sequence lock,
+narration sync, rotating final, complete.html -> submissions.
+
+- public/courses/nzgttm-sa-02/: 25 slides / 6 modules, knowledge checks of
+  5 questions each, final draws 20 of 36 (min 3 per module). About 75
+  minutes. js/sa02.js adds a 12-month TSL date calculator, two
+  find-the-faults scenes, an inspection log activity and a branching
+  on-call phone call. SELA-FRM-2026-002 is a download.
+- Slide 1 presenter video (720p, corrected captions) and narration for
+  slides 2-25, with points synced to the recordings.
+- Written assessment after the final: written.html (four scenarios and a
+  records exercise) -> written_assessments, marked in the new admin tab
+  Written Assessments (js/admin-written.js), unlocks complete.html. New
+  firestore.rules blocks (written_assessments, marking_guides) and function
+  notifyOnWrittenAssessment. Model answers load into Firestore from admin,
+  not public files.
+- On sale: active in course-manifest.json, courses-import.json,
+  public/data/courses.json and Courses.txt at $145 + GST with its Stripe
+  price. store.html: card after NZGTTM-SA-01, TTM Assurance tab step, and
+  its "coming soon" entry removed.
+- js/course-map.js and js/course-summaries.js entries added.
+
+Deploy: push + firebase deploy --only
+hosting,firestore:rules,functions:notifyOnWrittenAssessment, then load the
+marking guide in admin.html > Written Assessments (once), then
+node scripts/sync-courses.js.

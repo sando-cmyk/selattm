@@ -181,6 +181,50 @@ exports.notifyOnWorkplaceAssessment = onDocumentCreated(
   }
 );
 
+// notifyOnWrittenAssessment: a learner has submitted the written assessment for
+// NZGTTM-SA-02 (courses/nzgttm-sa-02/written.html). Email the assessor so it
+// can be marked from admin.html -> Written Assessments.
+exports.notifyOnWrittenAssessment = onDocumentCreated(
+  { document: "written_assessments/{submissionId}", region: "australia-southeast1", database: "(default)" },
+  async (event) => {
+    const sub = event.data && event.data.data();
+    if (!sub) return;
+    const id = event.params.submissionId;
+
+    let name = "";
+    if (sub.userId) {
+      try {
+        const u = await db.collection("users").doc(sub.userId).get();
+        if (u.exists) name = [u.data().firstName, u.data().lastName].filter(Boolean).join(" ");
+      } catch (e) {
+        logger.warn("Learner profile lookup failed", { id, error: e.message });
+      }
+    }
+    const who = name || sub.email || "A learner";
+    const url = `${ADMIN_URL}#written`;
+    const lines = [
+      ["Learner", name || "(name not entered yet)"],
+      ["Email", sub.email || "--"],
+      ["Submission", `${sub.attempt || "?"} of 2`],
+      ["Parts to mark", String(Object.keys(sub.answers || {}).length)],
+    ];
+    await db.collection("mail").add({
+      to: NOTIFY_TO,
+      message: {
+        subject: `Written assessment submitted: ${who} (NZGTTM-SA-02)`,
+        text: `${who} has submitted the written assessment for Long-Term and Unattended Site Assurance (NZGTTM-SA-02).\n\n` +
+          lines.map(([k, v]) => `${k}: ${v}`).join("\n") + `\n\nMark it: ${url}`,
+        html: `<p><strong>${esc(who)}</strong> has submitted the written assessment for Long-Term and Unattended Site Assurance (NZGTTM-SA-02).</p>` +
+          `<table cellpadding="4" style="border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px;">` +
+          lines.map(([k, v]) => `<tr><td style="color:#666;padding-right:14px;">${esc(k)}</td><td>${esc(v)}</td></tr>`).join("") +
+          `</table><p><a href="${url}">Open Admin to mark it</a></p>`,
+      },
+      meta: { type: "written-assessment-submitted", submissionId: id, queuedAt: new Date().toISOString() },
+    });
+    logger.info("Written assessment notice queued", { id, email: sub.email });
+  }
+);
+
 // ============================================================================
 // Learner IDs: SELA1000 (Craig), then SELA1001, SELA1002 ... in join order.
 // Stored on learner_profiles/{email}.learnerId. The next number lives in

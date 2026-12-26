@@ -196,6 +196,35 @@ service cloud.firestore {
       allow update, delete: if isAdmin();
     }
 
+    // -- NZGTTM-SA-02 written assessment (four scenarios + records exercise) --
+    // courses/nzgttm-sa-02/written.html creates one per submission; the
+    // assessor marks it in admin.html -> Written Assessments
+    // (js/admin-written.js). Learners can only create their own, can't set a
+    // result, and can't edit after submitting.
+    match /written_assessments/{subId} {
+      allow create: if isSignedIn() &&
+        request.resource.data.userId == request.auth.uid &&
+        request.resource.data.email == request.auth.token.email.lower() &&
+        request.resource.data.courseId == "nzgttm-sa-02" &&
+        request.resource.data.status == "submitted" &&
+        request.resource.data.attempt is int &&
+        request.resource.data.attempt >= 1 && request.resource.data.attempt <= 2 &&
+        request.resource.data.answers is map &&
+        request.resource.data.answers.size() >= 1 &&
+        request.resource.data.answers.keys().hasOnly(["S1", "S2", "S3", "S4", "C"]) &&
+        request.resource.data.keys().hasOnly(["userId", "email", "name", "courseId",
+          "attempt", "answers", "declaration", "status", "submittedAt"]);
+      allow read: if isSignedIn() &&
+        (resource.data.userId == request.auth.uid || isAdmin());
+      allow update, delete: if isAdmin();
+    }
+
+    // -- model answers for assessor-marked work -- admin only ---------
+    // Never readable by learners. Loaded from admin.html.
+    match /marking_guides/{courseId} {
+      allow read, write: if isAdmin();
+    }
+
     // -- every quiz / test attempt, pass or fail (js/attempt-logger.js) --
     // A learner can log their own attempts; only admins read them all.
     match /attempts/{attemptId} {

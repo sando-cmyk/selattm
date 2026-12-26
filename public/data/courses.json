@@ -255,6 +255,17 @@
     "status": "active",
     "stripePriceId": "price_1Uj7Q60flJvw3UeNZHCgTtWg",
     "launchPath": "/courses/nzgttm-inv-01/index.html"
+  },
+  {
+    "id": "nzgttm-sa-02",
+    "code": "NZGTTM-SA-02",
+    "title": "Long-Term and Unattended Site Assurance",
+    "description": "For assessors, STMSs, planners and client staff responsible for TTM sites that stay in place for weeks or run with nobody there: applying the G1–G8 checks to an unattended site, what the crash evidence and the Setting of Speed Limits Rule 2024 require, planning for inactive hours, the Sela long-term checks L1–L6, assessing safely by day and after dark, reading inspection records, escalating a dangerous site until someone takes control, and getting repeat faults and redundant TTM fixed for good. Ends with a written assessment marked by a Sela assessor. Recommended first: NZGTTM-SA-01.",
+    "category": "TTM Training",
+    "price": 145,
+    "currency": "NZD",
+    "status": "active",
+    "stripePriceId": "price_1Ur1280flJvw3UeNL0o7oI8H",
+    "launchPath": "/courses/nzgttm-sa-02/index.html"
   }
-
 ]

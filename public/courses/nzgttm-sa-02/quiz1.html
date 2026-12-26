@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 1 Knowledge Check &mdash; Long-Term and Unattended Site Assurance</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sa-02">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Module 1 Knowledge Check</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <h2 style="color:var(--navy);">Module 1 Knowledge Check</h2>
+  <p style="color:#666;">Answer all questions, then select <strong>Submit</strong>. You need 80% or higher to pass. You can retry if needed.</p>
+  <div style="margin-bottom:10px;"><a class="btn" href="slide5.html">&larr; Back</a></div>
+  <form id="quizForm">
+    <div class="quiz-question" data-qindex="0" data-answer="1">
+      <p class="qtext">1. You arrive at 19:00. The crew left at 17:00. The TMP has one drawing, for the working day. What does that tell you first?</p>
+      <label><input type="radio" name="q0" value="0"> Nothing. One drawing is enough for any site, as long as the RCA approved it</label>
+      <label><input type="radio" name="q0" value="1"> The plan may not cover the inactive site, so test it under G7</label>
+      <label><input type="radio" name="q0" value="2"> The road must be closed at once</label>
+      <label><input type="radio" name="q0" value="3"> The site must be redundant</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+    <div class="quiz-question" data-qindex="1" data-answer="2">
+      <p class="qtext">2. A site has been in place for 12 weeks and every sign is upright. Is it redundant?</p>
+      <label><input type="radio" name="q1" value="0"> Yes, because it has passed 28 days</label>
+      <label><input type="radio" name="q1" value="1"> No, because the signs are all upright</label>
+      <label><input type="radio" name="q1" value="2"> You can&rsquo;t tell until you know whether a hazard remains</label>
+      <label><input type="radio" name="q1" value="3"> Yes, because nobody has been on site since the crew finished</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+    <div class="quiz-question" data-qindex="2" data-answer="0">
+      <p class="qtext">3. The last OSR says &ldquo;all good, 16:30&rdquo;. At 20:00 a TSL sign is face down. What does that mean for G4?</p>
+      <label><input type="radio" name="q2" value="0"> The record no longer reflects the site</label>
+      <label><input type="radio" name="q2" value="1"> It passes, because the form was filled in</label>
+      <label><input type="radio" name="q2" value="2"> It is N/A, because no crew is there</label>
+      <label><input type="radio" name="q2" value="3"> It only matters on active sites with a crew present</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+    <div class="quiz-question" data-qindex="3" data-answer="3">
+      <p class="qtext">4. Which check do you mark N/A on an unattended site?</p>
+      <label><input type="radio" name="q3" value="0"> G2, speed limit</label>
+      <label><input type="radio" name="q3" value="1"> G3, clear traffic path</label>
+      <label><input type="radio" name="q3" value="2"> G5, approved TMP</label>
+      <label><input type="radio" name="q3" value="3"> G6, TMP present on site</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+    <div class="quiz-question" data-qindex="4" data-answer="1">
+      <p class="qtext">5. What does &ldquo;drift&rdquo; mean on a long-term site?</p>
+      <label><input type="radio" name="q4" value="0"> Vehicles moving out of their lane as they pass through the site</label>
+      <label><input type="radio" name="q4" value="1"> Small changes adding up until the road no longer matches the plan</label>
+      <label><input type="radio" name="q4" value="2"> Cones being shifted on purpose by drivers</label>
+      <label><input type="radio" name="q4" value="3"> The finish date moving forward</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+  </form>
+  <div id="quizResult"></div>
+  <div class="nav-row">
+    <button class="btn" id="submitBtn" type="button">Submit Answers</button>
+    <a class="btn amber" id="continueBtn" href="slide6.html" style="display:none;">Continue to Module 2 &rarr;</a>
+  </div>
+</div>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script>
+  var QUIZ_ID = "quiz1";
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    var questions = document.querySelectorAll('.quiz-question');
+    var score = 0;
+    var allAnswered = true;
+    questions.forEach(function(qEl){
+      var qi = qEl.getAttribute('data-qindex');
+      var correct = Number(qEl.getAttribute('data-answer'));
+      var selected = qEl.querySelector('input[name="q'+qi+'"]:checked');
+      var fb = qEl.querySelector('.qfeedback');
+      if (!selected) { allAnswered = false; return; }
+      var chosen = Number(selected.value);
+      fb.style.display = 'block';
+      if (chosen === correct) {
+        score++;
+        fb.innerHTML = '<span class="correct-answer">Correct.</span>';
+      } else {
+        var correctText = qEl.querySelectorAll('label')[correct].textContent.trim();
+        fb.innerHTML = '<span class="incorrect-answer">Not quite &mdash; correct answer: ' + correctText + '</span>';
+      }
+    });
+    if (!allAnswered) {
+      alert('Please answer every question before submitting.');
+      return;
+    }
+    var total = questions.length;
+    var pct = Math.round((score / total) * 100);
+    var passed = (score / total) >= 0.8;
+    Course.recordQuiz(QUIZ_ID, score, total);
+    var resultEl = document.getElementById('quizResult');
+    resultEl.innerHTML = '<div class="quiz-result ' + (passed ? 'pass' : 'fail') + '">' +
+      'You scored ' + score + ' / ' + total + ' (' + pct + '%) &mdash; ' + (passed ? 'Passed!' : 'Not yet a pass &mdash; review the module and try again.') +
+      '</div>';
+    if (passed) {
+      document.getElementById('continueBtn').style.display = 'inline-block';
+      document.getElementById('submitBtn').style.display = 'none';
+    }
+  });
+</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

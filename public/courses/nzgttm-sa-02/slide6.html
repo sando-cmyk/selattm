@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>After Dark &mdash; Long-Term and Unattended Site Assurance</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sa-02">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">After dark</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>After Dark</h2>
+    <div class="read-time">~2 min &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide6.svg" alt="A car with headlights on approaching a night worksite"></div>
+
+<p data-cue="0.00" data-cue-sec="0.0">Sela analysed 20 years of crash data from the NZTA Crash Analysis System (CAS), January 2006 to November 2026.</p>
+<div class="stat-row" data-cue="0.08" data-cue-sec="3.6">
+<div class="stat"><span class="num">33%</span><span class="lbl">of worksite crashes happened in the dark</span></div>
+<div class="stat"><span class="num">40%</span><span class="lbl">of worksite deaths happened in the dark (63 of 158)</span></div>
+<div class="stat"><span class="num">57 of 63</span><span class="lbl">of those deaths were at open-road sites</span></div>
+</div>
+<div class="callout KEYIDEA" data-cue="0.38" data-cue-sec="16.5"><span class="callout-label">WHAT IT MEANS FOR YOU</span><p>If you can make only one visit to an open-road site, make it after dark.</p></div>
+<div class="two-col" data-cue="0.70" data-cue-sec="30.1">
+<div class="col-card col-new"><h4>You can say</h4><ul><li>40% of worksite deaths happen in the dark, when many sites are unattended.</li><li>Most of those deaths are on the open road.</li></ul></div>
+<div class="col-card"><h4>You can&rsquo;t say</h4><ul><li>&ldquo;40% of deaths are at unattended sites.&rdquo;</li><li>&ldquo;Unattended sites are twice as dangerous.&rdquo;</li></ul></div>
+</div>
+<div class="callout NOTE" data-cue="0.56" data-cue-sec="24.2"><span class="callout-label">WHY NOT?</span><p>The public crash data doesn&rsquo;t record whether a site was attended, or what time the crash happened. Source: SELA-RPT-2026-006, <em>Who Gets Hurt at Our Worksites</em>.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m2/6.mp3" preload="auto" data-est-dur="43"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">Sela looked at twenty years of New Zealand crash data. A third of worksite crashes happened in the dark, but those hours accounted for forty percent of the deaths: sixty-three out of one hundred and fifty-eight. And fifty-seven of those sixty-three were at open-road sites. So if you can only make one visit to an open-road site, make it after dark. But be careful how you use these numbers. The public crash data doesn&#x27;t tell us whether a site was attended, or what time the crash happened. So you can say that forty percent of worksite deaths happen in the dark, when many sites are unattended. You can&#x27;t say that forty percent of deaths happen at unattended sites. People need to be able to rely on what you write.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide5.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 6 of 25</span>
+    <a class="btn amber" href="slide7.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(6);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

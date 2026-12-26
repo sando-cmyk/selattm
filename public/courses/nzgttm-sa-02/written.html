@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Written Assessment &mdash; Long-Term and Unattended Site Assurance</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sa-02">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Written Assessment</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Written Assessment</h2>
+    <div class="read-time">About 90 minutes &middot; marked by a Sela assessor</div>
+    <div id="wr-status" class="callout NOTE" aria-live="polite"><p>Checking your submission&hellip;</p></div>
+
+    <div id="wr-howto" hidden>
+      <p>There are five parts: <strong>four scenarios</strong> and one <strong>records exercise</strong>. Answer every question in your own words. You need to achieve all five parts.</p>
+      <ul>
+        <li>It&rsquo;s open book. You can go back to the slides, the NZGTTM and SELA-FRM-2026-002.</li>
+        <li>Name the G, P and L checks and the site outcomes you&rsquo;re using.</li>
+        <li>Your answers save in this browser as you type, so you can stop and come back on the same device.</li>
+        <li>You&rsquo;ll get an email when it&rsquo;s been marked, usually within 5 working days. If a part isn&rsquo;t achieved, you get feedback and one resubmission of that part.</li>
+      </ul>
+      <p class="fine-print">All sites are fictional. The priority checks are P1 open-road approach, P2 night and after-hours visibility, P3 heavy vehicles and queues, P4 cyclist and pedestrian route, P5 surface hazards.</p>
+    </div>
+
+    <form id="wr-form" hidden novalidate>
+      <div class="hotspot-progress" id="wr-progress" aria-live="polite"></div>
+      <div id="wr-parts"></div>
+      <label class="wr-declare"><input type="checkbox" id="wr-declare"> <span>I declare that these answers are my own work.</span></label>
+      <p id="wr-err" class="wr-err" role="alert"></p>
+      <button type="submit" class="btn amber" id="wr-submit">Submit for marking</button>
+      <span id="wr-saved" class="fine-print" style="margin-left:10px;"></span>
+    </form>
+
+    <div id="wr-history" hidden>
+      <h3>Your submissions</h3>
+      <div id="wr-history-list"></div>
+    </div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="menu.html">&larr; Menu</a>
+    <span style="color:#888;font-size:13px;">Written assessment</span>
+    <a class="btn" href="complete.html">Course completion &rarr;</a>
+  </div>
+</div>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script type="module" src="js/written.js"></script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

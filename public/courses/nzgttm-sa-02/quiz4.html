@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 4 Knowledge Check &mdash; Long-Term and Unattended Site Assurance</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sa-02">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Module 4 Knowledge Check</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <h2 style="color:var(--navy);">Module 4 Knowledge Check</h2>
+  <p style="color:#666;">Answer all questions, then select <strong>Submit</strong>. You need 80% or higher to pass. You can retry if needed.</p>
+  <div style="margin-bottom:10px;"><a class="btn" href="slide18.html">&larr; Back</a></div>
+  <form id="quizForm">
+    <div class="quiz-question" data-qindex="0" data-answer="2">
+      <p class="qtext">1. By day the site looks excellent. Why go back after dark?</p>
+      <label><input type="radio" name="q0" value="0"> To check the contractor isn&rsquo;t working late</label>
+      <label><input type="radio" name="q0" value="1"> Because every assessment needs two forms and two sets of photos to be valid</label>
+      <label><input type="radio" name="q0" value="2"> Poor reflection, old markings and dead lights may only show in headlights</label>
+      <label><input type="radio" name="q0" value="3"> To count the traffic</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+    <div class="quiz-question" data-qindex="1" data-answer="0">
+      <p class="qtext">2. A log has 14 entries in two weeks, all &ldquo;All OK&rdquo;, all timed on the hour. What do you do?</p>
+      <label><input type="radio" name="q1" value="0"> Compare it with what you saw, the weather, complaints and other records</label>
+      <label><input type="radio" name="q1" value="1"> Accept it, because there are no gaps</label>
+      <label><input type="radio" name="q1" value="2"> Report that it is false and ask for the crew to be replaced</label>
+      <label><input type="radio" name="q1" value="3"> Ignore it and use your own notes only</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+    <div class="quiz-question" data-qindex="2" data-answer="1">
+      <p class="qtext">3. You didn&rsquo;t get the TMP before leaving and nobody is on site. What can&rsquo;t you judge?</p>
+      <label><input type="radio" name="q2" value="0"> Whether a TSL sign is face down</label>
+      <label><input type="radio" name="q2" value="1"> Whether the layout matches the approval</label>
+      <label><input type="radio" name="q2" value="2"> Whether the signals are lit</label>
+      <label><input type="radio" name="q2" value="3"> Whether the footpath is lit</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+    <div class="quiz-question" data-qindex="3" data-answer="3">
+      <p class="qtext">4. Your test call is answered at once. The person says &ldquo;Which site? I look after signs in another city.&rdquo; How do you record L4?</p>
+      <label><input type="radio" name="q3" value="0"> OK, because a person answered</label>
+      <label><input type="radio" name="q3" value="1"> N/A, because it was only a test and not a real fault</label>
+      <label><input type="radio" name="q3" value="2"> OK, if they offer to find out</label>
+      <label><input type="radio" name="q3" value="3"> Issue, because they couldn&rsquo;t act on this site</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+    <div class="quiz-question" data-qindex="4" data-answer="2">
+      <p class="qtext">5. You find a TSL sign on the ground beside the live lane. Nobody has authorised you to touch it. What do you do?</p>
+      <label><input type="radio" name="q4" value="0"> Stand it up quickly between cars</label>
+      <label><input type="radio" name="q4" value="1"> Leave a note on the sign for the crew to find on Monday</label>
+      <label><input type="radio" name="q4" value="2"> Stay clear and call the on-call contact</label>
+      <label><input type="radio" name="q4" value="3"> Park beside it with your hazards on</label>
+      <div class="qfeedback" style="display:none;font-size:13px;margin-top:6px;"></div>
+    </div>
+  </form>
+  <div id="quizResult"></div>
+  <div class="nav-row">
+    <button class="btn" id="submitBtn" type="button">Submit Answers</button>
+    <a class="btn amber" id="continueBtn" href="slide19.html" style="display:none;">Continue to Module 5 &rarr;</a>
+  </div>
+</div>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script>
+  var QUIZ_ID = "quiz4";
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    var questions = document.querySelectorAll('.quiz-question');
+    var score = 0;
+    var allAnswered = true;
+    questions.forEach(function(qEl){
+      var qi = qEl.getAttribute('data-qindex');
+      var correct = Number(qEl.getAttribute('data-answer'));
+      var selected = qEl.querySelector('input[name="q'+qi+'"]:checked');
+      var fb = qEl.querySelector('.qfeedback');
+      if (!selected) { allAnswered = false; return; }
+      var chosen = Number(selected.value);
+      fb.style.display = 'block';
+      if (chosen === correct) {
+        score++;
+        fb.innerHTML = '<span class="correct-answer">Correct.</span>';
+      } else {
+        var correctText = qEl.querySelectorAll('label')[correct].textContent.trim();
+        fb.innerHTML = '<span class="incorrect-answer">Not quite &mdash; correct answer: ' + correctText + '</span>';
+      }
+    });
+    if (!allAnswered) {
+      alert('Please answer every question before submitting.');
+      return;
+    }
+    var total = questions.length;
+    var pct = Math.round((score / total) * 100);
+    var passed = (score / total) >= 0.8;
+    Course.recordQuiz(QUIZ_ID, score, total);
+    var resultEl = document.getElementById('quizResult');
+    resultEl.innerHTML = '<div class="quiz-result ' + (passed ? 'pass' : 'fail') + '">' +
+      'You scored ' + score + ' / ' + total + ' (' + pct + '%) &mdash; ' + (passed ? 'Passed!' : 'Not yet a pass &mdash; review the module and try again.') +
+      '</div>';
+    if (passed) {
+      document.getElementById('continueBtn').style.display = 'inline-block';
+      document.getElementById('submitBtn').style.display = 'none';
+    }
+  });
+</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

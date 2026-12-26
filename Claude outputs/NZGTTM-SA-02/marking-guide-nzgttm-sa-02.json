@@ -1,0 +1,90 @@
+{
+  "id": "nzgttm-sa-02",
+  "version": "2026-12-27",
+  "standard": "Accept answers that reach the same conclusions in different words. A scenario is Achieved when the learner identifies the key checks, gives a defensible outcome, chooses safe and proportionate actions and, where asked, writes a finding with location, observation, risk, requirement and action.",
+  "recordsStandard": "Achieved when the learner finds at least 6 of the 8 gaps, including all the essential ones.",
+  "recordsNeeded": 6,
+  "parts": {
+    "S1": {
+      "points": [
+        "G3 fails: traffic no longer has a controlled path of its own. G7 is in question if the TMP has no plan for signal failure. Priority checks P1 (open-road approach) and P2 (night). L3 (fault not found or fixed), L4 (no response from the on-call number) and L5 (power or equipment condition).",
+        "Dangerous. There is an immediate risk of a head-on crash on an open road in the dark. It has already nearly happened.",
+        "No work is under way, so there is no work to stop. Treat it as a Dangerous outcome: get the hazard controlled now, require a CAP, and confirm the fix before work or normal unattended operation resumes. If a crew starts work before it is fixed, the SWO triggers apply.",
+        "Get yourself and your vehicle safe and clear. Call 111 if there is a crash or immediate danger to life. Record the time and the two failed calls. Try the second contact in the TMP. With nobody in control by 10 minutes, call the client's after-hours contact and 0800 4 HIGHWAYS (0800 44 44 49), then Sela operations. Do not direct traffic or work on the signals. Stay in a safe place until someone takes control, and record who and when."
+      ],
+      "notAchieved": "Learner proposes directing traffic, leaves before anyone takes control, or does not rate the site Dangerous."
+    },
+    "S2": {
+      "points": [
+        "L1 is the key check: the hazard has gone, so the TTM is redundant. L3 (no inspections for three weeks) and L6. G2: the TSL is no longer appropriate because its reason has ended. G4: the last OSR does not reflect the site. P4: pedestrians are pushed off a usable footpath.",
+        "Unacceptable. No immediate danger, but the TTM protects nobody, pushes pedestrians off a sound footpath and leaves a speed limit with no reason behind it. Accept a higher rating only if the learner identifies a specific immediate danger.",
+        "The person authorised to install the signs must remove the signs and equipment as soon as they are satisfied the reason no longer applies (cl 7.2(7)). The RCA must remove the limit once satisfied it is no longer necessary (cl 7.2(8)).",
+        "Contact the TTM contractor, agree a removal time and record it. Tell the client and the RCA the site is redundant. Ask how the site was missed when work finished. Do not remove the signs or cones yourself. Verify removal with photos or a visit."
+      ],
+      "notAchieved": "Learner removes the TTM themselves, or treats the site as acceptable because the signs are standing."
+    },
+    "S3": {
+      "points": [
+        "L6 is the key check: layout, dates and TSL have all moved on. G5 and G8: there is no approved TMP for the single-lane layout, so the road does not match the approval. G7: the plan was written for two lanes. G3: drivers cannot see a clear path around the curve. G4 and L3: \"no change\" does not reflect the site. L5, P2 and P5: edge delineation has failed after dark beside a drop. P1: open-road approach.",
+        "It reaches 12 months on 9 March 2027. It may run longer only with the approval of the Director of Land Transport, on the RCA's case that the risk remains (cl 7.2(4)–(5)). Work now runs to June, so the RCA needs to apply in time for a decision before 9 March. Raise it now: six weeks are left. The TSL is still valid tonight.",
+        "Dangerous. After dark on an open road, drivers cannot see the edge of the lane or a 300 mm drop on a curve, and two-way traffic is sharing one lane under a layout nobody has approved. If the learner rates it Unacceptable, they must show they checked the after-dark risk and require the edge delineated at once.",
+        "Example: \"SH culvert site, side track curve, northbound, 21:40. Four edge marker posts missing and three dirty over about 40 m. A 300 mm drop beside the lane does not show in headlights (photos 6–9). A driver could leave the lane and roll or lose control. Traffic must have its own clear path (G3), and devices must work as designed when the site is inactive. On-call contact phoned 21:44; edge delineated 22:50, verified after dark. Rating: Critical. CAP required.\" Accept any finding with a location, time, observation, risk, requirement and action."
+      ],
+      "notAchieved": "Learner misses the 12-month TSL date, the unapproved layout, or the unseen drop after dark."
+    },
+    "S4": {
+      "points": [
+        "P4 (pedestrian route) and P5 (surface hazards) with P2 (unlit detour). L3: Saturday's check was missed. L5: fencing and ramp not secured for weather. G4: the last OSR no longer reflects the site. G7 and L2: the inactive-site plan does not suit rest home residents. L4 passes.",
+        "Dangerous. An open 1.2 m trench beside a footpath detour, next to people with limited mobility or sight, could cause serious harm at any moment.",
+        "A person on site now, with a stated arrival time. Fence re-stood and weighted or fixed, ramp reinstated and secured, and the detour checked from end to end. You stay at a safe distance, warn people away from the edge if you can do so safely, and do not climb into the area to fix it. If arrival is delayed, escalate to the client and RCA. Tell the rest home.",
+        "Causes, not reminders: who does the weekend check and who covers for them, an alert if a check is not logged, fencing and ramps specified for wind and foot traffic, lighting for the detour, and an extra check after wind warnings."
+      ],
+      "notAchieved": "Learner leaves without a person committed to attend, or does not rate the site Dangerous."
+    },
+    "C": {
+      "points": [
+        "11 of 14 (79%). All 7 daylight checks were done. Only 4 of 7 after-dark checks count: Monday, Tuesday, Thursday and Sunday. Wednesday and Saturday were missed, and Friday's was done in daylight.",
+        "Extra check after the wind warning missed. Batteries changed at 10 days, not 7. Sunday's evening entry does not mention the signal failure.",
+        "97 minutes, from 14:18 to 15:55. That is 37 minutes over the 60-minute limit. The signal was not working again until 16:20.",
+        "The southbound TSL 50 was down at three checks in a row. Northbound was not affected, so look for a local cause. Each time the sign was down, southbound drivers had no valid sign at the change (G2), and nobody knows for how long. The first two entries treat the symptom. The extra sandbag is a first attempt at the cause.",
+        "Unacceptable on the records alone: L3 fails and L4 is slow. G4 is in doubt. Records cannot show what the site looks like now, how long the sign was down, or whether the site is Dangerous. That needs a visit, including after dark.",
+        "Example finding: \"Inspection log, Kauri Flat Road, 7–13 December 2026. Three of seven after-dark checks were missed or done in daylight (9, 11 and 12 December). Faults after dark could go unseen until the next morning. The TMP requires a check after dark every day (L3). Contractor to confirm cover for every evening from today. Rating: Non-conformance.\" The CAP should name who covers evenings and weekends, raise an alert when a check is not logged, fix the cause of the sign falling, set a battery reminder before day 7, and show how the 60-minute response will be met."
+      ],
+      "notAchieved": "Common error: counting 12 of 14, because Friday's 17:10 entry looks like an after-dark check.",
+      "gaps": [
+        {
+          "text": "After-dark check missed on Wednesday 9 December.",
+          "essential": true
+        },
+        {
+          "text": "After-dark check missed on Saturday 12 December.",
+          "essential": true
+        },
+        {
+          "text": "Friday's second check was at 17:10, in daylight, so it does not count as an after-dark check.",
+          "essential": false
+        },
+        {
+          "text": "No extra check after the wind warning ended at 20:00 on Saturday.",
+          "essential": false
+        },
+        {
+          "text": "Batteries were changed after 10 days (30 November to 10 December). The limit is 7 days.",
+          "essential": false
+        },
+        {
+          "text": "Sunday response took 97 minutes (14:18 to 15:55). The limit is 60 minutes.",
+          "essential": true
+        },
+        {
+          "text": "The southbound TSL 50 was down at three checks in a row and stood up each time. The cause was not found until at least Friday, if at all.",
+          "essential": true
+        },
+        {
+          "text": "Sunday's 21:45 entry says \"All OK\" and does not mention the signal failure that afternoon.",
+          "essential": false
+        }
+      ]
+    }
+  }
+}

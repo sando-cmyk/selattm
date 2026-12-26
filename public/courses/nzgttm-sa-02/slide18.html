@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Activity: Spot the Gaps in the Log &mdash; Long-Term and Unattended Site Assurance</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sa-02">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Activity: the log</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Activity: Spot the Gaps in the Log</h2>
+    <div class="read-time">~3 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide18.svg" alt="An inspection log with gaps in it"></div>
+
+<p data-cue="0.00" data-cue-sec="0.0">The TMP requires <strong>one daylight check and one after-dark check every day</strong>. It&rsquo;s mid-January. Tap every cell that shows a problem. There are <strong>five</strong>.</p>
+<div class="log-wrap" data-cue="0.11" data-cue-sec="3.0" id="logWidget"></div>
+<div class="callout KEYIDEA" data-cue="0.59" data-cue-sec="16.4"><span class="callout-label">A COMPLETE RECORD CAN STILL BE WRONG</span><p>Look for missing entries, night checks done in daylight, the same words every time, the same fault coming back, and known events that aren&rsquo;t mentioned.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m4/18.mp3" preload="auto" data-est-dur="28"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">A record can be complete and still be wrong. Here&#x27;s five days from an inspection log. The TMP asks for one check in daylight and one after dark, every day, and it&#x27;s the middle of January. Tap every cell that shows a problem. There are five of them. Look at the times, not just whether something&#x27;s been written down. Look for gaps. And look for the same fault turning up more than once, because that tells you nobody has fixed the cause.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide17.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 18 of 25</span>
+    <a class="btn amber" href="quiz4.html">Module 4 Knowledge Check &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/sa02.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(18);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

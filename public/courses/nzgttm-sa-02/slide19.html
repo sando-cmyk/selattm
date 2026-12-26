@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What If Nobody Touches It? &mdash; Long-Term and Unattended Site Assurance</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sa-02">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Rating the site</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>What If Nobody Touches It?</h2>
+    <div class="read-time">~3 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide19.svg" alt="A clock beside three coloured outcome labels"></div>
+
+<p data-cue="0.00" data-cue-sec="0.0">Use the same three outcomes as any assessment. The difference is time. A fault here stays until someone comes, so ask: <strong>what happens if nobody touches this until the next inspection?</strong></p>
+<div class="table-wrap" data-cue="0.37" data-cue-sec="18.9"><table class="simple-table">
+<tr><th>Outcome</th><th>Typical examples</th><th>What you do</th></tr>
+<tr><td style="word-break:normal;overflow-wrap:normal;"><strong>High standard / acceptable</strong></td><td>Matches the after-hours layout. Records match the road. On-call contact answers.</td><td>Give feedback. Record good practice.</td></tr>
+<tr><td style="word-break:normal;overflow-wrap:normal;"><strong>Unacceptable</strong></td><td>Redundant TTM. Missed inspections. Faded signs that can still be read. Slow response.</td><td>Agree the fix and a time. Confirm it&rsquo;s done.</td></tr>
+<tr><td style="word-break:normal;overflow-wrap:normal;"><strong>Dangerous</strong></td><td>TSL sign missing on an open road. Failed signals. Open trench by a footpath. Markings that lead into a barrier.</td><td>Escalate now. Stay until someone has control. Require a corrective action plan (CAP).</td></tr>
+</table></div>
+<div class="choice-widget" data-cue="0.88" data-cue-sec="45.1" id="ch19">
+<div class="scenario-card"><p class="scenario-q">Two signs have faded but can still be read in headlights. Checks are up to date.</p><div class="choice-row">
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch19', 0, 0, false)">Dangerous</button>
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch19', 0, 1, true)">Unacceptable</button>
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch19', 0, 2, false)">Acceptable</button>
+</div>
+<div class="choice-fb no" id="ch19-fb-0-0">&#10006; Drivers can still read them. There&rsquo;s no immediate risk of serious harm.</div>
+<div class="choice-fb ok" id="ch19-fb-0-1">&#10004; Right. Less protection than the plan gives, but no immediate danger. Agree a fix and a time.</div>
+<div class="choice-fb no" id="ch19-fb-0-2">&#10006; They won&rsquo;t get better on their own, and nobody is there to notice when they fail.</div>
+</div>
+</div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m5/19.mp3" preload="auto" data-est-dur="51"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">You use the same three outcomes as you would on any site. What&#x27;s different is time. On a site with a crew, a fault might last ten minutes. On an unattended site, it stays there until somebody comes. So ask yourself, what happens if nobody touches this until the next inspection? If the layout matches, the records match and the phone gets answered, that&#x27;s a good site, and say so. Redundant TTM, missed inspections and faded signs that can still be read are unacceptable. Agree a fix, agree a time, and confirm it&#x27;s done. But a missing speed limit sign on the open road, failed signals, an open trench beside a footpath, or markings that lead into a barrier are dangerous. You escalate, you stay until someone has control, and you ask for a corrective action plan.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide18.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 19 of 25</span>
+    <a class="btn amber" href="slide20.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(19);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

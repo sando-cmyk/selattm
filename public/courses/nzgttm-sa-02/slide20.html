@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>When There&rsquo;s No Work to Stop &mdash; Long-Term and Unattended Site Assurance</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sa-02">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">No work to stop</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>When There&rsquo;s No Work to Stop</h2>
+    <div class="read-time">~2 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide20.svg" alt="A stop sign crossed out beside a ringing phone"></div>
+
+<p data-cue="0.00" data-cue-sec="0.0">The guidance ties the Stop Work Order for G1, G2, G3 and G5 to an <strong>active</strong> site. So what do you do when nobody is there?</p>
+<div class="tab-widget" data-cue="0.10" data-cue-sec="3.9" data-total="2" id="tw20">
+<div class="tab-row">
+<button class="tab-btn active" type="button" onclick="Interactive.tab(this, 'tw20', 0)">A crew is working</button>
+<button class="tab-btn" type="button" onclick="Interactive.tab(this, 'tw20', 1)">Nobody is there</button>
+</div>
+<div class="tab-panel active" id="tw20-panel0"><h4>Use the Stop Work Order</h4><ul><li>G1, G2, G3 or G5 fails: issue a Stop Work Order.</li><li>Record the time and tell the client.</li><li>Lift it when the fix is confirmed.</li></ul></div>
+<div class="tab-panel" id="tw20-panel1"><h4>Get the hazard controlled</h4><ul><li>Rate it <strong>Dangerous</strong> if there&rsquo;s an immediate risk of serious harm.</li><li>Use the escalation ladder <strong>now</strong>.</li><li>Tell the contractor and client that work must not restart until the fix is confirmed.</li><li>If a crew starts before then, the SWO triggers apply.</li></ul></div>
+<div class="hotspot-progress">1 of 2 viewed &mdash; click each tab</div>
+<div class="activity-complete-badge" id="tw20-complete">&#10004; Both covered</div>
+</div>
+<div class="choice-widget" data-cue="0.86" data-cue-sec="33.2" id="ch20">
+<div class="scenario-card"><p class="scenario-q">You&rsquo;re waiting for a missing TSL sign to be fixed when a crew arrives at 22:00 to start night works. The sign is still down.</p><div class="choice-row">
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch20', 0, 0, false)">Leave it to the crew</button>
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch20', 0, 1, false)">Nothing changes. You&rsquo;ve already rated it</button>
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch20', 0, 2, true)">The site is becoming active. Work doesn&rsquo;t start until G2 is fixed</button>
+</div>
+<div class="choice-fb no" id="ch20-fb-0-0">&#10006; Tell them before they start. They may not know.</div>
+<div class="choice-fb no" id="ch20-fb-0-1">&#10006; The state of the site has changed, so your tools have changed too.</div>
+<div class="choice-fb ok" id="ch20-fb-0-2">&#10004; Right. G2 is a Stop Work Order trigger on an active site.</div>
+</div>
+</div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m5/20.mp3" preload="auto" data-est-dur="39"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">The Stop Work Order is your strongest tool on an active site. If the qualified person, the speed limit, the traffic path or the approved plan fails, you stop the work. But on an unattended site there&#x27;s no work to stop. People get stuck on this, so let&#x27;s be clear. You still rate the site dangerous if someone could be seriously hurt. What changes is what you do next. You use the escalation ladder to get the hazard controlled now, and you tell the contractor and the client that work can&#x27;t restart until the fix has been confirmed. And if a crew turns up and starts work before then, the Stop Work Order triggers are back in play.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide19.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 20 of 25</span>
+    <a class="btn amber" href="slide21.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(20);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

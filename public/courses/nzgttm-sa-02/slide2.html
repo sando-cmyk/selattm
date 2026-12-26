@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Four States of a Site &mdash; Long-Term and Unattended Site Assurance</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sa-02">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Four site states</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Four States of a Site</h2>
+    <div class="read-time">~2 min &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide2.svg" alt="Four labelled cards: active, inactive, unattended and redundant"></div>
+
+<p data-cue="0.00" data-cue-sec="0.0">Record the state of the site first. It decides which checks apply, and what you can do about a problem.</p>
+<div class="table-wrap" data-cue="0.15" data-cue-sec="7.2"><table class="simple-table">
+<tr><th>State</th><th>What it means</th><th>What you do</th></tr>
+<tr><td style="word-break:normal;overflow-wrap:normal;"><strong>Active</strong></td><td>TTM is in place and work or an event is under way.</td><td>All eight G checks apply, and so do the Stop Work Order (SWO) triggers.</td></tr>
+<tr><td style="word-break:normal;overflow-wrap:normal;"><strong>Inactive</strong></td><td>TTM is in place, but no work is under way and no workers are there.</td><td>Check the road against the inactive-hours controls in the TMP.</td></tr>
+<tr><td style="word-break:normal;overflow-wrap:normal;"><strong>Unattended</strong></td><td>Nobody is monitoring or managing the TTM.</td><td>It still needs regular inspection. Ask who does it, when, and what they found.</td></tr>
+<tr style="background:#FFF8E8;"><td style="word-break:normal;overflow-wrap:normal;"><strong>Redundant</strong></td><td>The TTM no longer controls anything.</td><td>Get it removed, promptly.</td></tr>
+</table></div>
+<div class="callout KEYIDEA" data-cue="0.80" data-cue-sec="38.2"><span class="callout-label">A SITE CAN BE MORE THAN ONE</span><p>Most sites are inactive <strong>and</strong> unattended overnight. Some become redundant without anyone noticing.</p></div>
+<div class="callout NOTE" data-cue="0.94" data-cue-sec="44.6"><span class="callout-label">WHERE THESE COME FROM</span><p>The definitions are based on the national reporting guidance that road controlling authorities (RCAs) use when they count TTM sites each quarter.</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m1/2.mp3" preload="auto" data-est-dur="48"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">Start every visit by naming the state of the site, because it decides which checks apply and what you can do about a problem. An active site has work or an event under way. All eight G checks apply, and so do the Stop Work Order triggers. An inactive site still has its TTM out, but there&#x27;s no work going on and no workers there. An unattended site has nobody monitoring or managing it. It still needs regular inspection, so ask who does that, when, and what they found. And a redundant site is one where the TTM isn&#x27;t controlling anything any more. The right action there is to get it removed. A site can be more than one of these at once. Most sites are both inactive and unattended overnight, and some turn redundant without anyone noticing.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide1.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 2 of 25</span>
+    <a class="btn amber" href="slide3.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(2);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

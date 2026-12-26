@@ -1,0 +1,31 @@
+NZGTTM-INV-01 TTM Incident and Near-Miss Investigation: new course, on sale at $85
+
+Builds the "coming soon" INV-01 course from the TTM Assurance tab, in the
+NZGTTM-SC-01 / RCA-01 live format: Next gate, sequence lock, narration sync,
+rotating final, complete.html -> submissions.
+
+- public/courses/nzgttm-inv-01/: 17 slides / 4 modules (why we investigate;
+  the first hour: make safe, notify, preserve; gathering the evidence;
+  finding the causes and fixing them), knowledge checks 4/4/4/5, final
+  draws 12 of 22 (min 3 per module). About 45 minutes. Slide 1 is a
+  presenter video (720p, captions); slides 2-17 have Joseph's narration
+  (-16 LUFS mono MP3) with each point timed to the phrase where it's spoken.
+- Catalog: course-manifest.json, courses-import.json and
+  public/data/courses.json active at $85 with Stripe price
+  price_1Uj7Q60flJvw3UeNZHCgTtWg; line added to Courses.txt.
+- js/course-map.js and js/course-summaries.js entries added.
+- store.html: static card after NZGTTM-SC-01; TTM Assurance tab step with an
+  intro sentence, coming-soon entry removed; Frontline tab option.
+- Scripts and README in Claude outputs/NZGTTM-INV-01/; PROJECT-STATUS.md.
+
+Tested at 390 px with Playwright and the real media: lock redirects forward
+jumps, each gate releases at the end of its media, points sync to the
+narration, every interactive works, quiz fail/retry, all quizzes and the
+final pass, completion writes the submissions record (Firebase stubbed),
+no JS errors, no failed requests, no horizontal overflow.
+
+Deploy: push + firebase deploy --only hosting, then
+node scripts/sync-courses.js (also pushes other pending catalog changes).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018nnUp1xwUdumkFHtv2G6qN

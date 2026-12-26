@@ -347,6 +347,7 @@
       <button class="admin-tab" role="tab" data-tab="inquiries">Inquiries <span class="tab-count" id="tab-count-inquiries"></span></button>
       <button class="admin-tab" role="tab" data-tab="tmpps">TMP Sign-off <span class="tab-count" id="tab-count-tmpps"></span></button>
       <button class="admin-tab" role="tab" data-tab="wpa">Workplace Assessments <span class="tab-count" id="tab-count-wpa"></span></button>
+      <button class="admin-tab" role="tab" data-tab="written">Written Assessments <span class="tab-count" id="tab-count-written"></span></button>
       <button class="admin-tab" role="tab" data-tab="book">Book Answers <span class="tab-count" id="tab-count-book"></span></button>
       <button class="admin-tab" role="tab" data-tab="courses">Courses</button>
     </nav>
@@ -612,6 +613,41 @@
         </div>
       </section>
     </div>
+    <div class="tab-panel" id="tab-written" data-tab="written" hidden>
+      <!-- NZGTTM-SA-02 written assessments (js/admin-written.js) -->
+      <section class="panel-card">
+        <h2>Written Assessments</h2>
+        <p class="subtitle">Four scenarios and a records exercise from each learner on Long-Term and Unattended Site Assurance (NZGTTM-SA-02). Select <strong>Mark</strong> to read the answers beside the key points, mark each part and add feedback. When all five parts are achieved the learner can complete the course; then issue the certificate from Results &amp; Certificates as usual.</p>
+        <div style="display:flex;gap:10px;margin-bottom:8px;flex-wrap:wrap;">
+          <select id="wrt-filter" aria-label="Show" style="padding:10px;border-radius:6px;">
+            <option value="open">Waiting to be marked</option>
+            <option value="all">All submissions</option>
+          </select>
+          <button id="btn-refresh-wrt" class="btn-action">Refresh</button>
+          <button class="btn-action" onclick="document.getElementById('wrt-guide-file').click()">Load marking guide</button>
+          <input type="file" id="wrt-guide-file" accept=".json" hidden>
+        </div>
+        <p id="wrt-guide" style="font-size:.85rem;color:var(--text-muted);margin:0 0 12px;"></p>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Learner</th>
+                <th>Submission</th>
+                <th>Submitted</th>
+                <th>Status</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="wrt-tbody">
+              <tr>
+                <td colspan="5" style="text-align: center; color: var(--text-muted);">Loading...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
     <div class="tab-panel" id="tab-book" data-tab="book" hidden>
       <!-- SELA book Field Question answers (js/admin-book-answers.js) -->
       <section class="panel-card">
@@ -700,6 +736,7 @@
   <script type="module" src="./js/admin-rca.js"></script>
   <script type="module" src="./js/admin-tmp-signoff.js"></script>
   <script type="module" src="./js/admin-workplace.js"></script>
+  <script type="module" src="./js/admin-written.js"></script>
   <script type="module" src="./js/admin-book-answers.js"></script>
 
   <!-- Ingestion Script Wiring -->

@@ -11,3 +11,4 @@ ttm-tsl-01	55	Temporary Speed Limits in TTM	price_1UhFx60flJvw3UeNVhNpbVNX
 nzgttm-rca-01	85	Reviewing a Risk-Based TMP for RCAs	price_1UhHUy0flJvw3UeNeL17May1
 nzgttm-sc-01	55	STMS Site Self-Checks	price_1UiQ4k0flJvw3UeNxVKqT32j
 nzgttm-inv-01	85	TTM Incident and Near-Miss Investigation	price_1Uj7Q60flJvw3UeNZHCgTtWg
+nzgttm-sa-02	145	Long-Term and Unattended Site Assurance	price_1Ur1280flJvw3UeNL0o7oI8H

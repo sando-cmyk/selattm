@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Activity: Name the State &mdash; Long-Term and Unattended Site Assurance</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sa-02">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Activity: site state</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Activity: Name the State</h2>
+    <div class="read-time">~3 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide5.svg" alt="Four empty road scenes waiting for labels"></div>
+
+<p data-cue="0.00" data-cue-sec="0.0">For each site, choose what matters most for what you do next. Pick an answer to see why.</p>
+<div class="choice-widget" data-cue="0.10" data-cue-sec="3.4" id="ch5">
+<div class="scenario-card"><p class="scenario-q"><strong>1.</strong> Sunday, 14:00. A lane closure with barriers beside an excavation. No crew until Monday.</p><div class="choice-row">
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch5', 0, 0, true)">Inactive and unattended</button>
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch5', 0, 1, false)">Redundant</button>
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch5', 0, 2, false)">Active</button>
+</div>
+<div class="choice-fb ok" id="ch5-fb-0-0">&#10004; Right. The excavation is still a hazard, so the TTM is needed, and nobody is there to look after it. Check it against the after-hours layout.</div>
+<div class="choice-fb no" id="ch5-fb-0-1">&#10006; The excavation is still open. The TTM is controlling a real hazard.</div>
+<div class="choice-fb no" id="ch5-fb-0-2">&#10006; No work is under way and no workers are there.</div>
+</div>
+<div class="scenario-card"><p class="scenario-q"><strong>2.</strong> Cones and a TSL 30 beside a sealed trench. The road has been open and sound for two weeks.</p><div class="choice-row">
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch5', 1, 0, false)">Inactive and unattended</button>
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch5', 1, 1, true)">Redundant</button>
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch5', 1, 2, false)">Active</button>
+</div>
+<div class="choice-fb no" id="ch5-fb-1-0">&#10006; True, but it misses the main point. What is the TTM controlling?</div>
+<div class="choice-fb ok" id="ch5-fb-1-1">&#10004; Right. Nothing is left to control. It should have gone two weeks ago.</div>
+<div class="choice-fb no" id="ch5-fb-1-2">&#10006; The work has finished.</div>
+</div>
+<div class="scenario-card"><p class="scenario-q"><strong>3.</strong> Tuesday, 23:00. Portable signals running at a slip site. The last OSR entry is 17:30.</p><div class="choice-row">
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch5', 2, 0, false)">Redundant</button>
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch5', 2, 1, false)">Active</button>
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch5', 2, 2, true)">Inactive and unattended</button>
+</div>
+<div class="choice-fb no" id="ch5-fb-2-0">&#10006; The slip and the single lane are still there.</div>
+<div class="choice-fb no" id="ch5-fb-2-1">&#10006; The signals are working, but no work is under way and nobody is there.</div>
+<div class="choice-fb ok" id="ch5-fb-2-2">&#10004; Right. Signals can fail at any time, so the first question is who would know, and how fast they would come.</div>
+</div>
+</div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m1/5.mp3" preload="auto" data-est-dur="36"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">Let&#x27;s practise. There are three sites here. First, a lane closure with barriers beside an excavation, on a Sunday afternoon, with no crew until Monday. Second, cones and a thirty speed limit beside a trench that was sealed two weeks ago. And third, portable signals running at a slip site at eleven at night, where the last record was at half past five. For each one, choose the state that matters most for what you&#x27;d do next, and read the feedback. The question to keep asking is simple: what is this TTM controlling, and who&#x27;s looking after it?</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide4.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 5 of 25</span>
+    <a class="btn amber" href="quiz1.html">Module 1 Knowledge Check &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(5);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>

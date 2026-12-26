@@ -259,6 +259,27 @@ export const COURSE_SUMMARIES = {
     ],
     assessment: "A knowledge check at the end of each of the 4 modules, then a 12-question final assessment drawn from a bank of 22. 80% required to pass each.",
   },
+  "nzgttm-sa-02": {
+    format: "Online, self-paced · 6 modules, 25 narrated slides · approx. 75 minutes, plus a written assessment (about 90 minutes) · NZGTTM-SA-01 recommended first",
+    audience: "Site assurance assessors, STMSs, TTM planners, contract managers, and client and RCA staff responsible for TTM sites that stay in place for weeks or run with nobody there.",
+    overview: "How to judge whether TTM left in place for weeks, or with nobody on site, still protects people, and what to do when it doesn't: the G checks on an unattended site, the evidence and the law, planning for inactive hours, assessing by day and after dark, escalation, and getting repeat faults and redundant TTM fixed for good.",
+    covers: [
+      "Active, inactive, unattended and redundant sites, and how the G1–G8 checks change when nobody is there",
+      "What 20 years of NZ worksite crash data does and doesn't show about darkness (SELA-RPT-2026-006)",
+      "Temporary speed limits over time under the Setting of Speed Limits Rule 2024, including the 12-month limit, and duties after hours",
+      "Planning for inactive hours, inspection routines, and the Sela long-term checks L1–L6",
+      "Preparing for a visit, working safely, day and after-dark drive-throughs, condition over time and reading inspection records",
+      "Rating an unattended site, the escalation ladder, corrective actions, close-out and removal",
+    ],
+    demonstrates: [
+      "Identifies the state of a site and applies the right checks when nobody is on it",
+      "Works out when a TSL reaches 12 months and what approval it needs",
+      "Judges whether a TMP covers the inactive site: who inspects, when, what and how fast faults are fixed",
+      "Finds faults in after-dark and daytime scenes, and gaps in an inspection log",
+      "Escalates a dangerous site until someone takes control, and asks for corrective actions that fix the cause",
+    ],
+    assessment: "A knowledge check at the end of each of the 6 modules, then a 20-question final assessment drawn from a bank of 36. 80% required to pass each. Every slide must be completed in order. Then a written assessment, marked by a Sela assessor: four scenarios and a records exercise, all to be achieved, with one resubmission.",
+  },
   "ttm-fb-01": {
     format: "Online, self-paced · 3 modules, 11 narrated slides · approx. 15 minutes",
     audience: "Anyone who works on or near live traffic, including TCs, STMS, crew and supervisors, who wants to understand why speed and separation decide whether a crash is survivable.",

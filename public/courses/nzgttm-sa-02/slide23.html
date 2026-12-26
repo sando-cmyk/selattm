@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Repeat Faults Have Causes &mdash; Long-Term and Unattended Site Assurance</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body data-course-id="nzgttm-sa-02">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <span class="brand-badge"><img class="brand-logo" src="img/sela-logo.png" alt="Sela Civil Advisory"></span>
+    <span class="brand">SELA CIVIL ADVISORY</span>
+  </div>
+  <div class="title">Repeat faults</div>
+  <div><a href="menu.html">Menu</a></div>
+</div>
+<div class="container">
+  <div class="slide-content">
+    <h2>Repeat Faults Have Causes</h2>
+    <div class="read-time">~3 min (interactive) &middot; narrated</div>
+    <div class="scene-banner"><img src="img/scenes/slide23.svg" alt="The same fallen sign shown three times"></div>
+
+<p data-cue="0.00" data-cue-sec="0.0">On a long-term site you see the same place many times. If the same fault comes back, <strong>standing the sign up again isn&rsquo;t a fix</strong>.</p>
+<div class="table-wrap" data-cue="0.20" data-cue-sec="9.0"><table class="simple-table">
+<tr><th>What the record shows</th><th>Weak response</th><th>Better response</th></tr>
+<tr><td style="word-break:normal;overflow-wrap:normal;"><strong>Same sign down three times</strong></td><td>&ldquo;Sign stood up&rdquo;</td><td>Find out why: position, stand, ballast, wind, trucks. Move it or change the support</td></tr>
+<tr><td style="word-break:normal;overflow-wrap:normal;"><strong>Weekend checks missed</strong></td><td>&ldquo;Crew reminded&rdquo;</td><td>Name a weekend inspector and a backup. Send an alert when no check is logged</td></tr>
+<tr><td style="word-break:normal;overflow-wrap:normal;"><strong>Signals fail overnight</strong></td><td>&ldquo;Battery replaced&rdquo;</td><td>Change batteries on a schedule. Add a fault alert that goes to a person</td></tr>
+</table></div>
+<div class="choice-widget" data-cue="0.94" data-cue-sec="42.6" id="ch23">
+<div class="scenario-card"><p class="scenario-q">A pedestrian ramp has been out of place at four of the last ten checks. Each time it was pushed back. What do you ask for in the CAP?</p><div class="choice-row">
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch23', 0, 0, false)">More frequent checks</button>
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch23', 0, 1, true)">Why it moves, then a ramp or route that doesn&rsquo;t</button>
+<button class="choice-btn" type="button" onclick="Interactive.choice(this, 'ch23', 0, 2, false)">A photo each time it&rsquo;s pushed back</button>
+</div>
+<div class="choice-fb no" id="ch23-fb-0-0">&#10006; You&rsquo;d find it sooner, but it would still move.</div>
+<div class="choice-fb ok" id="ch23-fb-0-1">&#10004; Right. For example, a fixed or heavier ramp, with a named owner and a date. Verify it over several checks, not one.</div>
+<div class="choice-fb no" id="ch23-fb-0-2">&#10006; Same symptom, better record.</div>
+</div>
+</div>
+<div class="callout NOTE" data-cue="0.71" data-cue-sec="32.0"><span class="callout-label">ADD &ldquo;HOW LONG&rdquo; TO YOUR FINDING</span><p>Use the usual Sela pattern, then add how long the fault may have been there. &ldquo;The last recorded check was 17:30, so the sign may have been down for up to 3 hours 40 minutes.&rdquo;</p></div>
+  </div>
+  <div class="narration-panel">
+    <audio id="narrationAudio" src="audio/m6/23.mp3" preload="auto" data-est-dur="45"></audio>
+    <div class="narration-controls">
+      <button id="playBtn">&#9654; Play narration</button>
+      <button id="pauseBtn">&#9208; Pause/Resume</button>
+      <button id="restartBtn">&#8630; Restart</button>
+    </div>
+    <button class="transcript-toggle" id="transcriptToggle">Show / hide transcript</button>
+    <div class="transcript" id="transcriptBox">One advantage of a long-term site is that you get to see the same place more than once. So when the same fault keeps coming back, take notice. If a sign has been found on the ground three times, standing it up again isn&#x27;t a fix. Ask why it keeps falling. Is it too close to the trucks? Is the stand wrong? Is it the wind? If the weekend checks keep getting missed, reminding the crew won&#x27;t change much. Naming a person, with a backup, and an alert when a check isn&#x27;t logged, will. When you write the finding, use the usual Sela pattern, and add one more thing: how long the fault could have been there. Look at the last time the record shows it was right. Then have a go at the question about the ramp.</div>
+  </div>
+  <div class="nav-row">
+    <a class="btn" href="slide22.html">&larr; Back</a>
+    <span style="color:#888;font-size:13px;">Slide 23 of 25</span>
+    <a class="btn amber" href="slide24.html">Next &rarr;</a>
+  </div>
+</div>
+<script src="js/audio_narration.js"></script>
+<script>
+  var narrationAudioEl = document.getElementById('narrationAudio');
+  if (narrationAudioEl) {
+    Narration.init({
+      audio: narrationAudioEl,
+      playBtn: document.getElementById('playBtn'),
+      pauseBtn: document.getElementById('pauseBtn'),
+      restartBtn: document.getElementById('restartBtn'),
+      transcriptToggle: document.getElementById('transcriptToggle'),
+      transcriptBox: document.getElementById('transcriptBox'),
+      autoplay: true
+    });
+  }
+</script>
+<script src="js/interactive.js"></script>
+<script src="js/narration-sync.js"></script>
+<script src="js/scorm_api.js"></script>
+<script src="js/course.js"></script>
+<script src="js/course-lock.js"></script>
+<script src="js/course-gate.js"></script>
+<script>Course.markVisited(23);</script>
+<script src="/js/home-button.js" defer></script>
+</body>
+</html>
